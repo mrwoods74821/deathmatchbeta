@@ -1,0 +1,79 @@
+{
+  "ash": [
+    "rain_fx.pcf"
+  ],
+  "blood_impact_green": [
+    "orion_blood.pcf"
+  ],
+  "blood_impact_red": [
+    "orion_blood.pcf"
+  ],
+  "blood_impact_yellow": [
+    "orion_blood.pcf"
+  ],
+  "bonfire": [
+    "bonfire.pcf",
+    "fireflow.pcf"
+  ],
+  "building_explosion": [
+    "building_explosion.pcf"
+  ],
+  "chappi_explosion": [
+    "chappi_explosion.pcf"
+  ],
+  "default": [
+    "default.pcf"
+  ],
+  "dust_bombdrop": [
+    "dust_bombdrop.pcf"
+  ],
+  "dynamic": [
+    "blob.pcf"
+  ],
+  "funny": [
+    "blob.pcf"
+  ],
+  "hunter_shield_impact": [
+    "hunter_shield_impact.pcf"
+  ],
+  "magnusson_burner": [
+    "magnusson_burner.pcf"
+  ],
+  "null": [
+    "_di_various_fx.pcf"
+  ],
+  "particle_storm_fx": [
+    "particle_storm_fx.pcf"
+  ],
+  "rain": [
+    "rain_fx.pcf"
+  ],
+  "skybox_haze_01": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_smoke_01": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_smoke_04": [
+    "skybox_smoke.pcf"
+  ],
+  "smoke": [
+    "bonfire.pcf"
+  ],
+  "smoke_dog_v_strider_dropship": [
+    "_di_various_fx.pcf",
+    "choreo_dog_v_strider.pcf"
+  ],
+  "spina": [
+    "magnusson_burner.pcf"
+  ],
+  "static": [
+    "blob.pcf"
+  ],
+  "steampuff": [
+    "steampuff.pcf"
+  ],
+  "vomit": [
+    "test_noise.pcf"
+  ]
+}

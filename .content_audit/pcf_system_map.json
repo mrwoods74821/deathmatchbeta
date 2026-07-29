@@ -1,0 +1,2496 @@
+{
+  "acid_droplets_anrigrav_child1": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "acid_droplets_antigrav": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "advisor_beam1_break": [
+    "advisor.pcf"
+  ],
+  "advisor_healthcharger_break": [
+    "advisor.pcf"
+  ],
+  "advisor_object_charge": [
+    "advisor.pcf"
+  ],
+  "advisor_object_charge_bits": [
+    "advisor.pcf"
+  ],
+  "advisor_object_charge_glow": [
+    "advisor.pcf"
+  ],
+  "advisor_object_charge_ring": [
+    "advisor.pcf"
+  ],
+  "advisor_pillar1_break": [
+    "advisor.pcf"
+  ],
+  "advisor_plat_break": [
+    "advisor.pcf"
+  ],
+  "advisor_pod_explosion_debris": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_pod_explosion_smoke": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_pod_explosion_smoke_2": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_pod_steam_01": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_pod_steam_01b": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_pod_steam_02": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_pod_steam_02b": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_pod_steam_continuous": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach_01": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach_01_finale": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach_01b": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach_01b_finale": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach_02": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach_02b": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach_02c": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach_02d": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach_03": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attach_03b": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attack": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attack_b": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attack_c": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attack_d": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_attack_e": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_beam": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_beam_02": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_beam_sparkles": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_blast": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_near_beams": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_near_beams_backup": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_01": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_01_finale": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_02": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_03": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_bodywarp": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_bodywarp version #2": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_bodywarp_finale": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_flash": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_glow": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_green": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_hot_cores": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_hot_cores version #2": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_hot_cores_02": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_lift_b": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_scan_suck": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_shield_idle": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_shield_idle_beams": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_shield_idle_center": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_shield_idle_lower": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_shield_idle_middle": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_shield_idle_ring": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_shove": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_shove_b": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_psychic_shove_c": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_roof_debris": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_roof_debris_2": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_room_debris": [
+    "advisor_fx.pcf"
+  ],
+  "advisor_room_debris_dust": [
+    "advisor_fx.pcf"
+  ],
+  "airex_00_ash": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "airex_clouds_proto001": [
+    "_di_various_fx.pcf"
+  ],
+  "airex_smoke_1_main": [
+    "airex_particles.pcf"
+  ],
+  "ash": [
+    "rain_fx.pcf"
+  ],
+  "ash_burning": [
+    "rain_fx.pcf"
+  ],
+  "ash_burning_fire": [
+    "rain_fx.pcf"
+  ],
+  "ash_eddy": [
+    "rain_fx.pcf"
+  ],
+  "ash_eddy_b": [
+    "rain_fx.pcf"
+  ],
+  "ash_outer": [
+    "rain_fx.pcf"
+  ],
+  "aurora_01": [
+    "aurora.pcf"
+  ],
+  "aurora_02": [
+    "aurora.pcf"
+  ],
+  "aurora_02b": [
+    "aurora.pcf"
+  ],
+  "aurora_shockwave": [
+    "aurora_sphere2.pcf"
+  ],
+  "aurora_shockwave_debris": [
+    "aurora_sphere2.pcf"
+  ],
+  "aurora_shockwave_ring": [
+    "aurora_sphere2.pcf"
+  ],
+  "barrel_explosion": [
+    "nmrih_explosions.pcf"
+  ],
+  "barrel_fire_1": [
+    "nmrih_explosions.pcf"
+  ],
+  "barrel_smoke_1": [
+    "nmrih_explosions.pcf"
+  ],
+  "barrel_sparktrails1": [
+    "nmrih_explosions.pcf"
+  ],
+  "big bang 1k": [
+    "blob.pcf"
+  ],
+  "big bang 1k lj 1": [
+    "blob.pcf"
+  ],
+  "big bang 1k lj 2": [
+    "blob.pcf"
+  ],
+  "big bang 1k lj 3": [
+    "blob.pcf"
+  ],
+  "big bang 1k lj 4": [
+    "blob.pcf"
+  ],
+  "big bang 1k lj 5": [
+    "blob.pcf"
+  ],
+  "big bang 1k lj 6": [
+    "blob.pcf"
+  ],
+  "big bang 2k": [
+    "blob.pcf"
+  ],
+  "blood_drip_slow": [
+    "waterdrips.pcf"
+  ],
+  "blood_drip_slow_base": [
+    "waterdrips.pcf"
+  ],
+  "blood_frozen": [
+    "choreo_gman.pcf"
+  ],
+  "blood_impact_black": [
+    "orion_blood.pcf"
+  ],
+  "blood_impact_blue": [
+    "orion_blood.pcf"
+  ],
+  "blood_impact_green": [
+    "orion_blood.pcf"
+  ],
+  "blood_impact_orange": [
+    "orion_blood.pcf"
+  ],
+  "blood_impact_pink": [
+    "orion_blood.pcf"
+  ],
+  "blood_impact_purple": [
+    "orion_blood.pcf"
+  ],
+  "blood_impact_red": [
+    "orion_blood.pcf"
+  ],
+  "blood_impact_red_01_chunk_frozen": [
+    "choreo_gman.pcf"
+  ],
+  "blood_impact_red_01_droplets_frozen": [
+    "choreo_gman.pcf"
+  ],
+  "blood_impact_red_01_goop_frozen": [
+    "choreo_gman.pcf"
+  ],
+  "blood_impact_red_01_mist_frozen": [
+    "choreo_gman.pcf"
+  ],
+  "blood_impact_red_01_smalldroplets_frozen": [
+    "choreo_gman.pcf"
+  ],
+  "blood_impact_white": [
+    "orion_blood.pcf"
+  ],
+  "blood_impact_yellow": [
+    "orion_blood.pcf"
+  ],
+  "bonfire": [
+    "bonfire.pcf",
+    "fireflow.pcf"
+  ],
+  "building_explosion": [
+    "building_explosion.pcf"
+  ],
+  "burnbarrel01_base": [
+    "_di_various_fx.pcf"
+  ],
+  "burnbarrel01_embers": [
+    "_di_various_fx.pcf"
+  ],
+  "burnbarrel01_fire": [
+    "_di_various_fx.pcf"
+  ],
+  "canals_compound_fog_940": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "ceiling_dust": [
+    "hunter_intro.pcf"
+  ],
+  "centralbeam_lower_large": [
+    "magnusson_burner.pcf"
+  ],
+  "centralbeam_upper_large": [
+    "magnusson_burner.pcf"
+  ],
+  "centralwarp": [
+    "magnusson_burner.pcf"
+  ],
+  "chappi_explosion": [
+    "chappi_explosion.pcf"
+  ],
+  "choreo_borealis_snow": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_borealis_snow_2": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_camjet_1": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_camjet_2": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_camjet_3": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_camjet_sparks": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_flame": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_glow": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_glow2": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_jet": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_skyboxglow": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_skyboxglow2": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_skyboxsmoke": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_start": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_upsmoke": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_upsmoke_b": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_upsmoke_backup": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_launch_rocket_upsmoke_c": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_silo_door": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_silo_door_b": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_silo_door_c": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_01": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_01b": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_01c": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_02a": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_02b": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_03a": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_03b": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_03c": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_03d": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_afterbeam": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_afternexus": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_afternexus_start": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_afternexus_start2": [
+    "choreo_launch.pcf"
+  ],
+  "choreo_skyflower_nexus": [
+    "choreo_launch.pcf"
+  ],
+  "cingularity": [
+    "magnusson_burner.pcf"
+  ],
+  "cingularity_start": [
+    "magnusson_burner.pcf"
+  ],
+  "citadel_shockwave": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_06": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_06_c": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave__": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_b": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_c": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_d": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_e": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_f": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_g": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_h": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_i": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_j": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_k": [
+    "skybox_smoke.pcf"
+  ],
+  "citadel_shockwave_l": [
+    "skybox_smoke.pcf"
+  ],
+  "city_commercial_rain_1": [
+    "precip_effects1.pcf"
+  ],
+  "city_commercial_rain_1_child": [
+    "precip_effects1.pcf"
+  ],
+  "city_rain_1024x1024x2048": [
+    "precip_effects1.pcf"
+  ],
+  "city_rain_1024x1024x2048x1000": [
+    "precip_effects1.pcf"
+  ],
+  "city_rain_1024x1024x4096x1000": [
+    "precip_effects1.pcf"
+  ],
+  "city_rain_child_1024x1024": [
+    "precip_effects1.pcf"
+  ],
+  "city_rain_industrial_area01": [
+    "precip_effects1.pcf"
+  ],
+  "cloud_small": [
+    "clouds.pcf"
+  ],
+  "cloud_small_rain": [
+    "clouds.pcf"
+  ],
+  "coolfireball": [
+    "nmrih_explosions.pcf"
+  ],
+  "cremator_spray": [
+    "_di_various_fx.pcf"
+  ],
+  "debris_impact_stalactite": [
+    "stalactite.pcf"
+  ],
+  "debris_splinter_stalactite": [
+    "stalactite.pcf"
+  ],
+  "default": [
+    "default.pcf"
+  ],
+  "demo_aurora_01": [
+    "aurora_sphere2.pcf"
+  ],
+  "demo_falling_sand": [
+    "sand.pcf"
+  ],
+  "demo_falling_sand_sub": [
+    "sand.pcf"
+  ],
+  "door_explosion_chunks": [
+    "door_explosion.pcf"
+  ],
+  "door_explosion_core": [
+    "door_explosion.pcf"
+  ],
+  "door_explosion_flash": [
+    "door_explosion.pcf"
+  ],
+  "door_explosion_shockwave": [
+    "door_explosion.pcf"
+  ],
+  "door_explosion_smoke": [
+    "door_explosion.pcf"
+  ],
+  "door_pound_core": [
+    "door_explosion.pcf"
+  ],
+  "dust2_splinter_stalactite": [
+    "stalactite.pcf"
+  ],
+  "dust_bombdrop": [
+    "dust_bombdrop.pcf"
+  ],
+  "dust_bridge_crack": [
+    "dust_rumble.pcf"
+  ],
+  "dust_bridge_crack_b": [
+    "dust_rumble.pcf"
+  ],
+  "dust_bridgefall": [
+    "dust_rumble.pcf"
+  ],
+  "dust_bridgefall_2": [
+    "dust_rumble.pcf"
+  ],
+  "dust_bridgefall_2_debris": [
+    "dust_rumble.pcf"
+  ],
+  "dust_bridgefall_2_sparks": [
+    "dust_rumble.pcf"
+  ],
+  "dust_bridgefall__": [
+    "dust_rumble.pcf"
+  ],
+  "dust_bridgefall_debris": [
+    "dust_rumble.pcf"
+  ],
+  "dust_bridgefall_lingering": [
+    "dust_rumble.pcf"
+  ],
+  "dust_bridgefall_sparks": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_aligned": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_inn": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_inn_centerdust": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_inn_debris": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_inn_motes": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_rumble_24diam": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_rumble_24diam_centerdust": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_rumble_24diam_debris": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_rumble_256line": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_rumble_256line_debris": [
+    "dust_rumble.pcf"
+  ],
+  "dust_ceiling_rumble_512square": [
+    "dust_rumble.pcf"
+  ],
+  "dust_impact_stalactite": [
+    "stalactite.pcf"
+  ],
+  "dust_motes_lit_cone": [
+    "dust_rumble.pcf"
+  ],
+  "dust_splinter_stalactite": [
+    "stalactite.pcf"
+  ],
+  "dynamic": [
+    "blob.pcf"
+  ],
+  "dynamic seamless": [
+    "blob.pcf"
+  ],
+  "electrical_arc_01": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_cp0": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_cp1": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_cp1_beam": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_cp1_beam2": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_cp1_beam3": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_cp1_beam4": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_cp1_beam5": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_cp1_beam6": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_cp1b": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_parent": [
+    "electrical_fx.pcf"
+  ],
+  "electrical_arc_01_system": [
+    "electrical_fx.pcf"
+  ],
+  "embers_small_01": [
+    "_di_various_fx.pcf"
+  ],
+  "explo_flameball001": [
+    "dark_interval_custom.pcf"
+  ],
+  "explo_flameball001_child": [
+    "dark_interval_custom.pcf"
+  ],
+  "explosion_2": [
+    "explosion.pcf"
+  ],
+  "explosion_2_chunks": [
+    "explosion.pcf"
+  ],
+  "explosion_2_embers": [
+    "explosion.pcf"
+  ],
+  "explosion_2_fire": [
+    "explosion.pcf"
+  ],
+  "explosion_2_firesmoke": [
+    "explosion.pcf"
+  ],
+  "explosion_2_flash": [
+    "explosion.pcf"
+  ],
+  "explosion_cabin": [
+    "dust_rumble.pcf"
+  ],
+  "explosion_cabin_debris": [
+    "dust_rumble.pcf"
+  ],
+  "explosion_cabin_sparks": [
+    "dust_rumble.pcf"
+  ],
+  "explosion_debris": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_dust": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_dust_ring": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_fire": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_fire_arches": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_fire_static": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_fire_static_02": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_flare_small": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_flash": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_plasmaball": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_refract": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_shockwave": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_sparks": [
+    "chappi_explosion.pcf"
+  ],
+  "explosion_sparks2": [
+    "chappi_explosion.pcf"
+  ],
+  "explosioncore": [
+    "explosion.pcf"
+  ],
+  "explosionembers": [
+    "explosion.pcf"
+  ],
+  "explosionflash": [
+    "explosion.pcf"
+  ],
+  "extract_vorteat_juice": [
+    "choreo_gman.pcf"
+  ],
+  "extract_vorteat_juice_b": [
+    "choreo_gman.pcf"
+  ],
+  "extract_vorteat_juice_c": [
+    "choreo_gman.pcf"
+  ],
+  "extract_vorteat_juice_d": [
+    "choreo_gman.pcf"
+  ],
+  "fastfire": [
+    "largefire.pcf"
+  ],
+  "fire_plasma2a_child": [
+    "fire_custom_1.pcf"
+  ],
+  "fire_plasma_2a_child": [
+    "fire_custom_1.pcf"
+  ],
+  "fire_plasma_custom_1b": [
+    "fire_custom_1.pcf"
+  ],
+  "fire_plasma_custom_2a": [
+    "fire_custom_1.pcf"
+  ],
+  "fire_ring_01": [
+    "fire_ring.pcf"
+  ],
+  "fire_small_base": [
+    "_di_various_fx.pcf"
+  ],
+  "flamethrower": [
+    "cremator.pcf"
+  ],
+  "flamethrower_base_long": [
+    "cremator.pcf"
+  ],
+  "flamethrower_base_long_g": [
+    "cremator.pcf"
+  ],
+  "flamethrower_base_medium": [
+    "cremator.pcf"
+  ],
+  "flamethrower_base_medium_g": [
+    "cremator.pcf"
+  ],
+  "flamethrower_base_short": [
+    "cremator.pcf"
+  ],
+  "flamethrower_base_short_g": [
+    "cremator.pcf"
+  ],
+  "flamethrower_drips": [
+    "cremator.pcf"
+  ],
+  "flamethrower_drips_orange": [
+    "cremator.pcf"
+  ],
+  "flamethrower_fire_1": [
+    "cremator.pcf"
+  ],
+  "flamethrower_fire_orange": [
+    "cremator.pcf"
+  ],
+  "flamethrower_heatwave_long": [
+    "cremator.pcf"
+  ],
+  "flamethrower_heatwave_medium": [
+    "cremator.pcf"
+  ],
+  "flamethrower_heatwave_short": [
+    "cremator.pcf"
+  ],
+  "flamethrower_orange": [
+    "cremator.pcf"
+  ],
+  "flamethrower_pilot": [
+    "cremator.pcf"
+  ],
+  "flamethrower_pilot_green": [
+    "cremator.pcf"
+  ],
+  "flamethrower_pilot_long": [
+    "cremator.pcf"
+  ],
+  "flamethrower_pilot_long_green": [
+    "cremator.pcf"
+  ],
+  "flamethrower_pilot_orange": [
+    "cremator.pcf"
+  ],
+  "fluid jet": [
+    "blob.pcf"
+  ],
+  "fluidjet10": [
+    "blob.pcf"
+  ],
+  "fluidjet11": [
+    "blob.pcf"
+  ],
+  "fluidjet12": [
+    "blob.pcf"
+  ],
+  "fluidjet2": [
+    "blob.pcf"
+  ],
+  "fluidjet3": [
+    "blob.pcf"
+  ],
+  "fluidjet4": [
+    "blob.pcf"
+  ],
+  "fluidjet5": [
+    "blob.pcf"
+  ],
+  "fluidjet6": [
+    "blob.pcf"
+  ],
+  "fluidjet7": [
+    "blob.pcf"
+  ],
+  "fluidjet8": [
+    "blob.pcf"
+  ],
+  "fluidjet9": [
+    "blob.pcf"
+  ],
+  "frozen_steam": [
+    "choreo_gman.pcf"
+  ],
+  "funny": [
+    "blob.pcf"
+  ],
+  "grenade_explosion_01": [
+    "nmrih_explosions.pcf"
+  ],
+  "grenade_explosion_01b": [
+    "nmrih_explosions.pcf"
+  ],
+  "grenade_explosion_01b_big": [
+    "nmrih_explosions.pcf"
+  ],
+  "grenade_explosion_01c": [
+    "nmrih_explosions.pcf"
+  ],
+  "grenade_explosion_01d": [
+    "nmrih_explosions.pcf"
+  ],
+  "grenade_explosion_01e": [
+    "nmrih_explosions.pcf"
+  ],
+  "grenade_explosion_01f": [
+    "nmrih_explosions.pcf"
+  ],
+  "grenade_explosion_01g": [
+    "nmrih_explosions.pcf"
+  ],
+  "grenade_explosion_01h": [
+    "nmrih_explosions.pcf"
+  ],
+  "hunter_shield_impact": [
+    "hunter_shield_impact.pcf"
+  ],
+  "hunter_shield_impact2": [
+    "hunter_shield_impact.pcf"
+  ],
+  "hunter_shield_impactglow": [
+    "hunter_shield_impact.pcf"
+  ],
+  "icecave_fog": [
+    "_di_weathereffects.pcf"
+  ],
+  "icecave_fog2": [
+    "_di_weathereffects.pcf"
+  ],
+  "immolator_fire_1": [
+    "fire_custom_1.pcf"
+  ],
+  "isis_ackbar": [
+    "fire.pcf"
+  ],
+  "larvae_glow": [
+    "choreo_extract.pcf"
+  ],
+  "larvae_glow_b": [
+    "choreo_extract.pcf"
+  ],
+  "larvae_glow_c": [
+    "choreo_extract.pcf"
+  ],
+  "larvae_glow_extract": [
+    "choreo_extract.pcf"
+  ],
+  "larvae_glow_extract_b": [
+    "choreo_extract.pcf"
+  ],
+  "larvae_glow_extract_c": [
+    "choreo_extract.pcf"
+  ],
+  "larval_extract_drip": [
+    "waterdrips.pcf"
+  ],
+  "larval_extract_drip_2": [
+    "waterdrips.pcf"
+  ],
+  "larval_extract_drip_2_base": [
+    "waterdrips.pcf"
+  ],
+  "larval_extract_drip_base": [
+    "waterdrips.pcf"
+  ],
+  "larval_extract_glow": [
+    "waterdrips.pcf"
+  ],
+  "laserendglow_red": [
+    "_di_decalreplacements.pcf"
+  ],
+  "light_rays_01": [
+    "light_rays.pcf"
+  ],
+  "lit_smoke_sphere": [
+    "demo_particle_light.pcf"
+  ],
+  "lit_smoke_sphere_sub": [
+    "demo_particle_light.pcf"
+  ],
+  "ltest": [
+    "blob.pcf"
+  ],
+  "ltest2": [
+    "blob.pcf"
+  ],
+  "magnusson_burner": [
+    "magnusson_burner.pcf"
+  ],
+  "magnusson_burner_embers": [
+    "magnusson_burner.pcf"
+  ],
+  "magnusson_centralbeam_lower": [
+    "magnusson_burner.pcf"
+  ],
+  "magnusson_centralbeam_upper": [
+    "magnusson_burner.pcf"
+  ],
+  "magnusson_teleport_orangelight": [
+    "magnusson_burner.pcf"
+  ],
+  "magnusson_teleport_orangelight_b": [
+    "magnusson_burner.pcf"
+  ],
+  "mi_snow": [
+    "missinginformation.pcf"
+  ],
+  "mi_snow_drift_impact": [
+    "missinginformation.pcf"
+  ],
+  "mi_snow_flakes": [
+    "missinginformation.pcf"
+  ],
+  "mortar_beam_charge": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortar_beam_fire": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortar_bomb": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortar_bomb_beam_lower": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortar_bomb_beam_lower_b": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortar_bomb_beam_rise": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortar_bomb_beam_rise_b": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortar_bomb_impact": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortar_bomb_impact_b": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortar_bomb_impact_c": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortarsynth_beam_b": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortarsynth_beam_charge_b": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortarsynth_beam_charge_glow_cp0": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortarsynth_beam_charge_glow_cp0b": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortarsynth_beam_charge_glow_cp1": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortarsynth_beam_charge_glow_cp1b": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortarsynth_glow_beam_cp0b": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortarsynth_glow_beam_cp1": [
+    "mortarsynth_fx.pcf"
+  ],
+  "mortarsynth_glow_beam_cp1b": [
+    "mortarsynth_fx.pcf"
+  ],
+  "muzzleflash_frozen": [
+    "choreo_gman.pcf"
+  ],
+  "nig": [
+    "nmrih_explosions.pcf"
+  ],
+  "null": [
+    "_di_various_fx.pcf"
+  ],
+  "oil slick": [
+    "blob.pcf"
+  ],
+  "oil slick lj": [
+    "blob.pcf"
+  ],
+  "oscillator": [
+    "blob.pcf"
+  ],
+  "particle_storm_fx": [
+    "particle_storm_fx.pcf"
+  ],
+  "physgun_beam": [
+    "missinginformation.pcf"
+  ],
+  "physgun_beam_main": [
+    "dark_interval_custom.pcf"
+  ],
+  "polyp_venom_gas": [
+    "_di_various_fx.pcf"
+  ],
+  "polyp_venom_gas_child": [
+    "_di_various_fx.pcf"
+  ],
+  "portal_1_close": [
+    "portals.pcf"
+  ],
+  "portal_1_close_flash": [
+    "portals.pcf"
+  ],
+  "portal_1_edge": [
+    "portals.pcf"
+  ],
+  "portal_1_particles": [
+    "portals.pcf"
+  ],
+  "portal_1_vacuum": [
+    "portals.pcf"
+  ],
+  "portal_1_vacuum2": [
+    "portals.pcf"
+  ],
+  "portal_1_vacuum_": [
+    "portals.pcf"
+  ],
+  "portal_2_close": [
+    "portals.pcf"
+  ],
+  "portal_2_edge": [
+    "portals.pcf"
+  ],
+  "portal_2_particles": [
+    "portals.pcf"
+  ],
+  "portal_2_test": [
+    "portals.pcf"
+  ],
+  "portal_2_vacuum": [
+    "portals.pcf"
+  ],
+  "portal_closure_01": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_01_core": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_01b": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_01c": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_01d": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_01e": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_02": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_02_branch": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_02b": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_02b_branch": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_03": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_03_branch": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_03b": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_closure_03b_branch": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_01": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_01_06a": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_01_core": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_01_core_06a": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_01b": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_01c": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_01d": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_01e": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_02": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_02_branch": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_02b": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_02b_branch": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_03": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_03_branch": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_03b": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_03b_branch": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_backblast": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_lightning_closure_1": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_01": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_01b": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_01c": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_01d": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_01e": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_01f": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_01g": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_01h": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_02": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_02b": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_02c": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_02d": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_02e": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_03": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_03b": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_03c": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_03d": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_03e": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_03f": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_04": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_dust": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_flash_01": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_rift_flash_01b": [
+    "skybox_smoke.pcf"
+  ],
+  "portal_ritf_flash_01c": [
+    "skybox_smoke.pcf"
+  ],
+  "pstorm_aura": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_aura_electrical": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_aura_electrical_short": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_aura_lights": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_aura_lights_short": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_aura_warp": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_aura_warp2": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_child_debris": [
+    "particle_storm_fx.pcf"
+  ],
+  "pstorm_child_electricity": [
+    "particle_storm_fx.pcf"
+  ],
+  "pstorm_child_light": [
+    "particle_storm_fx.pcf"
+  ],
+  "pstorm_child_mist": [
+    "particle_storm_fx.pcf"
+  ],
+  "pstorm_child_mist_close": [
+    "particle_storm_fx.pcf"
+  ],
+  "pstorm_composite_alert": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_composite_idle": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_dissipate_arc_01": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_dissipate_parent": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_dissipate_system": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_dissipate_warp": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_cp0": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_cp1": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_cp1_beam": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_cp1_beam2": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_cp1_beam3": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_cp1_beam4": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_cp1_beam5": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_cp1_beam6": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_cp1_damage": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_cp1b": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_damage": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_parent": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_parent_damage": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_system": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_electrical_arc_01_system_damage": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_form2_gathering": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_form2_system": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_form_arc_01": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_form_parent": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_form_system": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_st_elmos_fire": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_st_elmos_fire_cp0": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_st_elmos_fire_cp1": [
+    "_di_particlestorm.pcf"
+  ],
+  "pstorm_warp_bubble": [
+    "_di_particlestorm.pcf"
+  ],
+  "rain": [
+    "rain_fx.pcf"
+  ],
+  "rain_01": [
+    "rain.pcf",
+    "rain_fx.pcf"
+  ],
+  "rain_01_character_head": [
+    "rain.pcf",
+    "rain_fx.pcf"
+  ],
+  "rain_01_character_head_b": [
+    "rain.pcf",
+    "rain_fx.pcf"
+  ],
+  "rain_01_character_shoulder": [
+    "rain.pcf"
+  ],
+  "rain_01_character_shoulder_b": [
+    "rain.pcf",
+    "rain_fx.pcf"
+  ],
+  "rain_01_character_shoulders": [
+    "rain_fx.pcf"
+  ],
+  "rain_01_fog": [
+    "rain.pcf",
+    "rain_fx.pcf"
+  ],
+  "rain_01_impact": [
+    "rain.pcf",
+    "rain_fx.pcf"
+  ],
+  "rain_01_impact_sphere": [
+    "rain.pcf",
+    "rain_fx.pcf"
+  ],
+  "rain_01_impactfog": [
+    "rain.pcf",
+    "rain_fx.pcf"
+  ],
+  "rain_01_impactring": [
+    "rain.pcf",
+    "rain_fx.pcf"
+  ],
+  "rain_character_impact": [
+    "rain_fx.pcf"
+  ],
+  "rain_character_impact_droplets": [
+    "rain_fx.pcf"
+  ],
+  "rain_character_impact_droplets_2": [
+    "rain_fx.pcf"
+  ],
+  "rain_character_impact_droplets_3": [
+    "rain_fx.pcf"
+  ],
+  "rain_hyper03_outerdeck": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "rain_impact_01": [
+    "rain_fx.pcf"
+  ],
+  "rain_impact_02": [
+    "rain_fx.pcf"
+  ],
+  "rain_impact_03": [
+    "rain_fx.pcf"
+  ],
+  "rain_impact_04": [
+    "rain_fx.pcf"
+  ],
+  "rain_impact_05": [
+    "rain_fx.pcf"
+  ],
+  "rain_impact_sheet": [
+    "rain_fx.pcf"
+  ],
+  "rain_impact_single": [
+    "_di_weathereffects.pcf"
+  ],
+  "rain_impact_single_b": [
+    "_di_weathereffects.pcf"
+  ],
+  "rain_impact_single_water": [
+    "_di_weathereffects.pcf"
+  ],
+  "rain_impact_single_water_bumpring": [
+    "_di_weathereffects.pcf"
+  ],
+  "rain_intro": [
+    "rain_fx.pcf"
+  ],
+  "rain_mist": [
+    "rain_fx.pcf"
+  ],
+  "rain_mist_02": [
+    "rain_fx.pcf"
+  ],
+  "rain_outer": [
+    "rain_fx.pcf"
+  ],
+  "rain_outer_mist": [
+    "rain_fx.pcf"
+  ],
+  "rain_puddle_ripples": [
+    "rain_fx.pcf"
+  ],
+  "rain_puddle_ripples_large": [
+    "rain_fx.pcf"
+  ],
+  "rain_puddle_ripples_skylight": [
+    "rain_fx.pcf"
+  ],
+  "rain_puddle_ripples_small": [
+    "rain_fx.pcf"
+  ],
+  "rain_screen_impact": [
+    "rain_fx.pcf"
+  ],
+  "rain_sheet": [
+    "rain_fx.pcf"
+  ],
+  "rain_sheet_mist": [
+    "rain_fx.pcf"
+  ],
+  "rain_shipdeck_512x1024x1024_cheap": [
+    "_di_weathereffects.pcf"
+  ],
+  "rain_shipdeck_512x1024x1024_child": [
+    "_di_weathereffects.pcf"
+  ],
+  "rain_shipdeck_512x1024x1024_traced": [
+    "_di_weathereffects.pcf"
+  ],
+  "rain_spot": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_01": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_01_impact": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_01_impact_2": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_01_impact_3": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_01_streaks": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_02": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_03": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_04": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_04_impact_1": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_04_impact_2": [
+    "rain_fx.pcf"
+  ],
+  "rain_stream_05": [
+    "rain_fx.pcf"
+  ],
+  "rain_viewmodel": [
+    "rain_fx.pcf"
+  ],
+  "rain_viewmodel_falling": [
+    "rain_fx.pcf"
+  ],
+  "rainparticle": [
+    "missinginformation.pcf"
+  ],
+  "redglow1": [
+    "_di_decalreplacements.pcf"
+  ],
+  "rock_impact_stalactite": [
+    "stalactite.pcf"
+  ],
+  "rock_splinter_stalactite": [
+    "stalactite.pcf"
+  ],
+  "skybox_city_smoke": [
+    "_di_various_fx.pcf"
+  ],
+  "skybox_cloud_01": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_cloud_01_b": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_cloud_01_c": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_cloud_glow": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_cloud_glow2": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_cloud_glow3": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_falling_rubble01": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "skybox_falling_rubble02": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "skybox_falling_rubble02a": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "skybox_fire_01": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_fire_01 version #2": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_fire_01 version #3": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_fire_02": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_flash_02": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_flash_02b": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_haze_01": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_smoke_01": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_smoke_03": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_smoke_03_06a": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_smoke_04": [
+    "skybox_smoke.pcf"
+  ],
+  "skybox_smoke_05": [
+    "skybox_smoke.pcf"
+  ],
+  "skyscrapers_rubble_falling_360_sb": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "slime_drip_slow": [
+    "waterdrips.pcf"
+  ],
+  "slime_drip_slow_base": [
+    "waterdrips.pcf"
+  ],
+  "slime_drip_slow_brown": [
+    "waterdrips.pcf"
+  ],
+  "slime_drip_slow_brown_base": [
+    "waterdrips.pcf"
+  ],
+  "smoke": [
+    "bonfire.pcf"
+  ],
+  "smoke_blackbillow": [
+    "largefire.pcf",
+    "vistasmokev1.pcf"
+  ],
+  "smoke_clouds_01a": [
+    "_di_various_fx.pcf"
+  ],
+  "smoke_dark": [
+    "_di_various_fx.pcf"
+  ],
+  "smoke_dark_plume_1": [
+    "_di_various_fx.pcf",
+    "choreo_dog_v_strider.pcf"
+  ],
+  "smoke_dog_v_strider_dropship": [
+    "_di_various_fx.pcf",
+    "choreo_dog_v_strider.pcf"
+  ],
+  "smoke_green": [
+    "_di_various_fx.pcf"
+  ],
+  "smoke_light": [
+    "_di_various_fx.pcf"
+  ],
+  "smoke_mesh_01": [
+    "_di_various_fx.pcf",
+    "choreo_dog_v_strider.pcf"
+  ],
+  "smoke_oily_01": [
+    "fire_ring.pcf"
+  ],
+  "smoke_small_01": [
+    "_di_various_fx.pcf"
+  ],
+  "smoke_small_01b": [
+    "_di_various_fx.pcf"
+  ],
+  "smoke_smoulder_01": [
+    "_di_various_fx.pcf",
+    "choreo_dog_v_strider.pcf"
+  ],
+  "smole_clouds_01a": [
+    "_di_various_fx.pcf"
+  ],
+  "snow_hyper01": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "snow_hyper03": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "snow_hyper03_nocoll": [
+    "_di_weathereffects.pcf",
+    "precip_effects1.pcf"
+  ],
+  "space_tunnel_1": [
+    "_di_various_fx.pcf"
+  ],
+  "spina": [
+    "magnusson_burner.pcf"
+  ],
+  "squid_spit_gas": [
+    "_di_various_fx.pcf"
+  ],
+  "st_elmos_fire": [
+    "electrical_fx.pcf"
+  ],
+  "st_elmos_fire_cp0": [
+    "electrical_fx.pcf"
+  ],
+  "st_elmos_fire_cp1": [
+    "electrical_fx.pcf"
+  ],
+  "star_energy_pullup": [
+    "combine_fx.pcf"
+  ],
+  "static": [
+    "blob.pcf"
+  ],
+  "static seamless": [
+    "blob.pcf"
+  ],
+  "static seamless 2": [
+    "blob.pcf"
+  ],
+  "static seamless 3": [
+    "blob.pcf"
+  ],
+  "static seamless 4": [
+    "blob.pcf"
+  ],
+  "static seamless 5": [
+    "blob.pcf"
+  ],
+  "static seamless 6": [
+    "blob.pcf"
+  ],
+  "static seamless 7": [
+    "blob.pcf"
+  ],
+  "static seamless 8": [
+    "blob.pcf"
+  ],
+  "steam_jet_50": [
+    "steampuff.pcf"
+  ],
+  "steam_jet_50_steam": [
+    "steampuff.pcf"
+  ],
+  "steam_jet_80": [
+    "steampuff.pcf"
+  ],
+  "steam_jet_80_drops": [
+    "steampuff.pcf"
+  ],
+  "steam_jet_80_dropsteam": [
+    "steampuff.pcf"
+  ],
+  "steam_jet_80_steam": [
+    "steampuff.pcf"
+  ],
+  "steam_large_01": [
+    "steampuff.pcf"
+  ],
+  "steamjet": [
+    "magnusson_burner.pcf"
+  ],
+  "steampuff": [
+    "steampuff.pcf"
+  ],
+  "stormclouds_light_skybox": [
+    "_di_weathereffects.pcf"
+  ],
+  "stormclouds_skybox": [
+    "_di_weathereffects.pcf"
+  ],
+  "strider_brain_geyser_01": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_brain_geyser_01b": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_brain_geyser_01c": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_brain_open_01": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_brain_open_01b": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_brain_open_01c": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_braindrip_01": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_cannon_impact": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_cough_01": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_cough_01b": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_cough_02": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_goop_01": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_goop_01_tubes1": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_goop_01_tubes2": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_goop_01b": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_goop_01c": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_goop_01d": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_goop_01e": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_headbeating_01": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_headbeating_01b": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_headbeating_01c": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_headbeating_02": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_headbeating_03": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_hit_ground": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_impale_ground": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_impale_ground_b": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_small_spray": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_tubedrip_01": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_tubedrip_01b": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "strider_wall_smash": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "synth_scanner_gas": [
+    "_di_various_fx.pcf"
+  ],
+  "ta_cremator_acid_arcs_cp0_child": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_acid_arcs_cp0_parent": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_acid_arcs_cp1_child": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_acid_arcs_cp1_parent": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_acid_beam": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_acid_beam_backup": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_acid_cp1_core": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_acid_cp1_glow": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_acid_muzzle": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_acid_muzzle_core": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_acid_muzzle_glow": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_flamethrower": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_flamethrower_fire": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_flamethrower_glow": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_flamethrower_muzzle_core": [
+    "ta_cremator_fx.pcf"
+  ],
+  "ta_cremator_flamethrower_muzzle_glow": [
+    "ta_cremator_fx.pcf"
+  ],
+  "test_beam": [
+    "devtest.pcf"
+  ],
+  "test_collision": [
+    "devtest.pcf"
+  ],
+  "test_green_alpha_sequence": [
+    "test_grnalpha.pcf"
+  ],
+  "test_lighting": [
+    "devtest.pcf"
+  ],
+  "test_orientation": [
+    "devtest.pcf"
+  ],
+  "test_trails": [
+    "devtest.pcf"
+  ],
+  "tp_eye_fx": [
+    "_di_various_fx.pcf"
+  ],
+  "tp_eye_fx_child": [
+    "_di_various_fx.pcf"
+  ],
+  "tp_field_fx": [
+    "_di_various_fx.pcf"
+  ],
+  "tp_field_fx_child": [
+    "_di_various_fx.pcf"
+  ],
+  "tp_field_fx_inverted": [
+    "_di_various_fx.pcf"
+  ],
+  "tp_field_fx_inverted_child": [
+    "_di_various_fx.pcf"
+  ],
+  "vj_bleedout_blue": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_blue_small": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_blue_tiny": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_green": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_green_small": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_green_tiny": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_oil": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_oil_small": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_oil_tiny": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_orange": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_orange_small": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_orange_tiny": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_purple": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_purple_small": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_purple_tiny": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_red": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_red_small": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_red_tiny": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_white": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_white_small": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_white_tiny": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_yellow": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_yellow_small": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bleedout_yellow_tiny": [
+    "vj_blood1.pcf"
+  ],
+  "vj_bms_turret_full": [
+    "vj_bms_turret.pcf"
+  ],
+  "vj_bms_turret_muzzle_core": [
+    "vj_bms_turret.pcf"
+  ],
+  "vj_bms_turret_muzzle_glow": [
+    "vj_bms_turret.pcf"
+  ],
+  "vj_bms_turret_muzzle_smoke": [
+    "vj_bms_turret.pcf"
+  ],
+  "vj_bms_turret_muzzle_sparks": [
+    "vj_bms_turret.pcf"
+  ],
+  "vj_bms_turret_muzzle_sparks2": [
+    "vj_bms_turret.pcf"
+  ],
+  "vj_debris1": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_dirt1": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosion1": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosion2": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosion3": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionfire1": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionfire2": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionfire3": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionfire4": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionfire5": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionflash1": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionflash2": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionspark1": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionspark2": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionspark3": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_explosionspark4": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_impact1_black": [
+    "vj_impact1.pcf"
+  ],
+  "vj_impact1_blue": [
+    "vj_impact1.pcf"
+  ],
+  "vj_impact1_centaurspit": [
+    "vj_impact1.pcf"
+  ],
+  "vj_impact1_copy_new": [
+    "vj_impact1.pcf"
+  ],
+  "vj_impact1_copy_original_hl2": [
+    "vj_impact1.pcf"
+  ],
+  "vj_impact1_green": [
+    "vj_impact1.pcf"
+  ],
+  "vj_impact1_orange": [
+    "vj_impact1.pcf"
+  ],
+  "vj_impact1_purple": [
+    "vj_impact1.pcf"
+  ],
+  "vj_impact1_red": [
+    "vj_impact1.pcf"
+  ],
+  "vj_impact1_white": [
+    "vj_impact1.pcf"
+  ],
+  "vj_impact1_yellow": [
+    "vj_impact1.pcf"
+  ],
+  "vj_rocks1": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_rocks2": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_shockwave1": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_shockwave2": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_smoke1": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_smoke2": [
+    "vj_explosions1.pcf"
+  ],
+  "vj_smokespike1": [
+    "vj_explosions1.pcf"
+  ],
+  "vomit": [
+    "test_noise.pcf"
+  ],
+  "warp_shield_impact": [
+    "warpshield.pcf"
+  ],
+  "warpage": [
+    "magnusson_burner.pcf"
+  ],
+  "warpageupper": [
+    "magnusson_burner.pcf"
+  ],
+  "wasser_bloodcloud_black": [
+    "water_blood.pcf"
+  ],
+  "wasser_bloodcloud_blue": [
+    "water_blood.pcf"
+  ],
+  "wasser_bloodcloud_green": [
+    "water_blood.pcf"
+  ],
+  "wasser_bloodcloud_orange": [
+    "water_blood.pcf"
+  ],
+  "wasser_bloodcloud_pink": [
+    "water_blood.pcf"
+  ],
+  "wasser_bloodcloud_purple": [
+    "water_blood.pcf"
+  ],
+  "wasser_bloodcloud_red": [
+    "water_blood.pcf"
+  ],
+  "wasser_bloodcloud_white": [
+    "water_blood.pcf"
+  ],
+  "wasser_bloodcloud_yellow": [
+    "water_blood.pcf"
+  ],
+  "wasteland_scanner_beam": [
+    "wasteland_scanner_fx.pcf"
+  ],
+  "wasteland_scanner_beam_energy": [
+    "wasteland_scanner_fx.pcf"
+  ],
+  "wasteland_scanner_beam_wave": [
+    "wasteland_scanner_fx.pcf"
+  ],
+  "wasteland_wind": [
+    "wastelandwind.pcf"
+  ],
+  "water_drip_fast": [
+    "waterdrips.pcf"
+  ],
+  "water_drip_fast_base": [
+    "waterdrips.pcf"
+  ],
+  "water_drip_moderate": [
+    "waterdrips.pcf"
+  ],
+  "water_drip_moderate_base": [
+    "waterdrips.pcf"
+  ],
+  "water_drip_slow": [
+    "waterdrips.pcf"
+  ],
+  "water_drip_slow_base": [
+    "waterdrips.pcf"
+  ],
+  "water_faucet": [
+    "combine_fx.pcf"
+  ],
+  "water_faucet_refract": [
+    "combine_fx.pcf"
+  ],
+  "water_gate_open": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "water_gate_open_b": [
+    "choreo_dog_v_strider.pcf"
+  ],
+  "waterdrip_ground_fast": [
+    "waterdrips.pcf"
+  ],
+  "waterdrip_ground_moderate": [
+    "waterdrips.pcf"
+  ],
+  "waterdrip_ground_slow": [
+    "waterdrips.pcf"
+  ],
+  "waterdrip_water_fast": [
+    "waterdrips.pcf"
+  ],
+  "waterdrip_water_moderate": [
+    "waterdrips.pcf"
+  ],
+  "waterdrip_water_slow": [
+    "waterdrips.pcf"
+  ],
+  "waterfall_cascade_01": [
+    "waterfall.pcf"
+  ],
+  "waterfall_impact_01": [
+    "waterfall.pcf"
+  ],
+  "waterfall_spray_01": [
+    "waterfall.pcf"
+  ],
+  "waterleak_pipe_1": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_b": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_c": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_main": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_main_additive": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_main_additive_light": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_main_light": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_mist": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_old": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_smalldrops": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_smallfoam_1": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_smallfoam_2": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_stream_1": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_stream_2": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_stream_2 version #2": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_stream_3": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_stream_refract": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_1_traildrops_1": [
+    "water_leaks.pcf"
+  ],
+  "waterleak_pipe_silo_01": [
+    "water_leaks.pcf"
+  ],
+  "weapon_explosion_grenade": [
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_flash_assaultrifl3": [
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_flash_assaultrifle": [
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_flash_assaultrifle_glow": [
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_flash_assaultrifle_main": [
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_flash_assaultrifle_vent": [
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_flash_smoke_small2": [
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_smoke": [
+    "csgo_fx.pcf",
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_smoke_b": [
+    "csgo_fx.pcf",
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_smoke_b version #2": [
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_smoke_long": [
+    "csgo_fx.pcf",
+    "devtest.pcf"
+  ],
+  "weapon_muzzle_smoke_long_b": [
+    "csgo_fx.pcf",
+    "devtest.pcf"
+  ],
+  "weapon_shove": [
+    "devtest.pcf"
+  ],
+  "web_impact_01": [
+    "_di_various_fx.pcf"
+  ],
+  "web_impact_break": [
+    "_di_various_fx.pcf"
+  ],
+  "wgf_childa": [
+    "waterdrips.pcf"
+  ],
+  "wgf_childb": [
+    "waterdrips.pcf"
+  ]
+}

@@ -1,0 +1,4278 @@
+{
+  "materials/effects/brightglow_y.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/effects/brightglow_y.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/effects/brightglow_y_nomodel.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/effects/lgtning.vmt": [
+    "explicit runtime material",
+    "registered particle/effect support material"
+  ],
+  "materials/effects/muzzleflare_01.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/effects/muzzleflare_01.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/effects/muzzlestarlarge_01.vmt": [
+    "particle material dependency of particles/vj_bms_turret.pcf",
+    "registered particle/effect support material"
+  ],
+  "materials/effects/muzzlestarlarge_01.vtf": [
+    "registered particle/effect support material",
+    "texture dependency of materials/effects/muzzlestarlarge_01.vmt"
+  ],
+  "materials/gwenskin/steamgreen.png": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/leak_shotgun.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/leak_shotgun.vtf": [
+    "texture dependency of materials/hud/swepicons/leak_shotgun.vmt"
+  ],
+  "materials/hud/swepicons/molotov_cocktail.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/molotov_cocktail.vtf": [
+    "texture dependency of materials/hud/swepicons/molotov_cocktail.vmt"
+  ],
+  "materials/hud/swepicons/mp5k.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/mp5k.vtf": [
+    "texture dependency of materials/hud/swepicons/mp5k.vmt"
+  ],
+  "materials/hud/swepicons/smg2.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/smg2.vtf": [
+    "texture dependency of materials/hud/swepicons/smg2.vmt"
+  ],
+  "materials/hud/swepicons/weapon_ar1.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/weapon_ar1.vtf": [
+    "texture dependency of materials/hud/swepicons/weapon_ar1.vmt"
+  ],
+  "materials/hud/swepicons/weapon_flaregunl.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/weapon_flaregunl.vtf": [
+    "texture dependency of materials/hud/swepicons/weapon_flaregunl.vmt"
+  ],
+  "materials/hud/swepicons/weapon_hmg1.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/weapon_hmg1.vtf": [
+    "texture dependency of materials/hud/swepicons/weapon_hmg1.vmt"
+  ],
+  "materials/hud/swepicons/weapon_hopwire.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/weapon_hopwire.vtf": [
+    "texture dependency of materials/hud/swepicons/weapon_hopwire.vmt"
+  ],
+  "materials/hud/swepicons/weapon_iceaxe.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/weapon_iceaxe.vtf": [
+    "texture dependency of materials/hud/swepicons/weapon_iceaxe.vmt"
+  ],
+  "materials/hud/swepicons/weapon_immolator.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/weapon_immolator.vtf": [
+    "texture dependency of materials/hud/swepicons/weapon_immolator.vmt"
+  ],
+  "materials/hud/swepicons/weapon_oicw.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/weapon_oicw.vtf": [
+    "texture dependency of materials/hud/swepicons/weapon_oicw.vmt"
+  ],
+  "materials/hud/swepicons/weapon_sniper.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hud/swepicons/weapon_sniper.vtf": [
+    "texture dependency of materials/hud/swepicons/weapon_sniper.vmt"
+  ],
+  "materials/missinginformation/particle/snow_drift_mi.vmt": [
+    "particle material dependency of particles/missinginformation.pcf"
+  ],
+  "materials/missinginformation/particle/snow_mi.vtf": [
+    "texture dependency of materials/missinginformation/particle/snow_drift_mi.vmt"
+  ],
+  "materials/models/combine_flags/flagbase.vmt": [
+    "GMod material for models/combine_flags/combine_flags.mdl",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/flagbase.vtf": [
+    "texture dependency of materials/models/combine_flags/flagbase.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/flagbase_n.vtf": [
+    "texture dependency of materials/models/combine_flags/flagbase.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/flagpole.vmt": [
+    "GMod material for models/combine_flags/combine_flags.mdl",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/flagpole.vtf": [
+    "texture dependency of materials/models/combine_flags/flagpole.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/flagpole_n.vtf": [
+    "texture dependency of materials/models/combine_flags/flagpole.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/texture_a.vmt": [
+    "GMod material for models/combine_flags/combine_flags.mdl",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/texture_a.vtf": [
+    "texture dependency of materials/models/combine_flags/texture_a.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/texture_alpha.vmt": [
+    "GMod material for models/combine_flags/combine_flags.mdl",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/texture_alpha.vtf": [
+    "texture dependency of materials/models/combine_flags/texture_alpha.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/texture_b.vmt": [
+    "GMod material for models/combine_flags/combine_flags.mdl",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/texture_b.vtf": [
+    "texture dependency of materials/models/combine_flags/texture_b.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/texture_c.vmt": [
+    "GMod material for models/combine_flags/combine_flags.mdl",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/texture_c.vtf": [
+    "texture dependency of materials/models/combine_flags/texture_c.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_flags/warp.vtf": [
+    "texture dependency of materials/models/combine_flags/texture_a.vmt",
+    "texture dependency of materials/models/combine_flags/texture_alpha.vmt",
+    "texture dependency of materials/models/combine_flags/texture_b.vmt",
+    "texture dependency of materials/models/combine_flags/texture_c.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_soldier/arm.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/arm.vtf": [
+    "texture dependency of materials/models/combine_soldier/arm.vmt"
+  ],
+  "materials/models/combine_soldier/bits.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/bits.vtf": [
+    "texture dependency of materials/models/combine_soldier/bits.vmt"
+  ],
+  "materials/models/combine_soldier/black.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/black.vtf": [
+    "texture dependency of materials/models/combine_soldier/black.vmt"
+  ],
+  "materials/models/combine_soldier/boots.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/boots.vtf": [
+    "texture dependency of materials/models/combine_soldier/boots.vmt"
+  ],
+  "materials/models/combine_soldier/boots_normal.vtf": [
+    "texture dependency of materials/models/combine_soldier/boots.vmt"
+  ],
+  "materials/models/combine_soldier/chest.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/chest.vtf": [
+    "texture dependency of materials/models/combine_soldier/chest.vmt"
+  ],
+  "materials/models/combine_soldier/eye.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/eye.vtf": [
+    "texture dependency of materials/models/combine_soldier/eye.vmt"
+  ],
+  "materials/models/combine_soldier/eye_color.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/eye_color.vtf": [
+    "texture dependency of materials/models/combine_soldier/eye_color.vmt"
+  ],
+  "materials/models/combine_soldier/fanny.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/fanny.vtf": [
+    "texture dependency of materials/models/combine_soldier/fanny.vmt"
+  ],
+  "materials/models/combine_soldier/hand2.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/hand2.vtf": [
+    "texture dependency of materials/models/combine_soldier/hand2.vmt"
+  ],
+  "materials/models/combine_soldier/hand2_normal.vtf": [
+    "texture dependency of materials/models/combine_soldier/hand2.vmt"
+  ],
+  "materials/models/combine_soldier/head.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/head.vtf": [
+    "texture dependency of materials/models/combine_soldier/head.vmt"
+  ],
+  "materials/models/combine_soldier/head_height.vtf": [
+    "texture dependency of materials/models/combine_soldier/head.vmt"
+  ],
+  "materials/models/combine_soldier/head_normal.vtf": [
+    "texture dependency of materials/models/combine_soldier/head.vmt"
+  ],
+  "materials/models/combine_soldier/leg.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/leg.vtf": [
+    "texture dependency of materials/models/combine_soldier/leg.vmt"
+  ],
+  "materials/models/combine_soldier/lleg.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/lleg.vtf": [
+    "texture dependency of materials/models/combine_soldier/lleg.vmt"
+  ],
+  "materials/models/combine_soldier/muzzle.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/muzzle.vtf": [
+    "texture dependency of materials/models/combine_soldier/muzzle.vmt"
+  ],
+  "materials/models/combine_soldier/patch.vmt": [
+    "GMod material for models/player/combine_soldier_hydra_pm.mdl"
+  ],
+  "materials/models/combine_soldier/patch.vtf": [
+    "texture dependency of materials/models/combine_soldier/patch.vmt"
+  ],
+  "materials/models/combine_statue/combine_statue_dif.vtf": [
+    "texture dependency of materials/models/combine_statue/combine_statue_mat.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_statue/combine_statue_mat.vmt": [
+    "GMod material for models/combine_statue/combine_statue.mdl",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/combine_statue/combine_statue_norm.vtf": [
+    "texture dependency of materials/models/combine_statue/combine_statue_mat.vmt",
+    "user-protected Combine prop pack"
+  ],
+  "materials/models/conscript/belt_cl.vmt": [
+    "material dependency of materials/models/humans/male/belt_cl.vmt"
+  ],
+  "materials/models/conscript/belt_cl.vtf": [
+    "texture dependency of materials/models/conscript/belt_cl.vmt",
+    "texture dependency of materials/models/humans/male/belt_cl.vmt"
+  ],
+  "materials/models/conscript/boots_cl.vmt": [
+    "material dependency of materials/models/humans/male/boots_cl.vmt"
+  ],
+  "materials/models/conscript/boots_cl.vtf": [
+    "texture dependency of materials/models/conscript/boots_cl.vmt",
+    "texture dependency of materials/models/humans/male/boots_cl.vmt"
+  ],
+  "materials/models/conscript/gloves_cl.vmt": [
+    "material dependency of materials/models/humans/male/gloves_cl.vmt"
+  ],
+  "materials/models/conscript/gloves_cl.vtf": [
+    "texture dependency of materials/models/conscript/gloves_cl.vmt",
+    "texture dependency of materials/models/humans/male/gloves_cl.vmt"
+  ],
+  "materials/models/conscript/pants_cl.vmt": [
+    "material dependency of materials/models/humans/male/pants_cl.vmt"
+  ],
+  "materials/models/conscript/pants_cl.vtf": [
+    "texture dependency of materials/models/conscript/pants_cl.vmt",
+    "texture dependency of materials/models/humans/male/pants_cl.vmt"
+  ],
+  "materials/models/conscript/sleeves_cl.vmt": [
+    "material dependency of materials/models/humans/male/sleeves_cl.vmt"
+  ],
+  "materials/models/conscript/sleeves_cl.vtf": [
+    "texture dependency of materials/models/conscript/sleeves_cl.vmt",
+    "texture dependency of materials/models/humans/male/sleeves_cl.vmt"
+  ],
+  "materials/models/cpswat/belt_cl.vmt": [
+    "GMod material for models/player/group04c/female_01.mdl"
+  ],
+  "materials/models/cpswat/belt_cl.vtf": [
+    "texture dependency of materials/models/cpswat/belt_cl.vmt"
+  ],
+  "materials/models/cpswat/belt_cl_normal.vtf": [
+    "texture dependency of materials/models/cpswat/belt_cl.vmt"
+  ],
+  "materials/models/cpswat/boots_cl.vmt": [
+    "GMod material for models/player/group04c/female_01.mdl"
+  ],
+  "materials/models/cpswat/boots_cl.vtf": [
+    "texture dependency of materials/models/cpswat/boots_cl.vmt"
+  ],
+  "materials/models/cpswat/ct_urban.vmt": [
+    "GMod material for models/player/group04c/female_01.mdl"
+  ],
+  "materials/models/cpswat/ct_urban.vtf": [
+    "texture dependency of materials/models/cpswat/ct_urban.vmt"
+  ],
+  "materials/models/cpswat/ct_urban_normal.vtf": [
+    "texture dependency of materials/models/cpswat/ct_urban.vmt"
+  ],
+  "materials/models/cpswat/flackjacket_cl.vmt": [
+    "GMod material for models/player/group04c/female_01.mdl"
+  ],
+  "materials/models/cpswat/flackjacket_cl.vtf": [
+    "texture dependency of materials/models/cpswat/flackjacket_cl.vmt"
+  ],
+  "materials/models/cpswat/flackjacket_cl_normal.vtf": [
+    "texture dependency of materials/models/cpswat/flackjacket_cl.vmt"
+  ],
+  "materials/models/cpswat/gloves_cl.vmt": [
+    "GMod material for models/player/group04c/female_01.mdl"
+  ],
+  "materials/models/cpswat/gloves_cl.vtf": [
+    "texture dependency of materials/models/cpswat/gloves_cl.vmt"
+  ],
+  "materials/models/cpswat/gloves_cl_normal.vtf": [
+    "texture dependency of materials/models/cpswat/gloves_cl.vmt"
+  ],
+  "materials/models/cpswat/material_cl.vmt": [
+    "GMod material for models/player/group04c/female_01.mdl"
+  ],
+  "materials/models/cpswat/material_cl.vtf": [
+    "texture dependency of materials/models/cpswat/material_cl.vmt"
+  ],
+  "materials/models/cpswat/material_cl_normal.vtf": [
+    "texture dependency of materials/models/cpswat/material_cl.vmt"
+  ],
+  "materials/models/cpswat/pants_cl.vmt": [
+    "GMod material for models/player/group04c/female_01.mdl"
+  ],
+  "materials/models/cpswat/pants_cl.vtf": [
+    "texture dependency of materials/models/cpswat/pants_cl.vmt"
+  ],
+  "materials/models/cpswat/pants_cl_normal.vtf": [
+    "texture dependency of materials/models/cpswat/pants_cl.vmt"
+  ],
+  "materials/models/cpswat/sleeves_cl.vmt": [
+    "GMod material for models/player/group04c/female_01.mdl"
+  ],
+  "materials/models/cpswat/sleeves_cl.vtf": [
+    "texture dependency of materials/models/cpswat/sleeves_cl.vmt"
+  ],
+  "materials/models/cpswat/sleeves_cl_normal.vtf": [
+    "texture dependency of materials/models/cpswat/sleeves_cl.vmt"
+  ],
+  "materials/models/headcrab_classic/allinonebacup2.vmt": [
+    "material dependency of materials/models/zombie_fast/allinonebacup2.vmt"
+  ],
+  "materials/models/headcrab_classic/headcrabsheet.vmt": [
+    "GMod material for models/zombie/classic.mdl"
+  ],
+  "materials/models/headcrab_classic/headcrabsheet.vtf": [
+    "texture dependency of materials/models/headcrab_classic/headcrabsheet.vmt"
+  ],
+  "materials/models/headcrab_classic/headcrabsheet_normal.vtf": [
+    "texture dependency of materials/models/headcrab_classic/headcrabsheet.vmt"
+  ],
+  "materials/models/humans/female/group04c/chau_facemap.vmt": [
+    "GMod material for models/player/group04c/female_04.mdl"
+  ],
+  "materials/models/humans/female/group04c/chau_facemap.vtf": [
+    "texture dependency of materials/models/humans/female/group04c/chau_facemap.vmt"
+  ],
+  "materials/models/humans/female/group04c/joey_facemap.vmt": [
+    "GMod material for models/player/group04c/female_01.mdl"
+  ],
+  "materials/models/humans/female/group04c/joey_facemap.vtf": [
+    "texture dependency of materials/models/humans/female/group04c/joey_facemap.vmt"
+  ],
+  "materials/models/humans/female/group04c/kanish_cylmap.vtf": [
+    "texture dependency of materials/models/humans/female/group04c/kanisha_cylmap.vmt"
+  ],
+  "materials/models/humans/female/group04c/kanisha_cylmap.vmt": [
+    "GMod material for models/player/group04c/female_02.mdl"
+  ],
+  "materials/models/humans/female/group04c/kim_facemap.vmt": [
+    "GMod material for models/player/group04c/female_03.mdl"
+  ],
+  "materials/models/humans/female/group04c/kim_facemap.vtf": [
+    "texture dependency of materials/models/humans/female/group04c/kim_facemap.vmt"
+  ],
+  "materials/models/humans/female/group04c/lakeetra_facemap.vmt": [
+    "GMod material for models/player/group04c/female_07.mdl"
+  ],
+  "materials/models/humans/female/group04c/lakeetra_facemap.vtf": [
+    "texture dependency of materials/models/humans/female/group04c/lakeetra_facemap.vmt"
+  ],
+  "materials/models/humans/female/group04c/naomi_facemap.vmt": [
+    "GMod material for models/player/group04c/female_06.mdl"
+  ],
+  "materials/models/humans/female/group04c/naomi_facemap.vtf": [
+    "texture dependency of materials/models/humans/female/group04c/naomi_facemap.vmt"
+  ],
+  "materials/models/humans/male/belt_cl.vmt": [
+    "GMod material for models/player/group04c/male_01.mdl"
+  ],
+  "materials/models/humans/male/boots_cl.vmt": [
+    "GMod material for models/player/group04c/male_01.mdl"
+  ],
+  "materials/models/humans/male/gloves_cl.vmt": [
+    "GMod material for models/player/group04c/male_01.mdl"
+  ],
+  "materials/models/humans/male/group04c/art_facemap.vmt": [
+    "GMod material for models/player/group04c/male_05.mdl"
+  ],
+  "materials/models/humans/male/group04c/art_facemap.vtf": [
+    "texture dependency of materials/models/humans/male/group04c/art_facemap.vmt"
+  ],
+  "materials/models/humans/male/group04c/erdim_cylmap.vmt": [
+    "GMod material for models/player/group04c/male_09.mdl"
+  ],
+  "materials/models/humans/male/group04c/erdim_cylmap.vtf": [
+    "texture dependency of materials/models/humans/male/group04c/erdim_cylmap.vmt"
+  ],
+  "materials/models/humans/male/group04c/eric_facemap.vmt": [
+    "GMod material for models/player/group04c/male_04.mdl"
+  ],
+  "materials/models/humans/male/group04c/eric_facemap.vtf": [
+    "texture dependency of materials/models/humans/male/group04c/eric_facemap.vmt"
+  ],
+  "materials/models/humans/male/group04c/joe_facemap.vmt": [
+    "GMod material for models/player/group04c/male_03.mdl"
+  ],
+  "materials/models/humans/male/group04c/joe_facemap.vtf": [
+    "texture dependency of materials/models/humans/male/group04c/joe_facemap.vmt"
+  ],
+  "materials/models/humans/male/group04c/mike_facemap.vmt": [
+    "GMod material for models/player/group04c/male_07.mdl"
+  ],
+  "materials/models/humans/male/group04c/mike_facemap.vtf": [
+    "texture dependency of materials/models/humans/male/group04c/mike_facemap.vmt"
+  ],
+  "materials/models/humans/male/group04c/sandro_facemap.vmt": [
+    "GMod material for models/player/group04c/male_06.mdl"
+  ],
+  "materials/models/humans/male/group04c/sandro_facemap.vtf": [
+    "texture dependency of materials/models/humans/male/group04c/sandro_facemap.vmt"
+  ],
+  "materials/models/humans/male/group04c/ted_facemap.vmt": [
+    "GMod material for models/player/group04c/male_02.mdl"
+  ],
+  "materials/models/humans/male/group04c/ted_facemap.vtf": [
+    "texture dependency of materials/models/humans/male/group04c/ted_facemap.vmt"
+  ],
+  "materials/models/humans/male/group04c/van_facemap.vmt": [
+    "GMod material for models/player/group04c/male_01.mdl"
+  ],
+  "materials/models/humans/male/group04c/van_facemap.vtf": [
+    "texture dependency of materials/models/humans/male/group04c/van_facemap.vmt"
+  ],
+  "materials/models/humans/male/group04c/vance_facemap.vmt": [
+    "GMod material for models/player/group04c/male_08.mdl"
+  ],
+  "materials/models/humans/male/group04c/vance_facemap.vtf": [
+    "texture dependency of materials/models/humans/male/group04c/vance_facemap.vmt"
+  ],
+  "materials/models/humans/male/pants_cl.vmt": [
+    "GMod material for models/player/group04c/male_01.mdl"
+  ],
+  "materials/models/humans/male/sleeves_cl.vmt": [
+    "GMod material for models/player/group04c/male_01.mdl"
+  ],
+  "materials/models/items/ml_grenade.vmt": [
+    "GMod material for models/items/ml_missile.mdl"
+  ],
+  "materials/models/items/ml_grenade.vtf": [
+    "texture dependency of materials/models/items/ml_grenade.vmt"
+  ],
+  "materials/models/items/ml_grenade_n.vtf": [
+    "texture dependency of materials/models/items/ml_grenade.vmt"
+  ],
+  "materials/models/items_leak/buckshot.vmt": [
+    "GMod material for models/items/boxbuckshot_leak.mdl"
+  ],
+  "materials/models/items_leak/buckshot.vtf": [
+    "texture dependency of materials/models/items_leak/buckshot.vmt"
+  ],
+  "materials/models/items_leak/buckshot_n.vtf": [
+    "texture dependency of materials/models/items_leak/buckshot.vmt"
+  ],
+  "materials/models/items_leak/largeboxbrounds.vmt": [
+    "GMod material for models/items/largeboxbrounds.mdl"
+  ],
+  "materials/models/items_leak/largeboxbrounds.vtf": [
+    "texture dependency of materials/models/items_leak/largeboxbrounds.vmt"
+  ],
+  "materials/models/items_leak/largeboxbrounds_n.vtf": [
+    "texture dependency of materials/models/items_leak/largeboxbrounds.vmt"
+  ],
+  "materials/models/items_leak/largeboxmrounds.vmt": [
+    "GMod material for models/items/largeboxmrounds.mdl"
+  ],
+  "materials/models/items_leak/largeboxmrounds.vtf": [
+    "texture dependency of materials/models/items_leak/largeboxmrounds.vmt"
+  ],
+  "materials/models/items_leak/largeboxmrounds_n.vtf": [
+    "texture dependency of materials/models/items_leak/largeboxmrounds.vmt"
+  ],
+  "materials/models/items_leak/largeboxsrounds.vmt": [
+    "GMod material for models/items/largeboxsrounds.mdl"
+  ],
+  "materials/models/items_leak/largeboxsrounds.vtf": [
+    "texture dependency of materials/models/items_leak/largeboxsrounds.vmt"
+  ],
+  "materials/models/items_leak/largeboxsrounds_n.vtf": [
+    "texture dependency of materials/models/items_leak/largeboxsrounds.vmt"
+  ],
+  "materials/models/itemz/boxflares.vmt": [
+    "GMod material for models/items/boxflarez.mdl"
+  ],
+  "materials/models/itemz/boxflares.vtf": [
+    "texture dependency of materials/models/itemz/boxflares.vmt"
+  ],
+  "materials/models/itemz/boxflares_n.vtf": [
+    "texture dependency of materials/models/itemz/boxflares.vmt"
+  ],
+  "materials/models/itemz/boxsniperrounds.vmt": [
+    "GMod material for models/items/boxsniperroundz.mdl"
+  ],
+  "materials/models/itemz/boxsniperrounds.vtf": [
+    "texture dependency of materials/models/itemz/boxsniperrounds.vmt"
+  ],
+  "materials/models/itemz/boxsniperrounds_n.vtf": [
+    "texture dependency of materials/models/itemz/boxsniperrounds.vmt"
+  ],
+  "materials/models/itemz/round.vmt": [
+    "GMod material for models/items/boxsniperroundz.mdl"
+  ],
+  "materials/models/itemz/round.vtf": [
+    "texture dependency of materials/models/itemz/round.vmt"
+  ],
+  "materials/models/itemz/round_n.vtf": [
+    "texture dependency of materials/models/itemz/round.vmt"
+  ],
+  "materials/models/leakwep/v_han3/v_hand_sheet.vmt": [
+    "GMod material for models/rtb_weapons/v_sniper.mdl"
+  ],
+  "materials/models/leakwep/v_han3/v_hand_sheet.vtf": [
+    "texture dependency of materials/models/leakwep/v_han3/v_hand_sheet.vmt",
+    "texture dependency of materials/models/weapons/v_hng/v_hand_sheet.vmt"
+  ],
+  "materials/models/leakwep/v_han3/v_hand_sheet_normal.vtf": [
+    "texture dependency of materials/models/leakwep/v_han3/v_hand_sheet.vmt",
+    "texture dependency of materials/models/weapons/v_hng/v_hand_sheet.vmt"
+  ],
+  "materials/models/player/ff37police/antenna.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/antenna.vtf": [
+    "texture dependency of materials/models/player/ff37police/antenna.vmt"
+  ],
+  "materials/models/player/ff37police/antenna_illum.vtf": [
+    "texture dependency of materials/models/player/ff37police/antenna.vmt"
+  ],
+  "materials/models/player/ff37police/antenna_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/antenna.vmt"
+  ],
+  "materials/models/player/ff37police/arm.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/arm.vtf": [
+    "texture dependency of materials/models/player/ff37police/arm.vmt"
+  ],
+  "materials/models/player/ff37police/arm_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/arm.vmt"
+  ],
+  "materials/models/player/ff37police/back.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/back.vtf": [
+    "texture dependency of materials/models/player/ff37police/back.vmt"
+  ],
+  "materials/models/player/ff37police/back_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/back.vmt"
+  ],
+  "materials/models/player/ff37police/chest.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/chest.vtf": [
+    "texture dependency of materials/models/player/ff37police/chest.vmt"
+  ],
+  "materials/models/player/ff37police/chest_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/chest.vmt"
+  ],
+  "materials/models/player/ff37police/coatinside.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/coatinside.vtf": [
+    "texture dependency of materials/models/player/ff37police/coatinside.vmt"
+  ],
+  "materials/models/player/ff37police/coatinside_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/coatinside.vmt"
+  ],
+  "materials/models/player/ff37police/ear.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/ear.vtf": [
+    "texture dependency of materials/models/player/ff37police/ear.vmt"
+  ],
+  "materials/models/player/ff37police/ear_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/ear.vmt"
+  ],
+  "materials/models/player/ff37police/eartrim.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/eartrim.vtf": [
+    "texture dependency of materials/models/player/ff37police/eartrim.vmt"
+  ],
+  "materials/models/player/ff37police/eartrim_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/eartrim.vmt"
+  ],
+  "materials/models/player/ff37police/glove.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/glove.vtf": [
+    "texture dependency of materials/models/player/ff37police/glove.vmt"
+  ],
+  "materials/models/player/ff37police/glove_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/glove.vmt"
+  ],
+  "materials/models/player/ff37police/head.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/head.vtf": [
+    "texture dependency of materials/models/player/ff37police/head.vmt",
+    "texture dependency of materials/models/player/ff37police/head2.vmt"
+  ],
+  "materials/models/player/ff37police/head2.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/head_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/head.vmt"
+  ],
+  "materials/models/player/ff37police/headback.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/headback.vtf": [
+    "texture dependency of materials/models/player/ff37police/headback.vmt"
+  ],
+  "materials/models/player/ff37police/headback_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/headback.vmt"
+  ],
+  "materials/models/player/ff37police/lilgreen.vtf": [
+    "texture dependency of materials/models/player/ff37police/radio.vmt"
+  ],
+  "materials/models/player/ff37police/lilred.vtf": [
+    "texture dependency of materials/models/player/ff37police/antenna.vmt"
+  ],
+  "materials/models/player/ff37police/logoarm.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/logoarm.vtf": [
+    "texture dependency of materials/models/player/ff37police/logoarm.vmt"
+  ],
+  "materials/models/player/ff37police/logoarm_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/logoarm.vmt"
+  ],
+  "materials/models/player/ff37police/metrocop_boots.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/metrocop_boots.vtf": [
+    "texture dependency of materials/models/player/ff37police/metrocop_boots.vmt"
+  ],
+  "materials/models/player/ff37police/metrocop_boots_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/metrocop_boots.vmt"
+  ],
+  "materials/models/player/ff37police/mouth.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/mouth.vtf": [
+    "texture dependency of materials/models/player/ff37police/mouth.vmt"
+  ],
+  "materials/models/player/ff37police/mouth_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/mouth.vmt"
+  ],
+  "materials/models/player/ff37police/mouthlow.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/mouthlow.vtf": [
+    "texture dependency of materials/models/player/ff37police/mouthlow.vmt"
+  ],
+  "materials/models/player/ff37police/mouthlow_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/mouthlow.vmt"
+  ],
+  "materials/models/player/ff37police/mouthtrim.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/mouthtrim.vtf": [
+    "texture dependency of materials/models/player/ff37police/mouthtrim.vmt"
+  ],
+  "materials/models/player/ff37police/mouthtrim_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/mouthtrim.vmt"
+  ],
+  "materials/models/player/ff37police/palm.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/palm.vtf": [
+    "texture dependency of materials/models/player/ff37police/palm.vmt"
+  ],
+  "materials/models/player/ff37police/palm_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/palm.vmt"
+  ],
+  "materials/models/player/ff37police/pantsfront.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/pantsfront.vtf": [
+    "texture dependency of materials/models/player/ff37police/pantsfront.vmt"
+  ],
+  "materials/models/player/ff37police/pantsfront_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/pantsfront.vmt"
+  ],
+  "materials/models/player/ff37police/radio.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/radio.vtf": [
+    "texture dependency of materials/models/player/ff37police/radio.vmt"
+  ],
+  "materials/models/player/ff37police/radio_illum.vtf": [
+    "texture dependency of materials/models/player/ff37police/radio.vmt"
+  ],
+  "materials/models/player/ff37police/radio_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/radio.vmt"
+  ],
+  "materials/models/player/ff37police/sole.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/sole.vtf": [
+    "texture dependency of materials/models/player/ff37police/sole.vmt"
+  ],
+  "materials/models/player/ff37police/tail.vmt": [
+    "GMod material for models/player/ff37tc_police.mdl"
+  ],
+  "materials/models/player/ff37police/tail.vtf": [
+    "texture dependency of materials/models/player/ff37police/tail.vmt"
+  ],
+  "materials/models/player/ff37police/tail_norm.vtf": [
+    "texture dependency of materials/models/player/ff37police/tail.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/arm.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/arm.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/arm.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/arm2.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/arm2.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/arm2.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/arm2_wasteland.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/arm2_wasteland.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/arm2_wasteland.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/arm_wasteland.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/arm_wasteland.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/arm_wasteland.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/filter.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/filter.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/filter.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/glass.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/player_chrome1.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/hand.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/hand.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/hand.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/hood.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/hood.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/hood.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/hood_wasteland.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/hood_wasteland.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/hood_wasteland.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/leg.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/leg.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/leg.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/leg_wasteland.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/leg_wasteland.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/leg_wasteland.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/mask.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/mask.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/mask.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/player_chrome1.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/player_chrome1.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/player_chrome1.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/shoe.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/shoe.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/shoe.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/torso.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/torso.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/torso.vmt"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/torso_wasteland.vmt": [
+    "GMod material for models/player/thefunnymann/gritty/gasmask_pm.mdl"
+  ],
+  "materials/models/player/thefunnymann/gritty/gasmask/torso_wasteland.vtf": [
+    "texture dependency of materials/models/player/thefunnymann/gritty/gasmask/torso_wasteland.vmt"
+  ],
+  "materials/models/rtb_weapons/v_sniper/fisheyelens.vmt": [
+    "GMod material for models/rtb_weapons/v_sniper.mdl"
+  ],
+  "materials/models/rtb_weapons/v_sniper/fisheyelens.vtf": [
+    "texture dependency of materials/models/rtb_weapons/v_sniper/fisheyelens.vmt"
+  ],
+  "materials/models/rtb_weapons/v_sniper/fisheyelens_normal.vtf": [
+    "texture dependency of materials/models/rtb_weapons/v_sniper/fisheyelens.vmt"
+  ],
+  "materials/models/rtb_weapons/v_sniper/reciever.vmt": [
+    "GMod material for models/rtb_weapons/v_sniper.mdl"
+  ],
+  "materials/models/rtb_weapons/v_sniper/reciever.vtf": [
+    "texture dependency of materials/models/rtb_weapons/v_sniper/reciever.vmt"
+  ],
+  "materials/models/rtb_weapons/v_sniper/reciever_normal.vtf": [
+    "texture dependency of materials/models/rtb_weapons/v_sniper/reciever.vmt"
+  ],
+  "materials/models/rtb_weapons/v_sniper/scope.vmt": [
+    "GMod material for models/rtb_weapons/v_sniper.mdl"
+  ],
+  "materials/models/rtb_weapons/v_sniper/scope.vtf": [
+    "texture dependency of materials/models/rtb_weapons/v_sniper/scope.vmt"
+  ],
+  "materials/models/rtb_weapons/v_sniper/scope_normal.vtf": [
+    "texture dependency of materials/models/rtb_weapons/v_sniper/scope.vmt"
+  ],
+  "materials/models/rtb_weapons/w_sniper/sniper3.vmt": [
+    "GMod material for models/rtb_weapons/w_sniper.mdl"
+  ],
+  "materials/models/rtb_weapons/w_sniper/sniper4.vtf": [
+    "texture dependency of materials/models/rtb_weapons/w_sniper/sniper3.vmt"
+  ],
+  "materials/models/rtb_weapons/w_sniper/sniper4_normal.vtf": [
+    "texture dependency of materials/models/rtb_weapons/w_sniper/sniper3.vmt"
+  ],
+  "materials/models/weapons/metal_detail.vtf": [
+    "texture dependency of materials/models/items/ml_grenade.vmt",
+    "texture dependency of materials/models/items_leak/buckshot.vmt",
+    "texture dependency of materials/models/items_leak/largeboxbrounds.vmt",
+    "texture dependency of materials/models/items_leak/largeboxmrounds.vmt",
+    "texture dependency of materials/models/items_leak/largeboxsrounds.vmt",
+    "texture dependency of materials/models/itemz/boxsniperrounds.vmt",
+    "texture dependency of materials/models/itemz/round.vmt",
+    "texture dependency of materials/models/weapons/v_hng/ammobox.vmt",
+    "texture dependency of materials/models/weapons/v_hng/barrel assembly.vmt",
+    "texture dependency of materials/models/weapons/v_hng/barrel handle.vmt",
+    "texture dependency of materials/models/weapons/v_hng/barrel ring.vmt",
+    "texture dependency of materials/models/weapons/v_hng/bipod.vmt",
+    "texture dependency of materials/models/weapons/v_hng/charging handle.vmt",
+    "texture dependency of materials/models/weapons/v_hng/handle.vmt",
+    "texture dependency of materials/models/weapons/v_hng/rear reciever.vmt",
+    "texture dependency of materials/models/weapons/v_hng/round.vmt",
+    "texture dependency of materials/models/weapons/v_hng/scope.vmt",
+    "texture dependency of materials/models/weapons/v_hng/upper reciever.vmt",
+    "texture dependency of materials/models/weapons/v_rocket_leak/details.vmt",
+    "texture dependency of materials/models/weapons/v_rocket_leak/mainbody.vmt",
+    "texture dependency of materials/models/weapons/v_rocket_leak/scope.vmt",
+    "texture dependency of materials/models/weapons/w_hopwir3/ball_sphere.vmt"
+  ],
+  "materials/models/weapons/v_0icw/v_oicw_sheet.vmt": [
+    "GMod material for models/weapons/v_0icw.mdl"
+  ],
+  "materials/models/weapons/v_0icw/v_oicw_sheet.vtf": [
+    "texture dependency of materials/models/weapons/v_0icw/v_oicw_sheet.vmt"
+  ],
+  "materials/models/weapons/v_0icw/v_oicw_sheet_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_0icw/v_oicw_sheet.vmt"
+  ],
+  "materials/models/weapons/v_4r1/texture1.vmt": [
+    "GMod material for models/weapons/v_a21.mdl"
+  ],
+  "materials/models/weapons/v_4r1/texture1.vtf": [
+    "texture dependency of materials/models/weapons/v_4r1/texture1.vmt"
+  ],
+  "materials/models/weapons/v_4r1/texture1_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_4r1/texture1.vmt"
+  ],
+  "materials/models/weapons/v_5mg2/v_smg1_sheet.vmt": [
+    "GMod material for models/weapons/smg2/v_5mg2.mdl"
+  ],
+  "materials/models/weapons/v_5mg2/v_smg1_sheet.vtf": [
+    "texture dependency of materials/models/weapons/v_5mg2/v_smg1_sheet.vmt"
+  ],
+  "materials/models/weapons/v_5mg2/v_smg1_sheet_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_5mg2/v_smg1_sheet.vmt"
+  ],
+  "materials/models/weapons/v_5mg3/magazine.vtf": [
+    "texture dependency of materials/models/weapons/v_5mg3/texture4.vmt"
+  ],
+  "materials/models/weapons/v_5mg3/magazine_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_5mg3/texture4.vmt"
+  ],
+  "materials/models/weapons/v_5mg3/mp72.vtf": [
+    "texture dependency of materials/models/weapons/v_5mg3/texture2.vmt"
+  ],
+  "materials/models/weapons/v_5mg3/mp7_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_5mg3/texture2.vmt"
+  ],
+  "materials/models/weapons/v_5mg3/noise.vtf": [
+    "texture dependency of materials/models/weapons/v_5mg3/texture5.vmt"
+  ],
+  "materials/models/weapons/v_5mg3/reddot.vtf": [
+    "texture dependency of materials/models/weapons/v_5mg3/texture5.vmt"
+  ],
+  "materials/models/weapons/v_5mg3/texture2.vmt": [
+    "GMod material for models/weapons/v_5mg2.mdl"
+  ],
+  "materials/models/weapons/v_5mg3/texture4.vmt": [
+    "GMod material for models/weapons/v_5mg2.mdl"
+  ],
+  "materials/models/weapons/v_5mg3/texture5.vmt": [
+    "GMod material for models/weapons/v_5mg2.mdl"
+  ],
+  "materials/models/weapons/v_5mg3/w_smg2.vmt": [
+    "GMod material for models/weapons/w_smg3.mdl"
+  ],
+  "materials/models/weapons/v_5mg3/w_smg2.vtf": [
+    "texture dependency of materials/models/weapons/v_5mg3/w_smg2.vmt"
+  ],
+  "materials/models/weapons/v_5mg3/w_smg2specularmask.vtf": [
+    "texture dependency of materials/models/weapons/v_5mg3/w_smg2.vmt"
+  ],
+  "materials/models/weapons/v_cremato2/immolator.vmt": [
+    "GMod material for models/weapons/v_cremato2.mdl"
+  ],
+  "materials/models/weapons/v_cremato2/immolator.vtf": [
+    "texture dependency of materials/models/weapons/v_cremato2/immolator.vmt"
+  ],
+  "materials/models/weapons/v_cremato2/immolator_n.vtf": [
+    "texture dependency of materials/models/weapons/v_cremato2/immolator.vmt"
+  ],
+  "materials/models/weapons/v_flar3gun/barrel_cyl.vmt": [
+    "GMod material for models/weapons/v_flar3gun.mdl"
+  ],
+  "materials/models/weapons/v_flar3gun/barrel_cyl.vtf": [
+    "texture dependency of materials/models/weapons/v_flar3gun/barrel_cyl.vmt"
+  ],
+  "materials/models/weapons/v_flar3gun/barrel_cyl_n.vtf": [
+    "texture dependency of materials/models/weapons/v_flar3gun/barrel_cyl.vmt"
+  ],
+  "materials/models/weapons/v_flar3gun/cap.vmt": [
+    "GMod material for models/weapons/v_flar3gun.mdl"
+  ],
+  "materials/models/weapons/v_flar3gun/cap.vtf": [
+    "texture dependency of materials/models/weapons/v_flar3gun/cap.vmt"
+  ],
+  "materials/models/weapons/v_flar3gun/handle_side.vmt": [
+    "GMod material for models/weapons/v_flar3gun.mdl"
+  ],
+  "materials/models/weapons/v_flar3gun/handle_side.vtf": [
+    "texture dependency of materials/models/weapons/v_flar3gun/handle_side.vmt"
+  ],
+  "materials/models/weapons/v_flar3gun/handle_side_n.vtf": [
+    "texture dependency of materials/models/weapons/v_flar3gun/handle_side.vmt"
+  ],
+  "materials/models/weapons/v_flar3gun/handle_uvw.vmt": [
+    "GMod material for models/weapons/v_flar3gun.mdl"
+  ],
+  "materials/models/weapons/v_flar3gun/handle_uvw.vtf": [
+    "texture dependency of materials/models/weapons/v_flar3gun/handle_uvw.vmt"
+  ],
+  "materials/models/weapons/v_flar3gun/handle_uvw_n.vtf": [
+    "texture dependency of materials/models/weapons/v_flar3gun/handle_uvw.vmt"
+  ],
+  "materials/models/weapons/v_flar3gun/main_side.vmt": [
+    "GMod material for models/weapons/v_flar3gun.mdl"
+  ],
+  "materials/models/weapons/v_flar3gun/main_side.vtf": [
+    "texture dependency of materials/models/weapons/v_flar3gun/main_side.vmt"
+  ],
+  "materials/models/weapons/v_flar3gun/main_side_n.vtf": [
+    "texture dependency of materials/models/weapons/v_flar3gun/main_side.vmt"
+  ],
+  "materials/models/weapons/v_flar3gun/shellside.vmt": [
+    "GMod material for models/weapons/v_flar3gun.mdl"
+  ],
+  "materials/models/weapons/v_flar3gun/shellside.vtf": [
+    "texture dependency of materials/models/weapons/v_flar3gun/shellside.vmt"
+  ],
+  "materials/models/weapons/v_hng/ammobox.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/ammobox.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/ammobox.vmt"
+  ],
+  "materials/models/weapons/v_hng/ammobox_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/ammobox.vmt"
+  ],
+  "materials/models/weapons/v_hng/barrel assembly.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/barrel assembly.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/barrel assembly.vmt"
+  ],
+  "materials/models/weapons/v_hng/barrel assembly_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/barrel assembly.vmt"
+  ],
+  "materials/models/weapons/v_hng/barrel handle.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/barrel handle.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/barrel handle.vmt"
+  ],
+  "materials/models/weapons/v_hng/barrel handle_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/barrel handle.vmt"
+  ],
+  "materials/models/weapons/v_hng/barrel ring.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/barrel ring.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/barrel ring.vmt"
+  ],
+  "materials/models/weapons/v_hng/barrel ring_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/barrel ring.vmt"
+  ],
+  "materials/models/weapons/v_hng/bipod.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/bipod.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/bipod.vmt"
+  ],
+  "materials/models/weapons/v_hng/bipod_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/bipod.vmt"
+  ],
+  "materials/models/weapons/v_hng/charging handle.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/charging handle.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/charging handle.vmt"
+  ],
+  "materials/models/weapons/v_hng/charging handle_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/charging handle.vmt"
+  ],
+  "materials/models/weapons/v_hng/handle.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/handle.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/handle.vmt"
+  ],
+  "materials/models/weapons/v_hng/handle_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/handle.vmt"
+  ],
+  "materials/models/weapons/v_hng/rear reciever.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/rear reciever.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/rear reciever.vmt"
+  ],
+  "materials/models/weapons/v_hng/rear reciever_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/rear reciever.vmt"
+  ],
+  "materials/models/weapons/v_hng/round.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/round.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/round.vmt"
+  ],
+  "materials/models/weapons/v_hng/round_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/round.vmt"
+  ],
+  "materials/models/weapons/v_hng/scope.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/scope.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/scope.vmt"
+  ],
+  "materials/models/weapons/v_hng/scope_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/scope.vmt"
+  ],
+  "materials/models/weapons/v_hng/upper reciever.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_hng/upper reciever.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/upper reciever.vmt"
+  ],
+  "materials/models/weapons/v_hng/upper reciever_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_hng/upper reciever.vmt"
+  ],
+  "materials/models/weapons/v_hng/v_hand_sheet.vmt": [
+    "GMod material for models/weapons/v_hng.mdl"
+  ],
+  "materials/models/weapons/v_iceax3/v_iceaxe_d15.vmt": [
+    "GMod material for models/weapons/v_iceax3.mdl"
+  ],
+  "materials/models/weapons/v_iceax3/v_iceaxe_d15.vtf": [
+    "texture dependency of materials/models/weapons/v_iceax3/v_iceaxe_d15.vmt"
+  ],
+  "materials/models/weapons/v_iceax3/v_iceaxe_n15.vtf": [
+    "texture dependency of materials/models/weapons/v_iceax3/v_iceaxe_d15.vmt"
+  ],
+  "materials/models/weapons/v_rocket_leak/details.vmt": [
+    "GMod material for models/weapons/v_lsr.mdl"
+  ],
+  "materials/models/weapons/v_rocket_leak/details.vtf": [
+    "texture dependency of materials/models/weapons/v_rocket_leak/details.vmt"
+  ],
+  "materials/models/weapons/v_rocket_leak/details_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_rocket_leak/details.vmt"
+  ],
+  "materials/models/weapons/v_rocket_leak/lense.vmt": [
+    "GMod material for models/weapons/v_lsr.mdl"
+  ],
+  "materials/models/weapons/v_rocket_leak/lense.vtf": [
+    "texture dependency of materials/models/weapons/v_rocket_leak/lense.vmt"
+  ],
+  "materials/models/weapons/v_rocket_leak/lense_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_rocket_leak/lense.vmt"
+  ],
+  "materials/models/weapons/v_rocket_leak/mainbody.vmt": [
+    "GMod material for models/weapons/v_lsr.mdl"
+  ],
+  "materials/models/weapons/v_rocket_leak/mainbody.vtf": [
+    "texture dependency of materials/models/weapons/v_rocket_leak/mainbody.vmt"
+  ],
+  "materials/models/weapons/v_rocket_leak/mainbody_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_rocket_leak/mainbody.vmt"
+  ],
+  "materials/models/weapons/v_rocket_leak/scope.vmt": [
+    "GMod material for models/weapons/v_lsr.mdl"
+  ],
+  "materials/models/weapons/v_rocket_leak/scope.vtf": [
+    "texture dependency of materials/models/weapons/v_rocket_leak/scope.vmt"
+  ],
+  "materials/models/weapons/v_rocket_leak/scope_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_rocket_leak/scope.vmt"
+  ],
+  "materials/models/weapons/v_shotgum/foregrip.vmt": [
+    "GMod material for models/weapons/v_shotgun_old.mdl"
+  ],
+  "materials/models/weapons/v_shotgum/foregrip.vtf": [
+    "texture dependency of materials/models/weapons/v_shotgum/foregrip.vmt"
+  ],
+  "materials/models/weapons/v_shotgum/foregrip_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_shotgum/foregrip.vmt"
+  ],
+  "materials/models/weapons/v_shotgum/main.vmt": [
+    "GMod material for models/weapons/v_shotgun_old.mdl"
+  ],
+  "materials/models/weapons/v_shotgum/main.vtf": [
+    "texture dependency of materials/models/weapons/v_shotgum/main.vmt"
+  ],
+  "materials/models/weapons/v_shotgum/main_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_shotgum/main.vmt"
+  ],
+  "materials/models/weapons/v_shotgum/nearpc.vmt": [
+    "GMod material for models/weapons/v_shotgun_old.mdl"
+  ],
+  "materials/models/weapons/v_shotgum/nearpc.vtf": [
+    "texture dependency of materials/models/weapons/v_shotgum/nearpc.vmt"
+  ],
+  "materials/models/weapons/v_shotgum/nearpc_normal.vtf": [
+    "texture dependency of materials/models/weapons/v_shotgum/nearpc.vmt"
+  ],
+  "materials/models/weapons/v_shotgum/tritium.vmt": [
+    "GMod material for models/weapons/v_shotgun_old.mdl"
+  ],
+  "materials/models/weapons/v_shotgum/tritium.vtf": [
+    "texture dependency of materials/models/weapons/v_shotgum/tritium.vmt"
+  ],
+  "materials/models/weapons/w_hopwir3/ball_sphere.vmt": [
+    "GMod material for models/weapons/betaweapons/w_hopwire.mdl"
+  ],
+  "materials/models/weapons/w_hopwir3/ball_sphere.vtf": [
+    "texture dependency of materials/models/weapons/w_hopwir3/ball_sphere.vmt"
+  ],
+  "materials/models/weapons/w_hopwir3/hopwire_ball_n.vtf": [
+    "texture dependency of materials/models/weapons/w_hopwir3/ball_sphere.vmt"
+  ],
+  "materials/models/weapons/w_molot0v/molotov.vmt": [
+    "GMod material for models/weapons/v_molot0v.mdl"
+  ],
+  "materials/models/weapons/w_molot0v/molotov.vtf": [
+    "texture dependency of materials/models/weapons/w_molot0v/molotov.vmt"
+  ],
+  "materials/models/weapons/w_molot0v/molotov_normal.vtf": [
+    "texture dependency of materials/models/weapons/w_molot0v/molotov.vmt"
+  ],
+  "materials/models/weapons/w_molot0v/rag.vmt": [
+    "GMod material for models/weapons/v_molot0v.mdl"
+  ],
+  "materials/models/weapons/w_molot0v/rag.vtf": [
+    "texture dependency of materials/models/weapons/w_molot0v/rag.vmt"
+  ],
+  "materials/models/weapons/w_molot0v/rag_normal.vtf": [
+    "texture dependency of materials/models/weapons/w_molot0v/rag.vmt"
+  ],
+  "materials/models/weapons/w_oicw/w_oicw.vmt": [
+    "GMod material for models/weapons/w_oicw.mdl"
+  ],
+  "materials/models/weapons/w_oicw/w_oicw.vtf": [
+    "texture dependency of materials/models/weapons/w_oicw/w_oicw.vmt"
+  ],
+  "materials/models/weapons/w_oicw/w_oicw_normal.vtf": [
+    "texture dependency of materials/models/weapons/w_oicw/w_oicw.vmt"
+  ],
+  "materials/models/weapons/w_smg2/w_smg1.vmt": [
+    "GMod material for models/weapons/smg2/w_smg2.mdl"
+  ],
+  "materials/models/weapons/w_smg2/w_smg1.vtf": [
+    "texture dependency of materials/models/weapons/w_smg2/w_smg1.vmt"
+  ],
+  "materials/models/weapons/w_smg2/w_smg1_normal.vtf": [
+    "texture dependency of materials/models/weapons/w_smg2/w_smg1.vmt"
+  ],
+  "materials/models/zombie/blankaugments.vmt": [
+    "GMod material for models/zombie/fast_torso.mdl"
+  ],
+  "materials/models/zombie/blankaugments.vtf": [
+    "texture dependency of materials/models/zombie/blankaugments.vmt"
+  ],
+  "materials/models/zombie/blankskull.vmt": [
+    "GMod material for models/zombie/fast_torso.mdl"
+  ],
+  "materials/models/zombie/blankskull.vtf": [
+    "texture dependency of materials/models/zombie/blankskull.vmt"
+  ],
+  "materials/models/zombie/combinesoldiersheet_zombine.vmt": [
+    "GMod material for models/zombie/fast_torso.mdl"
+  ],
+  "materials/models/zombie/combinesoldiersheet_zombine.vtf": [
+    "texture dependency of materials/models/zombie/combinesoldiersheet_zombine.vmt"
+  ],
+  "materials/models/zombie/combinesoldiersheet_zombine_normal.vtf": [
+    "texture dependency of materials/models/zombie/combinesoldiersheet_zombine.vmt"
+  ],
+  "materials/models/zombie/combinesoldiersheet_zombine_phong.vtf": [
+    "texture dependency of materials/models/zombie/combinesoldiersheet_zombine.vmt"
+  ],
+  "materials/models/zombie/fast_zombie_combine.vmt": [
+    "GMod material for models/zombie/fast_torso.mdl"
+  ],
+  "materials/models/zombie/fast_zombie_combine.vtf": [
+    "texture dependency of materials/models/zombie/fast_zombie_combine.vmt"
+  ],
+  "materials/models/zombie/fast_zombine_new.vmt": [
+    "GMod material for models/zombie/fast_torso.mdl"
+  ],
+  "materials/models/zombie/fast_zombine_new.vtf": [
+    "texture dependency of materials/models/zombie/fast_zombine_new.vmt"
+  ],
+  "materials/models/zombie/fast_zombine_new_normal.vtf": [
+    "texture dependency of materials/models/zombie/fast_zombine_new.vmt"
+  ],
+  "materials/models/zombie/fastzombineclothes.vmt": [
+    "GMod material for models/zombie/fast_torso.mdl"
+  ],
+  "materials/models/zombie/fastzombineclothes.vtf": [
+    "texture dependency of materials/models/zombie/fastzombineclothes.vmt"
+  ],
+  "materials/models/zombie/fastzombineclothes_normal.vtf": [
+    "texture dependency of materials/models/zombie/fastzombineclothes.vmt"
+  ],
+  "materials/models/zombie_classic/zombie_classic.vmt": [
+    "GMod material for models/zombie/classic.mdl"
+  ],
+  "materials/models/zombie_classic/zombie_classic.vtf": [
+    "texture dependency of materials/models/zombie_classic/zombie_classic.vmt"
+  ],
+  "materials/models/zombie_classic/zombie_classic_normal.vtf": [
+    "texture dependency of materials/models/zombie_classic/zombie_classic.vmt"
+  ],
+  "materials/models/zombie_fast/allinonebacup2.vmt": [
+    "GMod material for models/animations/zombiefastcut.mdl"
+  ],
+  "materials/particle/flamethrowerfire/flamethrowerfire102.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/particle/flamethrowerfire/flamethrowerfire102.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/particle/smoke1/smoke1_nofog.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/particle/snow_mi.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/particle/snow_mi.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/particle/warp_rain.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/particle/warp_ripple3.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/particle/warp_ripple3_normal.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/particle/water_drop.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/particle/water_drop.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/skinexclusive/bottomrightgripet.png": [
+    "explicit runtime material"
+  ],
+  "materials/skinexclusive/icon_steam.png": [
+    "explicit runtime material"
+  ],
+  "materials/sprites/gonomespit.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/sprites/gonomespit.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/vgui/hud/tfa_betahud/0.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/0.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/0.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/1.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/1.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/1.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/2.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/2.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/2.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/3.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/3.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/3.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/4.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/4.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/4.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/5.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/5.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/5.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/6.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/6.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/6.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/7.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/7.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/7.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/8.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/8.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/8.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/9.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/9.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/9.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/ammo.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/ammo.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/ammo.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/bar.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/bar.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/bar.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/blank1.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/blank1.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/blank1.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/blank2.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/blank2.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/blank2.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/health.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/health.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/health.vmt"
+  ],
+  "materials/vgui/hud/tfa_betahud/hev.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/vgui/hud/tfa_betahud/hev.vtf": [
+    "texture dependency of materials/vgui/hud/tfa_betahud/hev.vmt"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_blue.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_blue.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_green.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_green.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_oil.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_oil.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_orange.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_orange.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_purple.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_purple.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_red.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_red.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_white.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_white.vtf": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_yellow.vmt": [
+    "registered particle/effect support material"
+  ],
+  "materials/vj_base/particle/vj_bloodpool_yellow.vtf": [
+    "registered particle/effect support material"
+  ],
+  "models/animations/headcrabtakeoveranimation.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/headcrabtakeoveranimation.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/headcrabtakeoveranimation.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/animations/headcrabtakeoveranimation.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/animations/hitbox.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/hitbox.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/hitbox.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/animations/hitbox.phy": [
+    "explicit runtime model family"
+  ],
+  "models/animations/hitbox.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombieclassiccut.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombieclassiccut.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombieclassiccut.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombieclassiccut.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiefastcut.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiefastcut.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiefastcut.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiefastcut.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiepoisoncut.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiepoisoncut.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiepoisoncut.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiepoisoncut.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiesoldiercut.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiesoldiercut.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiesoldiercut.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiesoldiercut.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiesoldiertorsocut.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiesoldiertorsocut.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiesoldiertorsocut.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/animations/zombiesoldiertorsocut.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/combine_flags/combine_flags.dx80.vtx": [
+    "user-protected Combine flag model family",
+    "user-protected Combine prop pack"
+  ],
+  "models/combine_flags/combine_flags.dx90.vtx": [
+    "user-protected Combine flag model family",
+    "user-protected Combine prop pack"
+  ],
+  "models/combine_flags/combine_flags.mdl": [
+    "user-protected Combine flag model family",
+    "user-protected Combine prop pack"
+  ],
+  "models/combine_flags/combine_flags.phy": [
+    "user-protected Combine flag model family",
+    "user-protected Combine prop pack"
+  ],
+  "models/combine_flags/combine_flags.sw.vtx": [
+    "user-protected Combine flag model family",
+    "user-protected Combine prop pack"
+  ],
+  "models/combine_flags/combine_flags.vvd": [
+    "user-protected Combine flag model family",
+    "user-protected Combine prop pack"
+  ],
+  "models/combine_statue/combine_statue.dx80.vtx": [
+    "user-protected Combine prop pack",
+    "user-protected Combine statue model family"
+  ],
+  "models/combine_statue/combine_statue.dx90.vtx": [
+    "user-protected Combine prop pack",
+    "user-protected Combine statue model family"
+  ],
+  "models/combine_statue/combine_statue.mdl": [
+    "user-protected Combine prop pack",
+    "user-protected Combine statue model family"
+  ],
+  "models/combine_statue/combine_statue.phy": [
+    "user-protected Combine prop pack",
+    "user-protected Combine statue model family"
+  ],
+  "models/combine_statue/combine_statue.sw.vtx": [
+    "user-protected Combine prop pack",
+    "user-protected Combine statue model family"
+  ],
+  "models/combine_statue/combine_statue.vvd": [
+    "user-protected Combine prop pack",
+    "user-protected Combine statue model family"
+  ],
+  "models/items/boxbuckshot_leak.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxbuckshot_leak.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxbuckshot_leak.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxbuckshot_leak.phy": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxbuckshot_leak.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxbuckshot_leak.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxflarez.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxflarez.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxflarez.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxflarez.phy": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxflarez.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxflarez.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxsniperroundz.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxsniperroundz.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxsniperroundz.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxsniperroundz.phy": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxsniperroundz.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/boxsniperroundz.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxbrounds.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxbrounds.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxbrounds.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxbrounds.phy": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxbrounds.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxbrounds.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxmrounds.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxmrounds.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxmrounds.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxmrounds.phy": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxmrounds.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxmrounds.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxsrounds.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxsrounds.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxsrounds.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxsrounds.phy": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxsrounds.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/largeboxsrounds.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/items/ml_missile.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/ml_missile.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/ml_missile.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/items/ml_missile.phy": [
+    "explicit runtime model family"
+  ],
+  "models/items/ml_missile.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/items/ml_missile.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/combine_soldier_hydra_pm.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/combine_soldier_hydra_pm.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/combine_soldier_hydra_pm.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/combine_soldier_hydra_pm.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/combine_soldier_hydra_pm.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/combine_soldier_hydra_pm.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/ff37tc_police.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/ff37tc_police.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/ff37tc_police.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/ff37tc_police.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/ff37tc_police.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/ff37tc_police.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_01.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_01.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_01.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_01.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_01.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_01.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_02.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_02.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_02.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_02.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_02.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_02.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_03.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_03.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_03.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_03.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_03.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_03.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_04.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_04.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_04.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_04.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_04.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_04.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_06.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_06.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_06.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_06.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_06.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_06.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_07.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_07.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_07.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_07.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_07.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/female_07.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_01.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_01.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_01.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_01.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_01.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_01.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_02.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_02.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_02.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_02.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_02.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_02.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_03.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_03.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_03.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_03.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_03.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_03.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_04.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_04.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_04.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_04.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_04.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_04.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_05.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_05.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_05.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_05.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_05.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_05.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_06.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_06.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_06.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_06.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_06.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_06.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_07.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_07.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_07.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_07.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_07.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_07.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_08.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_08.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_08.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_08.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_08.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_08.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_09.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_09.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_09.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_09.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_09.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/group04c/male_09.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/player/thefunnymann/gritty/gasmask_pm.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/thefunnymann/gritty/gasmask_pm.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/player/thefunnymann/gritty/gasmask_pm.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/player/thefunnymann/gritty/gasmask_pm.phy": [
+    "explicit runtime model family"
+  ],
+  "models/player/thefunnymann/gritty/gasmask_pm.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/v_sniper.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/v_sniper.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/v_sniper.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/v_sniper.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/v_sniper.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/w_sniper.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/w_sniper.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/w_sniper.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/w_sniper.phy": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/w_sniper.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/rtb_weapons/w_sniper.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/betaweapons/w_hopwire.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/betaweapons/w_hopwire.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/betaweapons/w_hopwire.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/betaweapons/w_hopwire.phy": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/betaweapons/w_hopwire.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/betaweapons/w_hopwire.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/v_5mg2.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/v_5mg2.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/v_5mg2.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/v_5mg2.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/v_5mg2.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/w_smg2.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/w_smg2.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/w_smg2.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/w_smg2.phy": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/w_smg2.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/smg2/w_smg2.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_0icw.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_0icw.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_0icw.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_0icw.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_0icw.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_5mg2.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_5mg2.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_5mg2.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_5mg2.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_5mg2.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_a21.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_a21.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_a21.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_a21.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_a21.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_cremato2.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_cremato2.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_cremato2.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_cremato2.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_cremato2.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_flar3gun.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_flar3gun.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_flar3gun.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_flar3gun.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_flar3gun.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_hng.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_hng.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_hng.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_hng.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_hng.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_hopwir3.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_hopwir3.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_hopwir3.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_hopwir3.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_hopwir3.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_iceax3.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_iceax3.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_iceax3.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_iceax3.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_iceax3.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_lsr.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_lsr.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_lsr.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_lsr.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_lsr.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_lsr.xbox.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_molot0v.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_molot0v.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_molot0v.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_molot0v.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_molot0v.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_molot0v.xbox.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_shotgun_old.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_shotgun_old.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_shotgun_old.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_shotgun_old.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/v_shotgun_old.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_flaregun.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_flaregun.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_flaregun.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_flaregun.phy": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_flaregun.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_flaregun.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hmg.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hmg.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hmg.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hmg.phy": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hmg.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hmg.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hmg.xbox.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hopwire.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hopwire.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hopwire.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hopwire.phy": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hopwire.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_hopwire.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_iceaxe.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_iceaxe.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_iceaxe.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_iceaxe.phy": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_iceaxe.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_iceaxe.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_immolator.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_immolator.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_immolator.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_immolator.phy": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_immolator.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_immolator.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_molot0v.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_molot0v.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_molot0v.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_molot0v.phy": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_molot0v.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_molot0v.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_oicw.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_oicw.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_oicw.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_oicw.phy": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_oicw.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_oicw.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_smg2.dx80.vtx": [
+    "compiled model dependency of models/weapons/smg2/w_smg2.mdl family"
+  ],
+  "models/weapons/w_smg2.dx90.vtx": [
+    "compiled model dependency of models/weapons/smg2/w_smg2.mdl family"
+  ],
+  "models/weapons/w_smg2.mdl": [
+    "compiled model dependency of models/weapons/smg2/w_smg2.mdl family"
+  ],
+  "models/weapons/w_smg2.phy": [
+    "compiled model dependency of models/weapons/smg2/w_smg2.mdl family"
+  ],
+  "models/weapons/w_smg2.sw.vtx": [
+    "compiled model dependency of models/weapons/smg2/w_smg2.mdl family"
+  ],
+  "models/weapons/w_smg2.vvd": [
+    "compiled model dependency of models/weapons/smg2/w_smg2.mdl family"
+  ],
+  "models/weapons/w_smg3.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_smg3.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_smg3.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_smg3.phy": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_smg3.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/weapons/w_smg3.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/anims_classic.mdl": [
+    "compiled model dependency of models/zombie/classic.mdl family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/anims_classic_torso.mdl": [
+    "compiled model dependency of models/zombie/classic_torso.mdl family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic.ani": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic.dx80.vtx": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic.dx90.vtx": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic.mdl": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic.phy": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic.sw.vtx": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic.vvd": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_legs.dx80.vtx": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_legs.dx90.vtx": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_legs.mdl": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_legs.phy": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_legs.sw.vtx": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_legs.vvd": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_torso.ani": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_torso.dx80.vtx": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_torso.dx90.vtx": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_torso.mdl": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_torso.phy": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_torso.sw.vtx": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/classic_torso.vvd": [
+    "explicit runtime model family",
+    "user-protected regular-zombie replacement"
+  ],
+  "models/zombie/fast_torso.ani": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/fast_torso.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/fast_torso.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/fast_torso.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/fast_torso.phy": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/fast_torso.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/fast_torso.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier.phy": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_animations.ani": [
+    "compiled model dependency of models/zombie/zombie_soldier.mdl family"
+  ],
+  "models/zombie/zombie_soldier_animations.mdl": [
+    "compiled model dependency of models/zombie/zombie_soldier.mdl family"
+  ],
+  "models/zombie/zombie_soldier_legs.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_legs.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_legs.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_legs.phy": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_legs.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_legs.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_torso.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_torso.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_torso.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_torso.phy": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_torso.sw.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/zombie/zombie_soldier_torso.vvd": [
+    "explicit runtime model family"
+  ],
+  "particles/_di_decalreplacements.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/_di_particlestorm.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/_di_various_fx.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/_di_weathereffects.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/advisor.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/advisor_fx.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/airex_particles.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/aurora.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/aurora_sphere2.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/blob.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/bonfire.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/building_explosion.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/chappi_explosion.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/choreo_dog_v_strider.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/choreo_extract.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/choreo_gman.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/choreo_launch.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/clouds.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/combine_fx.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/cremator.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/csgo_fx.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/dark_interval_custom.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/default.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/demo_particle_light.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/devtest.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/door_explosion.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/dust_bombdrop.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/dust_rumble.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/electrical_fx.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/explosion.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/fire.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/fire_custom_1.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/fire_ring.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/fireflow.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/hunter_intro.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/hunter_shield_impact.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/largefire.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/light_rays.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/magnusson_burner.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/missinginformation.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/mortarsynth_fx.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/nmrih_explosions.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/orion_blood.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/particle_storm_fx.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/portals.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/precip_effects1.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/rain.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/rain_fx.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/sand.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/skybox_smoke.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/stalactite.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/steampuff.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/ta_cremator_fx.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/test_grnalpha.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/test_noise.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/vistasmokev1.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/vj_blood1.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/vj_bms_turret.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/vj_explosions1.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/vj_impact1.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/warpshield.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/wasteland_scanner_fx.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/wastelandwind.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/water_blood.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/water_leaks.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/waterdrips.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "particles/waterfall.pcf": [
+    "explicit runtime particle collection",
+    "registered particle collection"
+  ],
+  "sound/beta_music/combinewin.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song14.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song15.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song16.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song19.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song2.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song20_submix0.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song20_submix4.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song29.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song3.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song31.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song32.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song33.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song4.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/hl2_song6.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/beta_music/resistancewin.mp3": [
+    "round/victory music constructed at runtime"
+  ],
+  "sound/combinesoldierconvert.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/convertbackground.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/convertgeneric1.wav": [
+    "constructed runtime sound family sound/convertgeneric*.wav"
+  ],
+  "sound/convertgeneric2.wav": [
+    "constructed runtime sound family sound/convertgeneric*.wav"
+  ],
+  "sound/convertgenericpoison1.wav": [
+    "constructed runtime sound family sound/convertgeneric*.wav",
+    "constructed runtime sound family sound/convertgenericpoison*.wav"
+  ],
+  "sound/convertgenericpoison2.wav": [
+    "constructed runtime sound family sound/convertgeneric*.wav",
+    "constructed runtime sound family sound/convertgenericpoison*.wav"
+  ],
+  "sound/crouched1.wav": [
+    "constructed runtime sound family sound/crouched*.wav"
+  ],
+  "sound/crouched2.wav": [
+    "constructed runtime sound family sound/crouched*.wav"
+  ],
+  "sound/dynamic_prop_sounds/air_conditioner-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/air_conditioner-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/air_conditioner-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/boat_bell-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/boat_bell-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/boat_creak-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/boat_creak-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/boat_creak-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/boat_creak-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/buoy_bell-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/buoy_bell-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/buoy_bell-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/buoy_bell-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/buoy_bell-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/buoy_ring-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/buoy_ring-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/buoy_ring-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/buoy_ring-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/buoy_ring-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/car_debris-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/car_debris-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/car_debris-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/car_debris-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/car_rattle-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/car_rattle-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/car_rattle-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/car_rattle-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/computer_idle-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/computer_idle-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/computer_idle-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/console_borp-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/console_borp-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/console_borp-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/console_borp-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/console_borp-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/dryer_run-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/dryer_run-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/dryer_run-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_chainlink_rattle-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_chainlink_rattle-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_chainlink_rattle-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_chainlink_rattle-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_chainlink_rattle-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_chainlink_rattle-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_chainlink_rattle-07.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_rattle-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_rattle-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_rattle-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fence_rattle-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/flourescent_buzz-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/flourescent_buzz-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/flourescent_buzz-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/flourescent_buzz-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/flourescent_buzz-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fridge_hum-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fridge_hum-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fridge_hum-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fridge_hum-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/fridge_hum-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/generic_machine-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/generic_machine-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/generic_machine-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/generic_radio-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/generic_radio-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/generic_radio-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/generic_radio-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/generic_radio-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/light_flicker-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/light_flicker-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/light_flicker-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/light_flicker-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_cargo_hit-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_cargo_hit-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_cargo_hit-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_cargo_hit-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_cargo_hit-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_cargo_hit-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_drum_settle-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_drum_settle-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_drum_settle-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_drum_settle-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_drum_settle-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_drum_settle-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_drum_settle-07.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_drum_settle-08.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_hit_deep-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_hit_deep-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_hit_deep-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_hit_deep-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_hit_deep-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_hit_deep-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_hit_deep-07.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_hit_deep-08.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metal_hit_deep-09.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metalshelf_creak-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metalshelf_creak-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metalshelf_creak-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/metalshelf_creak-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pipe_hit-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pipe_hit-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pipe_hit-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pipe_hit-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pipe_hit-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_metal-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_metal-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_metal-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_metal-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_metal-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_metal-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_wood-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_wood-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_wood-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_wood-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/pole_wood-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/power_machine-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/power_machine-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/power_machine-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radiator-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radiator-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radiator-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radiator-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radiator-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radiator-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_distort-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_distort-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_distort-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_distort-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_loop1.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_tuning-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_tuning-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_voices-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_voices-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_voices-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_voices-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_voices-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_voices-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/radio_voices-07.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_debris-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_debris-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_debris-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_debris-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_debris-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_debris-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_debris-07.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_debris-08.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_debris-09.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_slide-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_slide-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_slide-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_slide-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/rock_slide-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_activity-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_activity-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_activity-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_activity-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_activity-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_activity-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_activity-07.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_activity-08.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_activity-09.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_bip-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_bip-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_bip-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_bip-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_bip-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/server_bip-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_noise-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_noise-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_noise-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_noise-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_noise-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_noise-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_rattle-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_rattle-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_rattle-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_rattle-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_rattle-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_rattle-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_rattle-07.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/shaft_rattle-08.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/sign_metalscratch-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/sign_metalscratch-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/sign_metalscratch-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/sign_metalscratch-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/sign_metalscratch-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/sign_metalscratch-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/silencefoulcreature.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/transformer_hum-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/transformer_hum-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/transformer_hum-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/transformer_hum-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/transformer_hum-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-07.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-08.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-09.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-10.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-11.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-12.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-13.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_creak-14.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_leaves-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_leaves-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_leaves-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/tree_leaves-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/treewind1.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/treewind2.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/treewind3.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/treewind4.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/vent-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/vent-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/vent-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/vent-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/vent-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/washer_run-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/washer_run-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/washer_run-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/washer_run-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/water_drip_sink_tub1.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/water_drip_sink_tub2.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/water_drip_sink_tub3.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/water_drip_sink_tub4.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/water_drip_sink_tub5.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/watertower-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/watertower-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/watertower-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/watertower-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/watertower-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/watertower-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wind_oneshot-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wind_oneshot-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wind_oneshot-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_creak-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_creak-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_creak-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_creak-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_creak-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-01.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-02.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-03.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-04.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-05.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-06.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-07.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-08.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-09.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-10.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-11.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/dynamic_prop_sounds/wood_int_creak-12.ogg": [
+    "explicit runtime sound"
+  ],
+  "sound/femalecitizenconvert.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/grenadescream1.wav": [
+    "constructed runtime sound family sound/grenadescream*.wav"
+  ],
+  "sound/grenadescream2.wav": [
+    "constructed runtime sound family sound/grenadescream*.wav"
+  ],
+  "sound/malecitizenconvert.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/merge.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/metropoliceconvert.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/npc/fast_zombie/breathe_loop1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/fast_zombie/fz_alert_close1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/fast_zombie/fz_alert_far1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/fast_zombie/fz_frenzy1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/fast_zombie/fz_scream1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/fast_zombie/gurgle_loop1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/fast_zombie/leap1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/fast_zombie/wake1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/alert1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/attack1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/attack2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/attack3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/die1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/die2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/headbite.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/headbite_inverted.wav": [
+    "explicit runtime sound",
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/idle1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/idle2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/idle3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/pain1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/pain2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab/pain3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/alert1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/attack1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/attack2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/attack3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/die1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/die2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/idle1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/idle2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/idle3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/pain1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/pain2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_fast/pain3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_idle1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_idle2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_idle3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_jump1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_jump2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_jump3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_pain1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_pain2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_pain3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_poisonbite1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_poisonbite2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_poisonbite3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_rattle1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_rattle2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_rattle3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_scream1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_scream2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_scream3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_talk1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_talk2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_talk3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_warning1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_warning2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/headcrab_poison/ph_warning3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/foot1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/foot2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/foot3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/moan_loop1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/moan_loop2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/moan_loop3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/moan_loop4.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zo_attack1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zo_attack2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_alert1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_alert2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_alert3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_die1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_die2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_die3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_pain1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_pain2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_pain3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_pain4.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_pain5.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_pain6.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle10.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle11.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle12.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle13.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle14.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle4.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle5.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle6.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle7.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle8.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie/zombie_voice_idle9.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_alert1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_alert2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_breathe_loop1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_breathe_loop2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_call1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_die1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_die2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_idle2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_idle3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_idle4.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_left_foot1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_pain1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_pain2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_pain3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_right_foot1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_throw2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_throw3.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_warn1.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc/zombie_poison/pz_warn2.wav": [
+    "user-protected zombie/headcrab replacement sound"
+  ],
+  "sound/npc_fastzombieidle.wav": [
+    "headcrab-takeover zombietype sound family"
+  ],
+  "sound/npc_fastzombietransform.wav": [
+    "headcrab-takeover zombietype sound family"
+  ],
+  "sound/npc_poisonzombieidle.wav": [
+    "headcrab-takeover zombietype sound family"
+  ],
+  "sound/npc_poisonzombietransform.wav": [
+    "headcrab-takeover zombietype sound family"
+  ],
+  "sound/npc_zombieidle.wav": [
+    "headcrab-takeover zombietype sound family"
+  ],
+  "sound/npc_zombietransform.wav": [
+    "headcrab-takeover zombietype sound family"
+  ],
+  "sound/npc_zombineidle.wav": [
+    "headcrab-takeover zombietype sound family"
+  ],
+  "sound/npc_zombinetransform.wav": [
+    "headcrab-takeover zombietype sound family"
+  ],
+  "sound/playerconvertrare.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/transformbackground1.wav": [
+    "constructed runtime sound family sound/transformbackground*.wav"
+  ],
+  "sound/transformbackground2.wav": [
+    "constructed runtime sound family sound/transformbackground*.wav"
+  ],
+  "sound/weapons/1flaregun/impact.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1iceaxe/iceaxe_swing1.wav": [
+    "constructed runtime sound family sound/weapons/1iceaxe/iceaxe_swing*.wav"
+  ],
+  "sound/weapons/1iceaxe/iceaxe_swing2.wav": [
+    "constructed runtime sound family sound/weapons/1iceaxe/iceaxe_swing*.wav"
+  ],
+  "sound/weapons/1immolator/plasma_shoot.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1molotov/mtov_break1.wav": [
+    "constructed runtime sound family sound/weapons/1molotov/mtov_break*.wav"
+  ],
+  "sound/weapons/1molotov/mtov_break2.wav": [
+    "constructed runtime sound family sound/weapons/1molotov/mtov_break*.wav"
+  ],
+  "sound/weapons/1molotov/mtov_flame1.wav": [
+    "constructed runtime sound family sound/weapons/1molotov/mtov_flame*.wav"
+  ],
+  "sound/weapons/1molotov/mtov_flame2.wav": [
+    "constructed runtime sound family sound/weapons/1molotov/mtov_flame*.wav"
+  ],
+  "sound/weapons/1molotov/mtov_flame3.wav": [
+    "constructed runtime sound family sound/weapons/1molotov/mtov_flame*.wav"
+  ],
+  "sound/weapons/1oicw/ar1_1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1oicw/ar1_3.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1oicw/ar2_fire1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1oicw/ar2_reload2.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1shotgun1/shotgun_cock.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1shotgun1/shotgun_fire1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1shotgun1/shotgun_reload1.wav": [
+    "constructed runtime sound family sound/weapons/1shotgun1/shotgun_reload*.wav",
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1shotgun1/shotgun_reload2.wav": [
+    "constructed runtime sound family sound/weapons/1shotgun1/shotgun_reload*.wav",
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1shotgun1/shotgun_reload3.wav": [
+    "constructed runtime sound family sound/weapons/1shotgun1/shotgun_reload*.wav",
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1shotgun1/shotgun_secondaryfire_doubleblast.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1smg2/44k/smg2_fireburst1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1smg2/npc_smg2_fire1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1smg2/smg2_fire1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1smg2/smg2_fireburst1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1smg2/smg2_reload.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1smg2/switch_burst.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1smg2/switch_single.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1sniper/sniper_fire.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/1sniper/sniper_reload.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/hmg1_9.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/rocket_fire.wav": [
+    "explicit runtime sound"
+  ]
+}

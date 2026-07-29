@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+$basetexture "models/weapons/V_cremato2/immolator"
+$bumpmap "models/weapons/V_cremato2/immolator_n"
+
+$phong "1"
+$phongexponent "4.75"
+$phongboost ".5"	
+$phongfresnelranges	"[0.8 1 10]"
+$phongalbedotint "1"
+$ambientocclusion "1"
+
+$rimlight "0"
+$rimlightboost "1"
+$rimlightexponent "1"
+}
+ 

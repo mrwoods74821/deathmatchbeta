@@ -1,0 +1,10 @@
+ENT.Type = "anim"
+ENT.Base = "base_entity"
+ENT.PrintName = "Rockets"
+ENT.Author = "Battlepope"
+ENT.Spawnable = true
+ENT.AdminSpawnable = true 
+ENT.Category = "Half-Life 2 Beta Ammo"
+ENT.AmmoType = "bp_rocket"
+ENT.Amount = 1
+ENT.Model = "models/items/ml_missile.mdl"

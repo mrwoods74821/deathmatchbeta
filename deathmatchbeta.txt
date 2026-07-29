@@ -1,0 +1,227 @@
+"deathmatchbeta"
+{
+	"base"		"sandbox"
+	"title"		"Deathmatch Beta"
+	"category"	"pvp"
+	"menusystem"	"1"
+
+	"settings"
+	{
+		"1"
+		{
+			"name"			"dmb_round_countdown_time"
+			"text"			"Round countdown (seconds)"
+			"help"			"Time players remain frozen before each round starts."
+			"type"			"Numeric"
+			"default"		"10"
+			"singleplayer"	"1"
+		}
+		"2"
+		{
+			"name"			"dmb_round_active_time"
+			"text"			"Round length (seconds)"
+			"help"			"Maximum duration of an active round."
+			"type"			"Numeric"
+			"default"		"600"
+			"singleplayer"	"1"
+		}
+		"3"
+		{
+			"name"			"dmb_round_result_time"
+			"text"			"Round results duration (seconds)"
+			"help"			"How long the winner and final score remain visible."
+			"type"			"Numeric"
+			"default"		"8"
+			"singleplayer"	"1"
+		}
+		"4"
+		{
+			"name"			"dmb_score_limit"
+			"text"			"Team score limit (0 disables)"
+			"help"			"End a round early when either faction reaches this score."
+			"type"			"Numeric"
+			"default"		"0"
+			"singleplayer"	"1"
+		}
+		"5"
+		{
+			"name"			"dmb_friendly_fire"
+			"text"			"Friendly fire"
+			"help"			"Allow players to damage members of their own faction."
+			"type"			"CheckBox"
+			"default"		"0"
+			"singleplayer"	"1"
+		}
+		"6"
+		{
+			"name"			"dmb_respawn_delay"
+			"text"			"Player respawn delay (seconds)"
+			"help"			"Time dead players wait before respawning."
+			"type"			"Numeric"
+			"default"		"10"
+			"singleplayer"	"1"
+		}
+		"7"
+		{
+			"name"			"dmb_spawn_protection_time"
+			"text"			"Spawn protection (seconds)"
+			"help"			"Duration of movement lock and damage immunity after spawning."
+			"type"			"Numeric"
+			"default"		"1"
+			"singleplayer"	"1"
+		}
+		"8"
+		{
+			"name"			"dmb_safe_spawns"
+			"text"			"Smart safe-spawn selection"
+			"help"			"Score spawn points using enemy sight, distance, zombies, hazards, teammates, recent use, and recent deaths."
+			"type"			"CheckBox"
+			"default"		"1"
+			"singleplayer"	"1"
+		}
+		"9"
+		{
+			"name"			"dmb_safe_spawn_enemy_radius"
+			"text"			"Safe-spawn enemy radius"
+			"help"			"Enemy proximity range used by smart spawn selection."
+			"type"			"Numeric"
+			"default"		"2500"
+			"singleplayer"	"1"
+		}
+		"10"
+		{
+			"name"			"dmb_weapon_respawn_time"
+			"text"			"Weapon and ammo respawn (seconds)"
+			"help"			"Respawn delay for authored weapon and matching ammo pairs."
+			"type"			"Numeric"
+			"default"		"120"
+			"singleplayer"	"1"
+		}
+		"11"
+		{
+			"name"			"dmb_resource_respawn_time"
+			"text"			"Health and armor respawn (seconds)"
+			"help"			"Respawn delay for authored health and armor pickups."
+			"type"			"Numeric"
+			"default"		"180"
+			"singleplayer"	"1"
+		}
+		"12"
+		{
+			"name"			"dmb_zombie_respawn_time"
+			"text"			"Zombie respawn (seconds)"
+			"help"			"Delay before an authored regular zombie initially spawns and respawns after death."
+			"type"			"Numeric"
+			"default"		"60"
+			"singleplayer"	"1"
+		}
+		"13"
+		{
+			"name"			"dmb_zombie_enabled"
+			"text"			"Authored zombie spawning"
+			"help"			"Enable regular zombies from authored zombie points during active rounds."
+			"type"			"CheckBox"
+			"default"		"1"
+			"singleplayer"	"1"
+		}
+		"14"
+		{
+			"name"			"dmb_zombie_max"
+			"text"			"Maximum managed zombies"
+			"help"			"Global safety limit for zombies created by authored spawn points."
+			"type"			"Numeric"
+			"default"		"24"
+			"singleplayer"	"1"
+		}
+		"15"
+		{
+			"name"			"dmb_bots_enabled"
+			"text"			"Smart player bots"
+			"help"			"Automatically create managed player bots that count as normal players."
+			"type"			"CheckBox"
+			"default"		"1"
+			"singleplayer"	"1"
+		}
+		"16"
+		{
+			"name"			"dmb_bots_target_players"
+			"text"			"Target total players"
+			"help"			"Bots fill empty slots until this combined human and bot player count is reached."
+			"type"			"Numeric"
+			"default"		"8"
+			"singleplayer"	"1"
+		}
+		"17"
+		{
+			"name"			"dmb_bots_max"
+			"text"			"Maximum managed bots"
+			"help"			"Maximum number of bots controlled by Deathmatch Beta."
+			"type"			"Numeric"
+			"default"		"8"
+			"singleplayer"	"1"
+		}
+		"18"
+		{
+			"name"			"dmb_bots_difficulty"
+			"text"			"Bot difficulty (1-3)"
+			"help"			"Controls reaction time, aim error, and combat aggression."
+			"type"			"Numeric"
+			"default"		"2"
+			"singleplayer"	"1"
+		}
+		"19"
+		{
+			"name"			"dmb_bots_think_rate"
+			"text"			"Bot decision interval"
+			"help"			"Seconds between bot target and navigation decisions."
+			"type"			"Numeric"
+			"default"		"0.10"
+			"singleplayer"	"1"
+		}
+		"20"
+		{
+			"name"			"dmb_music_volume"
+			"text"			"Round music volume"
+			"help"			"Shared round-music volume from 0 to 1."
+			"type"			"Numeric"
+			"default"		"0.20"
+			"singleplayer"	"1"
+		}
+		"21"
+		{
+			"name"			"dmb_show_round_results"
+			"text"			"Show round-result panel"
+			"help"			"Show the winner, final score, and top players between rounds."
+			"type"			"CheckBox"
+			"default"		"1"
+			"singleplayer"	"1"
+		}
+		"22"
+		{
+			"name"			"dmb_show_killfeed"
+			"text"			"Show custom killfeed"
+			"help"			"Show player, zombie, suicide, team-kill, and environment deaths."
+			"type"			"CheckBox"
+			"default"		"1"
+			"singleplayer"	"1"
+		}
+		"23"
+		{
+			"name"			"dmb_killfeed_time"
+			"text"			"Killfeed display time"
+			"help"			"Seconds each custom killfeed entry remains visible."
+			"type"			"Numeric"
+			"default"		"6"
+			"singleplayer"	"1"
+		}
+		"24"
+		{
+			"name"			"dmb_show_spectator_hud"
+			"text"			"Show spectator controls"
+			"help"			"Show observed teammate, camera mode, and controls while dead."
+			"type"			"CheckBox"
+			"default"		"1"
+			"singleplayer"	"1"
+		}
+	}
+}

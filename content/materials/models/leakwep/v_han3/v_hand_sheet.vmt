@@ -1,0 +1,14 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/leakwep/V_han3/v_hand_sheet"
+	"$bumpmap" "models/leakwep/V_han3/v_hand_sheet_normal"
+
+"$normalmapalphaenvmapmask" 1
+"$envmap" "env_cubemap"
+	"$envmaptint" "[.03 .03 .03]"	
+
+	"$phong" "1"
+		"$phongexponent" "8"
+		"$phongboost"	"3"
+		"$phongfresnelranges"	"[.1 .15 .2]"
+}

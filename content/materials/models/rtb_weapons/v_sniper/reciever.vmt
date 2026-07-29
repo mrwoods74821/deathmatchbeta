@@ -1,0 +1,14 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/rtb_weapons/v_sniper/reciever"
+	"$bumpmap" "models/rtb_weapons/v_sniper/reciever_normal"
+
+"$normalmapalphaenvmapmask" 1
+"$envmap" "env_cubemap"
+	"$envmaptint" "[.03 .03 .03]"
+	
+	"$phong" "1"
+		"$phongexponent" "25"
+		"$phongboost"	"2"
+		"$phongfresnelranges"	"[.3 1.2 3.1]"
+}

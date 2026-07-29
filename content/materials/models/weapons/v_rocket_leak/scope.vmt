@@ -1,0 +1,22 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\weapons/v_Rocket_Leak/scope"
+}
+"VertexLitGeneric"
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "models\weapons/v_Rocket_Leak/scope"
+        "$bumpmap" "models\weapons/v_Rocket_Leak/scope_normal"
+	//"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$phong" "1"
+	"$phongexponent" "25"
+	"$phongboost"	"12"
+	"$phongfresnelranges"	"[0.05 0.5 1]"
+
+	"$detail" "models/Weapons/metal_detail"
+	"$detailscale" "2"
+	"$detailblendfactor" 2.5
+
+	"$detailblendmode" 0
+}

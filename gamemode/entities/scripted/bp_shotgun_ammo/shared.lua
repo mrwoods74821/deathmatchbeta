@@ -1,0 +1,9 @@
+ENT.Type = "anim"
+ENT.Base = "base_entity"
+ENT.PrintName = "12 Gauge Ammo"
+ENT.Author = "Battlepope"
+ENT.Spawnable = true
+ENT.AdminSpawnable = true 
+ENT.Category = "Half-Life 2 Beta Ammo"
+ENT.AmmoType = "bp_shotgun"
+ENT.Amount = 20

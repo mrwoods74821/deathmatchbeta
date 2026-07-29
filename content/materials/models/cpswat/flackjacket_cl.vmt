@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\CPSWAT/flackjacket_cl"
+	"$bumpmap" "models\CPSWAT/flackjacket_cl_normal"
+}

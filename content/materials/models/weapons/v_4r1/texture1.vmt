@@ -1,0 +1,14 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/weapons/V_4r1/TEXTURE1"
+	"$bumpmap" "models/weapons/V_4r1/TEXTURE1_normal"
+
+"$normalmapalphaenvmapmask" 1
+"$envmap" "env_cubemap"
+	"$envmaptint" "[.03 .03 .02]"
+	
+	"$phong" "1"
+		"$phongexponent" "40"
+		"$phongboost"	"3.5"
+		"$phongfresnelranges"	"[1 1 1]"
+}

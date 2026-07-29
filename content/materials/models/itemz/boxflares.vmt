@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "Models/Itemz/boxflares"
+	"$bumpmap" "Models/Itemz/boxflares_n"
+
+     "$phong" "1"
+     "$phongexponent" "3"
+     "$phongboost"	"1"
+     "$phongfresnelranges"	"[.6 1.2 2.6]"
+}

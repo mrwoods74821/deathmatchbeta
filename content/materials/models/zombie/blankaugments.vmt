@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$model" "1"
+	"$alphatest" "1"
+	"$baseTexture" 	"models/zombie/blankaugments"
+	"$nodecal" "1" 
+}
+
+
+

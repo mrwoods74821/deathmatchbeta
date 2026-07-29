@@ -1,0 +1,19 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "Models\weapons\w_Molot0v\molotov"
+	"$bumpmap" "Models\weapons\w_Molot0v\molotov_normal"
+
+"$envmap" "env_cubemap"
+	"$envmaptint" "[.08 .08 .07]"
+	
+	"$phong" "1"
+		"$phongexponent" 15
+		"$phongboost"	"1"
+		"$phongfresnelranges"	"[0.7 0.5 1]"
+
+	"$rimlight" "1"						
+	"$rimlightexponent" "20"				
+	"$rimlightboost" "2"
+
+}
+

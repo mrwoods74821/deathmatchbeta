@@ -1,0 +1,9 @@
+ENT.Type = "anim"
+ENT.Base = "base_entity"
+ENT.PrintName = "Flares"
+ENT.Author = "Battlepope"
+ENT.Spawnable = true
+ENT.AdminSpawnable = true 
+ENT.Category = "Half-Life 2 Beta Ammo"
+ENT.AmmoType = "bp_flare"
+ENT.Amount = 5

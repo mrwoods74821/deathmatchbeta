@@ -1,0 +1,12 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "models/Weapons/v_iceax3/v_iceaxe_d15"
+	"$bumpmap" "models/Weapons/v_iceax3/v_iceaxe_n15"
+	"$phong" "1"
+	"$phongexponent" "35"
+	"$phongboost"	"10"
+	"$phongfresnelranges"	"[.4 1.3 5.1]"
+
+
+
+}

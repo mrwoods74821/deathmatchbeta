@@ -1,0 +1,14 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "Models\weapons\w_Molot0v\rag"
+	"$surfaceprop" "Concrete"
+	"$bumpmap" "Models\weapons\w_Molot0v\rag_normal"
+	"$phong" 			"1"
+	"$phongexponent" 		"3"
+	"$phongboost"		"1.4"
+	"$phongfresnelranges"	"[.05 .1 .2]"
+"$normalmapalphaenvmapmask" 1
+"$envmap" "env_cubemap"
+	"$envmaptint" "[.1 .1 .1]"
+}
+

@@ -1,0 +1,780 @@
+{
+  "models/animations/headcrabtakeoveranimation.mdl": {
+    "materials": [
+      "models/police/bmouth",
+      "models/police/eyeball_l",
+      "models/police/barneyface",
+      "models/police/eyeball_r",
+      "models/police/metrocop_sheet",
+      "models/headcrab_classic/headcrabsheet",
+      "models/headcrab/allinonebacup2",
+      "models/headcrab_black/blackcrab_sheet",
+      "models/zombie_classic/zombie_classic_sheet",
+      "models/zombie_poison/poisonzombie_sheet",
+      "models/zombie_fast/fast_zombie_sheet",
+      "models/zombie_classic/combinesoldiersheet_zombie"
+    ],
+    "model": "models/animations/headcrabtakeoveranimation.mdl",
+    "valid": true
+  },
+  "models/animations/hitbox.mdl": {
+    "materials": [
+      "models/props_borealis/bluebarrel001"
+    ],
+    "model": "models/animations/hitbox.mdl",
+    "valid": true
+  },
+  "models/animations/zombieclassiccut.mdl": {
+    "materials": [
+      "models/zombie_classic/zombie_classic_sheet",
+      "models/headcrab_classic/headcrabsheet"
+    ],
+    "model": "models/animations/zombieclassiccut.mdl",
+    "valid": true
+  },
+  "models/animations/zombiefastcut.mdl": {
+    "materials": [
+      "models/zombie_fast/fast_zombie_sheet",
+      "models/zombie_fast/allinonebacup2"
+    ],
+    "model": "models/animations/zombiefastcut.mdl",
+    "valid": true
+  },
+  "models/animations/zombiepoisoncut.mdl": {
+    "materials": [
+      "models/zombie_poison/poisonzombie_sheet",
+      "models/headcrab_black/blackcrab_sheet"
+    ],
+    "model": "models/animations/zombiepoisoncut.mdl",
+    "valid": true
+  },
+  "models/animations/zombiesoldiercut.mdl": {
+    "materials": [
+      "models/zombie_classic/combinesoldiersheet_zombie",
+      "models/headcrab_classic/headcrabsheet"
+    ],
+    "model": "models/animations/zombiesoldiercut.mdl",
+    "valid": true
+  },
+  "models/animations/zombiesoldiertorsocut.mdl": {
+    "materials": [
+      "models/zombie_classic/combinesoldiersheet_zombie",
+      "models/headcrab_classic/headcrabsheet"
+    ],
+    "model": "models/animations/zombiesoldiertorsocut.mdl",
+    "valid": true
+  },
+  "models/combine_flags/combine_flags.mdl": {
+    "materials": [
+      "models/combine_flags/flagpole",
+      "models/combine_flags/flagbase",
+      "models/combine_flags/texture_a",
+      "models/combine_flags/texture_alpha",
+      "models/combine_flags/texture_b",
+      "models/combine_flags/texture_c"
+    ],
+    "model": "models/combine_flags/combine_flags.mdl",
+    "valid": true
+  },
+  "models/combine_statue/combine_statue.mdl": {
+    "materials": [
+      "models/combine_statue/combine_statue_mat"
+    ],
+    "model": "models/combine_statue/combine_statue.mdl",
+    "valid": true
+  },
+  "models/items/boxbuckshot_leak.mdl": {
+    "materials": [
+      "models/items_leak/buckshot"
+    ],
+    "model": "models/items/boxbuckshot_leak.mdl",
+    "valid": true
+  },
+  "models/items/boxflarez.mdl": {
+    "materials": [
+      "models/itemz/boxflares"
+    ],
+    "model": "models/items/boxflarez.mdl",
+    "valid": true
+  },
+  "models/items/boxsniperroundz.mdl": {
+    "materials": [
+      "models/itemz/boxsniperrounds",
+      "models/itemz/round"
+    ],
+    "model": "models/items/boxsniperroundz.mdl",
+    "valid": true
+  },
+  "models/items/largeboxbrounds.mdl": {
+    "materials": [
+      "models/items_leak/largeboxbrounds"
+    ],
+    "model": "models/items/largeboxbrounds.mdl",
+    "valid": true
+  },
+  "models/items/largeboxmrounds.mdl": {
+    "materials": [
+      "models/items_leak/largeboxmrounds"
+    ],
+    "model": "models/items/largeboxmrounds.mdl",
+    "valid": true
+  },
+  "models/items/largeboxsrounds.mdl": {
+    "materials": [
+      "models/items_leak/largeboxsrounds"
+    ],
+    "model": "models/items/largeboxsrounds.mdl",
+    "valid": true
+  },
+  "models/items/ml_missile.mdl": {
+    "materials": [
+      "models/items/ml_grenade"
+    ],
+    "model": "models/items/ml_missile.mdl",
+    "valid": true
+  },
+  "models/player/combine_soldier_hydra_pm.mdl": {
+    "materials": [
+      "models/combine_soldier/leg",
+      "models/combine_soldier/black",
+      "models/combine_soldier/bits",
+      "models/combine_soldier/lleg",
+      "models/combine_soldier/fanny",
+      "models/combine_soldier/chest",
+      "models/combine_soldier/arm",
+      "models/combine_soldier/patch",
+      "models/combine_soldier/hand2",
+      "models/combine_soldier/boots",
+      "models/combine_soldier/head",
+      "models/combine_soldier/eye",
+      "models/combine_soldier/muzzle",
+      "models/combine_soldier/combinesoldiersheet",
+      "models/combine_soldier/combinesoldiersheet_shotgun",
+      "models/combine_soldier/eye_color"
+    ],
+    "model": "models/player/combine_soldier_hydra_pm.mdl",
+    "valid": true
+  },
+  "models/player/ff37tc_police.mdl": {
+    "materials": [
+      "models/player/ff37police/ear",
+      "models/player/ff37police/eartrim",
+      "models/player/ff37police/mouth",
+      "models/player/ff37police/mouthtrim",
+      "models/player/ff37police/head2",
+      "models/player/ff37police/mouthlow",
+      "models/player/ff37police/headback",
+      "models/player/ff37police/arm",
+      "models/player/ff37police/pantsfront",
+      "models/player/ff37police/chest",
+      "models/player/ff37police/back",
+      "models/player/ff37police/logoarm",
+      "models/player/ff37police/tail",
+      "models/player/ff37police/coatinside",
+      "models/player/ff37police/glove",
+      "models/player/ff37police/palm",
+      "models/player/ff37police/antenna",
+      "models/player/ff37police/radio",
+      "models/player/ff37police/metrocop_boots",
+      "models/player/ff37police/sole",
+      "models/player/ff37police/head"
+    ],
+    "model": "models/player/ff37tc_police.mdl",
+    "valid": true
+  },
+  "models/player/group04c/female_01.mdl": {
+    "materials": [
+      "models/humans/female/fmouth",
+      "models/humans/female/eyeball_l",
+      "models/humans/female/eyeball_r",
+      "models/humans/female/group04c/joey_facemap",
+      "models/cpswat/flackjacket_cl",
+      "models/cpswat/gloves_cl",
+      "models/cpswat/pants_cl",
+      "models/cpswat/sleeves_cl",
+      "models/cpswat/material_cl",
+      "models/cpswat/boots_cl",
+      "models/cpswat/belt_cl",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/female_01.mdl",
+    "valid": true
+  },
+  "models/player/group04c/female_02.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/cpswat/gloves_cl",
+      "models/cpswat/pants_cl",
+      "models/cpswat/sleeves_cl",
+      "models/cpswat/material_cl",
+      "models/cpswat/boots_cl",
+      "models/cpswat/belt_cl",
+      "models/humans/female/eyeball_l",
+      "models/humans/female/fmouth",
+      "models/humans/female/group04c/kanisha_cylmap",
+      "models/humans/female/eyeball_r",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/female_02.mdl",
+    "valid": true
+  },
+  "models/player/group04c/female_03.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/cpswat/gloves_cl",
+      "models/cpswat/pants_cl",
+      "models/cpswat/sleeves_cl",
+      "models/cpswat/material_cl",
+      "models/cpswat/boots_cl",
+      "models/cpswat/belt_cl",
+      "models/humans/female/group04c/kim_facemap",
+      "models/humans/female/fmouth",
+      "models/humans/female/dark_eyeball_l",
+      "models/humans/female/dark_eyeball_r",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/female_03.mdl",
+    "valid": true
+  },
+  "models/player/group04c/female_04.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/cpswat/gloves_cl",
+      "models/cpswat/pants_cl",
+      "models/cpswat/sleeves_cl",
+      "models/cpswat/material_cl",
+      "models/cpswat/boots_cl",
+      "models/cpswat/belt_cl",
+      "models/humans/female/group04c/chau_facemap",
+      "models/humans/female/eyeball_l",
+      "models/humans/female/eyeball_r",
+      "models/humans/female/fmouth",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/female_04.mdl",
+    "valid": true
+  },
+  "models/player/group04c/female_06.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/cpswat/gloves_cl",
+      "models/cpswat/pants_cl",
+      "models/cpswat/sleeves_cl",
+      "models/cpswat/material_cl",
+      "models/cpswat/boots_cl",
+      "models/cpswat/belt_cl",
+      "models/humans/female/fmouth",
+      "models/humans/female/eyeball_r",
+      "models/humans/female/eyeball_l",
+      "models/humans/female/group04c/naomi_facemap",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/female_06.mdl",
+    "valid": true
+  },
+  "models/player/group04c/female_07.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/cpswat/gloves_cl",
+      "models/cpswat/pants_cl",
+      "models/cpswat/sleeves_cl",
+      "models/cpswat/material_cl",
+      "models/cpswat/boots_cl",
+      "models/cpswat/belt_cl",
+      "models/humans/female/fmouth",
+      "models/humans/female/dark_eyeball_r",
+      "models/humans/female/dark_eyeball_l",
+      "models/humans/female/group04c/lakeetra_facemap",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/female_07.mdl",
+    "valid": true
+  },
+  "models/player/group04c/male_01.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/humans/male/sleeves_cl",
+      "models/humans/male/gloves_cl",
+      "models/cpswat/material_cl",
+      "models/humans/male/pants_cl",
+      "models/humans/male/boots_cl",
+      "models/humans/male/belt_cl",
+      "models/humans/male/mouth",
+      "models/humans/male/dark_eyeball_l",
+      "models/humans/male/dark_eyeball_r",
+      "models/humans/male/group04c/van_facemap",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/male_01.mdl",
+    "valid": true
+  },
+  "models/player/group04c/male_02.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/humans/male/sleeves_cl",
+      "models/humans/male/gloves_cl",
+      "models/cpswat/material_cl",
+      "models/humans/male/pants_cl",
+      "models/humans/male/boots_cl",
+      "models/humans/male/belt_cl",
+      "models/humans/male/eyeball_l",
+      "models/humans/male/eyeball_r",
+      "models/humans/male/mouth",
+      "models/humans/male/group04c/ted_facemap",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/male_02.mdl",
+    "valid": true
+  },
+  "models/player/group04c/male_03.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/humans/male/sleeves_cl",
+      "models/humans/male/gloves_cl",
+      "models/cpswat/material_cl",
+      "models/humans/male/pants_cl",
+      "models/humans/male/boots_cl",
+      "models/humans/male/belt_cl",
+      "models/humans/male/mouth",
+      "models/humans/male/dark_eyeball_r",
+      "models/humans/male/group04c/joe_facemap",
+      "models/humans/male/dark_eyeball_l",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/male_03.mdl",
+    "valid": true
+  },
+  "models/player/group04c/male_04.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/humans/male/sleeves_cl",
+      "models/humans/male/gloves_cl",
+      "models/cpswat/material_cl",
+      "models/humans/male/pants_cl",
+      "models/humans/male/boots_cl",
+      "models/humans/male/belt_cl",
+      "models/humans/male/mouth",
+      "models/humans/male/group04c/eric_facemap",
+      "models/humans/male/eyeball_r",
+      "models/humans/male/eyeball_l",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/male_04.mdl",
+    "valid": true
+  },
+  "models/player/group04c/male_05.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/humans/male/sleeves_cl",
+      "models/humans/male/gloves_cl",
+      "models/cpswat/material_cl",
+      "models/humans/male/pants_cl",
+      "models/humans/male/boots_cl",
+      "models/humans/male/belt_cl",
+      "models/humans/male/mouth",
+      "models/humans/male/eyeball_r",
+      "models/humans/male/eyeball_l",
+      "models/humans/male/group04c/art_facemap",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/male_05.mdl",
+    "valid": true
+  },
+  "models/player/group04c/male_06.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/humans/male/sleeves_cl",
+      "models/humans/male/gloves_cl",
+      "models/cpswat/material_cl",
+      "models/humans/male/pants_cl",
+      "models/humans/male/boots_cl",
+      "models/humans/male/belt_cl",
+      "models/humans/male/eyeball_l",
+      "models/humans/male/mouth",
+      "models/humans/male/eyeball_r",
+      "models/humans/male/group04c/sandro_facemap",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/male_06.mdl",
+    "valid": true
+  },
+  "models/player/group04c/male_07.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/humans/male/sleeves_cl",
+      "models/humans/male/gloves_cl",
+      "models/cpswat/material_cl",
+      "models/humans/male/pants_cl",
+      "models/humans/male/boots_cl",
+      "models/humans/male/belt_cl",
+      "models/humans/male/mouth",
+      "models/humans/male/eyeball_l",
+      "models/humans/male/eyeball_r",
+      "models/humans/male/group04c/mike_facemap",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/male_07.mdl",
+    "valid": true
+  },
+  "models/player/group04c/male_08.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/humans/male/sleeves_cl",
+      "models/humans/male/gloves_cl",
+      "models/cpswat/material_cl",
+      "models/humans/male/pants_cl",
+      "models/humans/male/boots_cl",
+      "models/humans/male/belt_cl",
+      "models/humans/male/eyeball_r",
+      "models/humans/male/group04c/vance_facemap",
+      "models/humans/male/mouth",
+      "models/humans/male/eyeball_l",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/male_08.mdl",
+    "valid": true
+  },
+  "models/player/group04c/male_09.mdl": {
+    "materials": [
+      "models/cpswat/flackjacket_cl",
+      "models/humans/male/sleeves_cl",
+      "models/humans/male/gloves_cl",
+      "models/cpswat/material_cl",
+      "models/humans/male/pants_cl",
+      "models/humans/male/boots_cl",
+      "models/humans/male/belt_cl",
+      "models/humans/male/group04c/erdim_cylmap",
+      "models/humans/male/eyeball_l",
+      "models/humans/male/mouth",
+      "models/humans/male/eyeball_r",
+      "models/cpswat/ct_urban"
+    ],
+    "model": "models/player/group04c/male_09.mdl",
+    "valid": true
+  },
+  "models/player/thefunnymann/gritty/gasmask_pm.mdl": {
+    "materials": [
+      "models/player/thefunnymann/gritty/gasmask/hand",
+      "models/player/thefunnymann/gritty/gasmask/torso",
+      "models/player/thefunnymann/gritty/gasmask/leg",
+      "models/player/thefunnymann/gritty/gasmask/shoe",
+      "models/player/thefunnymann/gritty/gasmask/arm",
+      "models/player/thefunnymann/gritty/gasmask/arm2",
+      "models/player/thefunnymann/gritty/gasmask/hood",
+      "models/player/thefunnymann/gritty/gasmask/player_chrome1",
+      "models/player/thefunnymann/gritty/gasmask/mask",
+      "models/player/thefunnymann/gritty/gasmask/filter",
+      "models/player/thefunnymann/gritty/gasmask/arm_wasteland",
+      "models/player/thefunnymann/gritty/gasmask/arm2_wasteland",
+      "models/player/thefunnymann/gritty/gasmask/hood_wasteland",
+      "models/player/thefunnymann/gritty/gasmask/leg_wasteland",
+      "models/player/thefunnymann/gritty/gasmask/torso_wasteland"
+    ],
+    "model": "models/player/thefunnymann/gritty/gasmask_pm.mdl",
+    "valid": true
+  },
+  "models/rtb_weapons/v_sniper.mdl": {
+    "materials": [
+      "models/leakwep/v_han3/v_hand_sheet",
+      "models/rtb_weapons/v_sniper/reciever",
+      "models/rtb_weapons/v_sniper/scope",
+      "models/rtb_weapons/v_sniper/fisheyelens"
+    ],
+    "model": "models/rtb_weapons/v_sniper.mdl",
+    "valid": true
+  },
+  "models/rtb_weapons/w_sniper.mdl": {
+    "materials": [
+      "models/rtb_weapons/w_sniper/sniper3"
+    ],
+    "model": "models/rtb_weapons/w_sniper.mdl",
+    "valid": true
+  },
+  "models/weapons/betaweapons/w_hopwire.mdl": {
+    "materials": [
+      "models/weapons/w_hopwir3/ball_sphere"
+    ],
+    "model": "models/weapons/betaweapons/w_hopwire.mdl",
+    "valid": true
+  },
+  "models/weapons/smg2/v_5mg2.mdl": {
+    "materials": [
+      "models/weapons/v_5mg2/v_smg1_sheet",
+      "models/leakwep/v_han3/v_hand_sheet"
+    ],
+    "model": "models/weapons/smg2/v_5mg2.mdl",
+    "valid": true
+  },
+  "models/weapons/smg2/w_smg2.mdl": {
+    "materials": [
+      "models/weapons/w_smg2/w_smg1"
+    ],
+    "model": "models/weapons/smg2/w_smg2.mdl",
+    "valid": true
+  },
+  "models/weapons/v_0icw.mdl": {
+    "materials": [
+      "models/leakwep/v_han3/v_hand_sheet",
+      "models/weapons/v_0icw/v_oicw_sheet"
+    ],
+    "model": "models/weapons/v_0icw.mdl",
+    "valid": true
+  },
+  "models/weapons/v_5mg2.mdl": {
+    "materials": [
+      "models/weapons/v_5mg3/texture2",
+      "models/weapons/v_5mg3/texture5",
+      "models/weapons/v_5mg3/texture4",
+      "models/leakwep/v_han3/v_hand_sheet"
+    ],
+    "model": "models/weapons/v_5mg2.mdl",
+    "valid": true
+  },
+  "models/weapons/v_a21.mdl": {
+    "materials": [
+      "models/leakwep/v_han3/v_hand_sheet",
+      "models/weapons/v_4r1/texture1"
+    ],
+    "model": "models/weapons/v_a21.mdl",
+    "valid": true
+  },
+  "models/weapons/v_cremato2.mdl": {
+    "materials": [
+      "models/leakwep/v_han3/v_hand_sheet",
+      "models/weapons/v_cremato2/immolator"
+    ],
+    "model": "models/weapons/v_cremato2.mdl",
+    "valid": true
+  },
+  "models/weapons/v_flar3gun.mdl": {
+    "materials": [
+      "models/leakwep/v_han3/v_hand_sheet",
+      "models/weapons/v_flar3gun/barrel_cyl",
+      "models/weapons/v_flar3gun/handle_side",
+      "models/weapons/v_flar3gun/main_side",
+      "models/weapons/v_flar3gun/handle_uvw",
+      "models/weapons/v_flar3gun/cap",
+      "models/weapons/v_flar3gun/shellside"
+    ],
+    "model": "models/weapons/v_flar3gun.mdl",
+    "valid": true
+  },
+  "models/weapons/v_hng.mdl": {
+    "materials": [
+      "models/weapons/v_hng/v_hand_sheet",
+      "models/weapons/v_hng/upper reciever",
+      "models/weapons/v_hng/ammobox",
+      "models/weapons/v_hng/rear reciever",
+      "models/weapons/v_hng/bipod",
+      "models/weapons/v_hng/round",
+      "models/weapons/v_hng/scope",
+      "models/weapons/v_hng/handle",
+      "models/weapons/v_hng/barrel assembly",
+      "models/weapons/v_hng/barrel ring",
+      "models/weapons/v_hng/barrel handle",
+      "models/weapons/v_hng/charging handle"
+    ],
+    "model": "models/weapons/v_hng.mdl",
+    "valid": true
+  },
+  "models/weapons/v_hopwir3.mdl": {
+    "materials": [
+      "models/leakwep/v_han3/v_hand_sheet",
+      "models/weapons/w_hopwir3/ball_sphere"
+    ],
+    "model": "models/weapons/v_hopwir3.mdl",
+    "valid": true
+  },
+  "models/weapons/v_iceax3.mdl": {
+    "materials": [
+      "models/leakwep/v_han3/v_hand_sheet",
+      "models/weapons/v_iceax3/v_iceaxe_d15"
+    ],
+    "model": "models/weapons/v_iceax3.mdl",
+    "valid": true
+  },
+  "models/weapons/v_lsr.mdl": {
+    "materials": [
+      "models/weapons/v_rocket_leak/details",
+      "models/weapons/v_rocket_leak/mainbody",
+      "models/weapons/v_rocket_leak/scope",
+      "models/weapons/v_rocket_leak/lense",
+      "models/leakwep/v_han3/v_hand_sheet"
+    ],
+    "model": "models/weapons/v_lsr.mdl",
+    "valid": true
+  },
+  "models/weapons/v_molot0v.mdl": {
+    "materials": [
+      "models/leakwep/v_han3/v_hand_sheet",
+      "models/weapons/w_molot0v/molotov",
+      "models/weapons/w_molot0v/rag"
+    ],
+    "model": "models/weapons/v_molot0v.mdl",
+    "valid": true
+  },
+  "models/weapons/v_shotgun_old.mdl": {
+    "materials": [
+      "models/weapons/v_shotgum/nearpc",
+      "models/weapons/v_shotgum/main",
+      "models/weapons/v_shotgum/tritium",
+      "models/weapons/v_shotgum/foregrip",
+      "models/leakwep/v_han3/v_hand_sheet"
+    ],
+    "model": "models/weapons/v_shotgun_old.mdl",
+    "valid": true
+  },
+  "models/weapons/w_flaregun.mdl": {
+    "materials": [
+      "models/weapons/v_flar3gun/barrel_cyl",
+      "models/weapons/v_flar3gun/handle_side",
+      "models/weapons/v_flar3gun/main_side",
+      "models/weapons/v_flar3gun/handle_uvw"
+    ],
+    "model": "models/weapons/w_flaregun.mdl",
+    "valid": true
+  },
+  "models/weapons/w_hmg.mdl": {
+    "materials": [
+      "models/weapons/v_hng/barrel assembly",
+      "models/weapons/v_hng/scope",
+      "models/weapons/v_hng/ammobox"
+    ],
+    "model": "models/weapons/w_hmg.mdl",
+    "valid": true
+  },
+  "models/weapons/w_hopwire.mdl": {
+    "materials": [
+      "models/weapons/w_hopwir3/ball_sphere"
+    ],
+    "model": "models/weapons/w_hopwire.mdl",
+    "valid": true
+  },
+  "models/weapons/w_iceaxe.mdl": {
+    "materials": [
+      "models/weapons/v_iceax3/v_iceaxe_d15"
+    ],
+    "model": "models/weapons/w_iceaxe.mdl",
+    "valid": true
+  },
+  "models/weapons/w_immolator.mdl": {
+    "materials": [
+      "models/weapons/v_cremato2/immolator"
+    ],
+    "model": "models/weapons/w_immolator.mdl",
+    "valid": true
+  },
+  "models/weapons/w_molot0v.mdl": {
+    "materials": [
+      "models/weapons/w_molot0v/rag",
+      "models/weapons/w_molot0v/molotov"
+    ],
+    "model": "models/weapons/w_molot0v.mdl",
+    "valid": true
+  },
+  "models/weapons/w_oicw.mdl": {
+    "materials": [
+      "models/weapons/w_oicw/w_oicw"
+    ],
+    "model": "models/weapons/w_oicw.mdl",
+    "valid": true
+  },
+  "models/weapons/w_smg2.mdl": {
+    "materials": [
+      "models/weapons/w_smg2/w_smg1"
+    ],
+    "model": "models/weapons/w_smg2.mdl",
+    "valid": true
+  },
+  "models/weapons/w_smg3.mdl": {
+    "materials": [
+      "models/weapons/v_5mg3/texture2",
+      "models/weapons/v_5mg3/w_smg2",
+      "models/weapons/v_5mg3/texture4"
+    ],
+    "model": "models/weapons/w_smg3.mdl",
+    "valid": true
+  },
+  "models/zombie/anims_classic.mdl": {
+    "materials": [
+      "models/zombie_classic/zombie_classic_sheet",
+      "models/headcrab_classic/headcrabsheet"
+    ],
+    "model": "models/zombie/anims_classic.mdl",
+    "valid": true
+  },
+  "models/zombie/anims_classic_torso.mdl": {
+    "materials": [
+      "models/zombie_classic/zombie_classic_sheet",
+      "models/headcrab_classic/headcrabsheet"
+    ],
+    "model": "models/zombie/anims_classic_torso.mdl",
+    "valid": true
+  },
+  "models/zombie/classic.mdl": {
+    "materials": [
+      "models/zombie_classic/zombie_classic",
+      "models/headcrab_classic/headcrabsheet"
+    ],
+    "model": "models/zombie/classic.mdl",
+    "valid": true
+  },
+  "models/zombie/classic_legs.mdl": {
+    "materials": [
+      "models/zombie_classic/zombie_classic"
+    ],
+    "model": "models/zombie/classic_legs.mdl",
+    "valid": true
+  },
+  "models/zombie/classic_torso.mdl": {
+    "materials": [
+      "models/zombie_classic/zombie_classic",
+      "models/headcrab_classic/headcrabsheet"
+    ],
+    "model": "models/zombie/classic_torso.mdl",
+    "valid": true
+  },
+  "models/zombie/fast_torso.mdl": {
+    "materials": [
+      "models/zombie_fast/fast_zombie_sheet",
+      "models/headcrab/allinonebacup2",
+      "models/zombie/blankaugments",
+      "models/zombie/blankskull",
+      "models/zombie/fastzombineclothes",
+      "models/zombie/fast_zombine_new",
+      "models/zombie/fast_zombie_combine",
+      "models/zombie/combinesoldiersheet_zombine"
+    ],
+    "model": "models/zombie/fast_torso.mdl",
+    "valid": true
+  },
+  "models/zombie/zombie_soldier.mdl": {
+    "materials": [
+      "models/zombie_classic/combinesoldiersheet_zombie",
+      "models/headcrab_classic/headcrabsheet"
+    ],
+    "model": "models/zombie/zombie_soldier.mdl",
+    "valid": true
+  },
+  "models/zombie/zombie_soldier_animations.mdl": {
+    "materials": [],
+    "model": "models/zombie/zombie_soldier_animations.mdl",
+    "valid": false
+  },
+  "models/zombie/zombie_soldier_legs.mdl": {
+    "materials": [
+      "models/zombie_classic/combinesoldiersheet_zombie",
+      "models/zombie_fast/fast_zombie_sheet"
+    ],
+    "model": "models/zombie/zombie_soldier_legs.mdl",
+    "valid": true
+  },
+  "models/zombie/zombie_soldier_torso.mdl": {
+    "materials": [
+      "models/zombie_classic/combinesoldiersheet_zombie",
+      "models/zombie_fast/fast_zombie_sheet"
+    ],
+    "model": "models/zombie/zombie_soldier_torso.mdl",
+    "valid": true
+  }
+}

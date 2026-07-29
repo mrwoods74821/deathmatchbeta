@@ -1,0 +1,9 @@
+"SpriteCard"
+{
+	"$basetexture"	"MissingInformation/particle/snow_mi"
+	"$vertexcolor"	"1"
+	"$vertexalpha"	"1"
+	"$translucent"	"1"
+	"$Additive"	"1"
+}
+// ScarT - Missing Information

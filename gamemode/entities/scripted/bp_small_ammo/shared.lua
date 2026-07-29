@@ -1,0 +1,9 @@
+ENT.Type = "anim"
+ENT.Base = "base_entity"
+ENT.PrintName = "Small Rounds"
+ENT.Author = "Battlepope"
+ENT.Spawnable = true
+ENT.AdminSpawnable = true 
+ENT.Category = "Half-Life 2 Beta Ammo"
+ENT.AmmoType = "bp_small"
+ENT.Amount = 30
