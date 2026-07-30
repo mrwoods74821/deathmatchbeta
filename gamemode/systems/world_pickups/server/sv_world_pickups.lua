@@ -45,8 +45,9 @@ local NET_ADD = "DMB_SpawnEditor_Add"
 local NET_REMOVE = "DMB_SpawnEditor_Remove"
 local NET_UPDATE = "DMB_SpawnEditor_Update"
 local NET_NOTIFY = "DMB_SpawnEditor_Notify"
+local NET_ACTIVE = "DMB_SpawnEditor_Active"
 
-for _, messageName in ipairs({ NET_REQUEST, NET_SYNC, NET_ADD, NET_REMOVE, NET_UPDATE, NET_NOTIFY }) do
+for _, messageName in ipairs({ NET_REQUEST, NET_SYNC, NET_ADD, NET_REMOVE, NET_UPDATE, NET_NOTIFY, NET_ACTIVE }) do
     util.AddNetworkString(messageName)
 end
 
@@ -282,6 +283,24 @@ end
 local function canEdit(ply)
     return IsValid(ply) and ply:IsPlayer() and ply:IsAdmin()
 end
+
+local function setEditorActive(ply, active)
+    if not IsValid(ply) or not ply:IsPlayer() then return end
+
+    active = active == true and canEdit(ply)
+    ply.DMBSpawnEditorActive = active
+    ply:SetNWBool("DMB_SpawnEditorActive", active)
+end
+
+function DMB.IsPlayerUsingSpawnEditor(ply)
+    return canEdit(ply) and ply.DMBSpawnEditorActive == true
+end
+
+hook.Add("EntityTakeDamage", "DMB_BlockSpawnEditorDamage", function(target)
+    if DMB.IsPlayerUsingSpawnEditor(target) then
+        return true
+    end
+end)
 
 local function notify(ply, message, isError)
     if not IsValid(ply) then return end
@@ -1794,6 +1813,10 @@ local function actionAllowed(ply)
     return true
 end
 
+net.Receive(NET_ACTIVE, function(_, ply)
+    setEditorActive(ply, net.ReadBool())
+end)
+
 net.Receive(NET_REQUEST, function(_, ply)
     if not canEdit(ply) then return end
     syncPoints(ply)
@@ -1921,6 +1944,10 @@ concommand.Add("dmb_spawn_editor_clear", function(ply, _, args)
     end
 end)
 
+hook.Add("PlayerInitialSpawn", "DMB_ResetSpawnEditorActiveState", function(ply)
+    setEditorActive(ply, false)
+end)
+
 hook.Add("InitPostEntity", "DMB_LoadAuthoredWorldPickupSlots", function()
     loadPoints()
     scheduleRebuild()
@@ -1929,6 +1956,10 @@ end)
 hook.Add("PostCleanupMap", "DMB_RebuildAuthoredWorldPickupSlots", scheduleRebuild)
 
 hook.Add("OnReloaded", "DMB_ReloadAuthoredWorldPickupSlots", function()
+    for _, ply in ipairs(player.GetAll()) do
+        setEditorActive(ply, false)
+    end
+
     loadPoints()
     scheduleRebuild()
 end)

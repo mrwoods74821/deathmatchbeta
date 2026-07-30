@@ -4,6 +4,7 @@ local NET_ADD = "DMB_SpawnEditor_Add"
 local NET_REMOVE = "DMB_SpawnEditor_Remove"
 local NET_UPDATE = "DMB_SpawnEditor_Update"
 local NET_NOTIFY = "DMB_SpawnEditor_Notify"
+local NET_ACTIVE = "DMB_SpawnEditor_Active"
 
 DMB = DMB or {}
 DMB.SpawnEditor = DMB.SpawnEditor or {}
@@ -98,6 +99,12 @@ local function requestSync()
     net.SendToServer()
 end
 
+local function sendActiveState()
+    net.Start(NET_ACTIVE)
+    net.WriteBool(editor.active == true)
+    net.SendToServer()
+end
+
 local function editorMessage(message, isError)
     local accent = isError and Color(255, 90, 90) or Color(80, 220, 255)
     chat.AddText(accent, "[DMB Spawn Editor] ", color_white, tostring(message or ""))
@@ -118,6 +125,7 @@ local function toggleEditor(forceState)
     end
 
     editor.active = nextState
+    sendActiveState()
 
     if editor.active then
         requestSync()
@@ -134,6 +142,17 @@ end)
 
 concommand.Add("dmb_spawn_editor_refresh", function()
     requestSync()
+end)
+
+hook.Add("InitPostEntity", "DMB_SpawnEditorResetActiveState", function()
+    editor.active = false
+    sendActiveState()
+end)
+
+hook.Add("OnReloaded", "DMB_SpawnEditorResetActiveStateAfterReload", function()
+    editor.active = false
+    clearObjectiveRenderModels()
+    sendActiveState()
 end)
 
 hook.Add("PlayerButtonDown", "DMB_SpawnEditorToggleKey", function(ply, button)
