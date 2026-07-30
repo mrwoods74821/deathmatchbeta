@@ -7,6 +7,46 @@ local cachedControlPoints = {}
 local nextRefreshAt = 0
 local unitCircle = {}
 
+if IsValid(DMB.ControlPointCapturePanel) then
+    DMB.ControlPointCapturePanel:Remove()
+end
+
+local capturePanel = nil
+local captureProgress
+local captureTarget
+local displayedFraction = 0
+
+local HUD_COLORS = {
+    panel = Color(62, 70, 55, 242),
+    header = Color(71, 84, 64, 250),
+    lightEdge = Color(112, 127, 101),
+    darkEdge = Color(40, 46, 34),
+    text = Color(216, 222, 211),
+    muted = Color(160, 170, 149)
+}
+
+surface.CreateFont("DMBControlPointTitle", {
+    font = "Tahoma",
+    size = 14,
+    weight = 700,
+    italic = true,
+    antialias = true
+})
+
+surface.CreateFont("DMBControlPointStatus", {
+    font = "Tahoma",
+    size = 12,
+    weight = 600,
+    antialias = true
+})
+
+surface.CreateFont("DMBControlPointCounts", {
+    font = "Tahoma",
+    size = 11,
+    weight = 500,
+    antialias = true
+})
+
 for index = 0, RING_SEGMENTS do
     local angle = math.rad((index / RING_SEGMENTS) * 360)
     unitCircle[index + 1] = Vector(math.cos(angle), math.sin(angle), 0)
@@ -49,6 +89,216 @@ local function drawCaptureRing(entity)
     end
 end
 
+local function drawBevel(x, y, width, height, raised)
+    local topLeft = raised and HUD_COLORS.lightEdge or HUD_COLORS.darkEdge
+    local bottomRight = raised and HUD_COLORS.darkEdge or HUD_COLORS.lightEdge
+
+    surface.SetDrawColor(topLeft)
+    surface.DrawRect(x, y, width, 1)
+    surface.DrawRect(x, y, 1, height)
+
+    surface.SetDrawColor(bottomRight)
+    surface.DrawRect(x, y + height - 1, width, 1)
+    surface.DrawRect(x + width - 1, y, 1, height)
+end
+
+local function localTeamKey(ply)
+    if not IsValid(ply) then return nil end
+    if ply:Team() == TEAM_RESISTANCE then return "resistance" end
+    if ply:Team() == TEAM_COMBINE then return "combine" end
+    return nil
+end
+
+local function teamName(teamKey)
+    if teamKey == "resistance" then return "Resistance" end
+    if teamKey == "combine" then return "Combine" end
+    return "Neutral"
+end
+
+local function actionSubject(teamKey, playerTeamKey)
+    if teamKey == playerTeamKey then
+        return "Your team is"
+    end
+
+    return "Enemies are"
+end
+
+local function statusText(entity, playerTeamKey)
+    local status = entity:GetNWString("DMB_CaptureStatus", "idle")
+    local ownerKey = entity:GetNWString("DMB_ControlPointOwner", "neutral")
+    local captureTeam = entity:GetNWString("DMB_CaptureTeam", ownerKey)
+    local actorTeam = entity:GetNWString("DMB_CaptureActor", "neutral")
+
+    if status == "contested" then
+        return "Capture paused: enemy presence"
+    end
+
+    if status == "neutralizing" then
+        return actionSubject(actorTeam, playerTeamKey) .. " neutralizing the point"
+    end
+
+    if status == "reversing" then
+        return actionSubject(actorTeam, playerTeamKey) .. " reversing capture progress"
+    end
+
+    if status == "capturing" then
+        return actionSubject(captureTeam, playerTeamKey) .. " capturing the point"
+    end
+
+    if status == "reinforcing" then
+        return actionSubject(captureTeam, playerTeamKey) .. " restoring control"
+    end
+
+    if status == "secured" then
+        if ownerKey == playerTeamKey then
+            return "Your team controls this point"
+        end
+
+        return teamName(ownerKey) .. " controls this point"
+    end
+
+    if ownerKey == "neutral" then
+        return "Neutral point: remain inside to capture"
+    end
+
+    if ownerKey == playerTeamKey then
+        return "Your team controls this point"
+    end
+
+    return teamName(ownerKey) .. " controls this point"
+end
+
+local function findLocalControlPoint()
+    if GetGlobalString("DMB_RoundPhase", "") ~= "active" then return nil end
+
+    local modeID = GetGlobalString("DMB_CurrentMode", "tdm")
+    if modeID ~= "domination" and modeID ~= "koth" then return nil end
+
+    local ply = LocalPlayer()
+    if not IsValid(ply) or not ply:Alive() then return nil end
+
+    local playerPosition = ply:GetPos()
+    local maximumHeight = math.max(DMB.ControlPointCaptureHeight or 128, 1)
+    local closest
+    local closestDistanceSquared
+
+    for _, entity in ipairs(cachedControlPoints) do
+        if IsValid(entity) then
+            local delta = playerPosition - entity:GetPos()
+            local radius = math.max(entity:GetNWFloat("DMB_CaptureRadius", DMB.ControlPointCaptureRadius or 192), 1)
+            local distanceSquared = delta.x * delta.x + delta.y * delta.y
+
+            if math.abs(delta.z) <= maximumHeight
+                and distanceSquared <= radius * radius
+                and (not closestDistanceSquared or distanceSquared < closestDistanceSquared) then
+                closest = entity
+                closestDistanceSquared = distanceSquared
+            end
+        end
+    end
+
+    return closest
+end
+
+local function layoutCapturePanel()
+    if not IsValid(capturePanel) then return end
+
+    local width = math.min(470, ScrW() - 40)
+    local height = 88
+    capturePanel:SetSize(width, height)
+    capturePanel:SetPos(math.floor((ScrW() - width) * 0.5), math.max(20, ScrH() - 190))
+
+    if IsValid(captureProgress) then
+        captureProgress:SetPos(12, 29)
+        captureProgress:SetSize(width - 24, 25)
+    end
+end
+
+local function createCapturePanel()
+    if IsValid(capturePanel) then
+        capturePanel:Remove()
+    end
+
+    local root = GetHUDPanel()
+    if not IsValid(root) then return end
+
+    local panel = vgui.Create("DPanel", root)
+    capturePanel = panel
+    DMB.ControlPointCapturePanel = panel
+
+    panel:SetSkin(DMB.Steam2004SkinName or "Steam 2004")
+    panel:SetVisible(false)
+    panel:SetMouseInputEnabled(false)
+    panel:SetKeyboardInputEnabled(false)
+    panel:SetZPos(32740)
+    panel.StatusText = ""
+    panel.CountsText = ""
+
+    panel.OnRemove = function()
+        if DMB.ControlPointCapturePanel == panel then
+            DMB.ControlPointCapturePanel = nil
+        end
+    end
+
+    panel.Paint = function(self, width, height)
+        surface.SetDrawColor(HUD_COLORS.panel)
+        surface.DrawRect(0, 0, width, height)
+        surface.SetDrawColor(HUD_COLORS.header)
+        surface.DrawRect(1, 1, width - 2, 23)
+        drawBevel(0, 0, width, height, true)
+
+        draw.SimpleText("CONTROL POINT", "DMBControlPointTitle", 10, 5, HUD_COLORS.text, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+        draw.SimpleText(self.CountsText or "", "DMBControlPointCounts", width - 10, 6, HUD_COLORS.muted, TEXT_ALIGN_RIGHT, TEXT_ALIGN_TOP)
+        draw.SimpleText(self.StatusText or "", "DMBControlPointStatus", 12, 63, HUD_COLORS.text, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+    end
+
+    local progress = vgui.Create("DProgress", panel)
+    captureProgress = progress
+    progress:SetSkin(DMB.Steam2004SkinName or "Steam 2004")
+    progress:SetFraction(0)
+    progress:SetMouseInputEnabled(false)
+    progress:SetKeyboardInputEnabled(false)
+
+    layoutCapturePanel()
+end
+
+local function updateCapturePanel()
+    if not IsValid(capturePanel) or not IsValid(captureProgress) then
+        createCapturePanel()
+    end
+
+    if not IsValid(capturePanel) or not IsValid(captureProgress) then return end
+
+    if nextRefreshAt <= CurTime() then
+        refreshControlPoints()
+    end
+
+    local target = findLocalControlPoint()
+    if not IsValid(target) then
+        captureTarget = nil
+        capturePanel:SetVisible(false)
+        return
+    end
+
+    local targetFraction = math.Clamp(target:GetNWFloat("DMB_CaptureProgress", 0), 0, 1)
+
+    if captureTarget ~= target then
+        captureTarget = target
+        displayedFraction = targetFraction
+    else
+        displayedFraction = Lerp(math.Clamp(FrameTime() * 12, 0, 1), displayedFraction, targetFraction)
+    end
+
+    local ply = LocalPlayer()
+    local resistance = target:GetNWInt("DMB_ResistanceInside", 0)
+    local combine = target:GetNWInt("DMB_CombineInside", 0)
+
+    capturePanel.StatusText = statusText(target, localTeamKey(ply))
+    capturePanel.CountsText = string.format("Resistance %d    Combine %d", resistance, combine)
+    captureProgress:SetFraction(displayedFraction)
+    capturePanel:SetVisible(true)
+end
+
 hook.Add("PostDrawTranslucentRenderables", "DMB_DrawControlPointCaptureAreas", function(_, skybox)
     if skybox then return end
 
@@ -74,11 +324,31 @@ hook.Add("PostDrawTranslucentRenderables", "DMB_DrawControlPointCaptureAreas", f
     render.SetColorModulation(1, 1, 1)
 end)
 
+hook.Add("Think", "DMB_UpdateControlPointCapturePanel", updateCapturePanel)
+
 hook.Add("InitPostEntity", "DMB_RefreshControlPointCaptureAreas", function()
+    cachedControlPoints = {}
     nextRefreshAt = 0
+
+    timer.Simple(0, createCapturePanel)
+end)
+
+hook.Add("OnScreenSizeChanged", "DMB_LayoutControlPointCapturePanel", function()
+    layoutCapturePanel()
 end)
 
 hook.Add("OnReloaded", "DMB_ReloadControlPointCaptureAreas", function()
     cachedControlPoints = {}
     nextRefreshAt = 0
+    captureTarget = nil
+    displayedFraction = 0
+
+    if IsValid(capturePanel) then
+        capturePanel:Remove()
+    end
+
+    capturePanel = nil
+    captureProgress = nil
+    DMB.ControlPointCapturePanel = nil
+    timer.Simple(0, createCapturePanel)
 end)

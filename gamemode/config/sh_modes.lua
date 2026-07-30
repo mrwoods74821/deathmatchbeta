@@ -69,6 +69,8 @@ DMB.ObjectivePointOrder = {
 }
 
 DMB.ControlPointCaptureRadius = 192
+DMB.ControlPointCaptureHeight = 128
+DMB.ControlPointCaptureTime = 10
 DMB.ControlPointOwnerColors = {
     neutral = Color(145, 150, 145),
     resistance = Color(255, 210, 35),

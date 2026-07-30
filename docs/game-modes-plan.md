@@ -66,9 +66,22 @@ Display-only Control Point props are mode-aware:
 - Control Point props are static and solid.
 - Each displayed Control Point has a 192-unit capture-area outline.
 - The outline is gray while neutral, yellow for Resistance ownership, and red for Combine ownership.
-- Ownership can be updated through `DMB.SetControlPointOwner(pointID, ownerValue)`; capture logic remains deferred.
+- Ownership can be updated automatically by the capture scaffold or manually through `DMB.SetControlPointOwner(pointID, ownerValue)`.
 
 Capture the Flag displays both authored flags as non-solid props. Both use `models/debug/debugwhite`; the Resistance flag is yellow and the Combine flag is red by default.
+
+## Control Point capture scaffold
+
+Displayed Domination and KOTH Control Points now track capture state during the active round:
+
+- A lone team fills the point over 10 seconds.
+- Enemy presence pauses progress while the current capturing side has at least as many players in the circle.
+- An enemy majority drains the current progress to zero.
+- At zero, the capture side switches to the enemy team; remaining opposition pauses the new capture until the circle is clear enough to proceed.
+- A completed bar assigns ownership and changes the world-space ring color.
+- Dead players, spectators, and players using the spawn editor do not contribute.
+
+While the local player is inside an active capture circle, a passive Steam 2004 `DProgress` panel shows the current fraction, team counts, and a status such as capturing, neutralizing, reversing, paused, restoring, or secured.
 
 ## Planned implementation boundaries
 
@@ -78,15 +91,15 @@ Create a dedicated CTF server module that materializes the two authored flag poi
 
 ### Domination
 
-Attach runtime ownership and capture state to every displayed authored Domination point. Each point should own its capture progress, controlling team, contested state, and score-tick schedule. The host controls point count by authoring the map.
+Add Domination score ticks and mode win conditions to the existing ownership and capture state. The host controls point count by authoring the map.
 
 ### King of the Hill
 
-Use the selected display point from the authored `domination_point` pool as the runtime hill when KOTH begins. Every authored Control Point is a valid KOTH candidate. Reuse capture-zone primitives from Domination where practical, while keeping KOTH scoring and ownership rules in its own mode module.
+Add KOTH hold scoring and mode win conditions to the selected point from the authored `domination_point` pool. Every authored Control Point remains a valid KOTH candidate.
 
 ### Shared objective framework
 
-Introduce shared server helpers for objective entity lifecycle, team presence checks, capture progress, contested state, reset behavior, and compact networking. Keep mode scoring adapters separate so CTF captures, Domination ticks, and KOTH hold scoring do not share accidental rules.
+Keep future mode scoring adapters separate so CTF captures, Domination ticks, and KOTH hold scoring do not share accidental rules.
 
 ## Validation checklist for this scaffold
 
@@ -106,5 +119,5 @@ Introduce shared server helpers for objective entity lifecycle, team presence ch
 - KOTH displays exactly one valid Control Point as a solid prop.
 - Every displayed Control Point renders a neutral/team-colored capture outline.
 - CTF displays both team-colored debug-white flag props.
-- Display props have no capture or scoring behavior.
+- Control Point capture and ownership transitions work without Domination or KOTH score ticks.
 - Existing pickup, player-spawn, zombie-spawn, TDM round, and result behavior remains unchanged.

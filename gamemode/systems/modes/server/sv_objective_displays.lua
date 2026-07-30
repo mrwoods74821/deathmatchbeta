@@ -83,6 +83,12 @@ local function createDisplay(point, modeID)
 
     if isControlPoint then
         entity:SetNWString("DMB_ControlPointOwner", "neutral")
+        entity:SetNWString("DMB_CaptureTeam", "neutral")
+        entity:SetNWString("DMB_CaptureActor", "neutral")
+        entity:SetNWString("DMB_CaptureStatus", "idle")
+        entity:SetNWFloat("DMB_CaptureProgress", 0)
+        entity:SetNWInt("DMB_ResistanceInside", 0)
+        entity:SetNWInt("DMB_CombineInside", 0)
         entity:SetNWFloat("DMB_CaptureRadius", DMB.ControlPointCaptureRadius or 192)
     elseif definition and definition.teamKey then
         entity:SetNWString("DMB_ObjectiveTeam", definition.teamKey)
@@ -182,6 +188,10 @@ function DMB.SetControlPointOwner(pointID, ownerValue)
             and entity.DMBObjectiveKind == "domination_point"
             and entity.DMBObjectivePointID == pointID then
             entity:SetNWString("DMB_ControlPointOwner", ownerKey)
+            entity:SetNWString("DMB_CaptureTeam", ownerKey)
+            entity:SetNWString("DMB_CaptureActor", "neutral")
+            entity:SetNWString("DMB_CaptureStatus", ownerKey == "neutral" and "idle" or "secured")
+            entity:SetNWFloat("DMB_CaptureProgress", ownerKey == "neutral" and 0 or 1)
             updated = true
         end
     end
