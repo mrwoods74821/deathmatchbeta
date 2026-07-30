@@ -2,7 +2,7 @@
 
 ## Current scope
 
-This change adds mode selection, authored objective-point metadata, editor visualization, and the end-of-round vote flow. Team Deathmatch remains the only implemented gameplay ruleset.
+This scaffold adds mode selection, authored objective-point metadata, CTF team-spawn metadata, editor visualization, display-only Control Point entities, and the end-of-round vote flow. Team Deathmatch remains the only implemented gameplay ruleset.
 
 The following systems are intentionally deferred:
 
@@ -10,7 +10,7 @@ The following systems are intentionally deferred:
 - Domination ownership, capture progress, contested states, and score ticks.
 - King of the Hill ownership, contesting, hold time, and score ticks.
 - Mode-specific HUD elements, announcements, win conditions, and bot behavior.
-- Live objective entities outside the spawn editor.
+- Interactive objective entities and capture zones.
 
 ## Mode registry
 
@@ -57,6 +57,14 @@ Objective points use the existing per-map authored-point JSON format. Schema ver
 
 The visual spawn editor renders translucent clientside model previews and authored markers. The server validates placement and count limits, stores valid objective metadata in `DMB.GetAuthoredObjectivePoints(modeID)`, and excludes objective points from the pickup-spawning runtime. Legacy saved `koth_point` entries are normalized to `domination_point` when loaded.
 
+The editor also defines `ctf_resistance_spawn` and `ctf_combine_spawn`. These use player-hull validation, remain separate from general `player_spawn` entries, and are exposed through `DMB.GetAuthoredCTFPlayerSpawns(teamValue)`. Current TDM spawning does not consume them.
+
+Display-only Control Point props are mode-aware:
+
+- Domination displays every valid authored Control Point.
+- King of the Hill displays one randomly selected valid Control Point.
+- The props are static and non-solid. They have no capture, contest, scoring, or interaction behavior.
+
 ## Planned implementation boundaries
 
 ### Capture the Flag
@@ -65,11 +73,11 @@ Create a dedicated CTF server module that materializes the two authored flag poi
 
 ### Domination
 
-Create one runtime control point for every authored domination point. Each point should own its capture progress, controlling team, contested state, and score-tick schedule. The host controls point count by authoring the map.
+Attach runtime ownership and capture state to every displayed authored Domination point. Each point should own its capture progress, controlling team, contested state, and score-tick schedule. The host controls point count by authoring the map.
 
 ### King of the Hill
 
-Select one runtime hill from the authored `domination_point` pool when KOTH begins. Every authored control point is a valid KOTH spawn candidate. Reuse capture-zone primitives from Domination where practical, while keeping KOTH scoring and ownership rules in its own mode module.
+Use the selected display point from the authored `domination_point` pool as the runtime hill when KOTH begins. Every authored Control Point is a valid KOTH candidate. Reuse capture-zone primitives from Domination where practical, while keeping KOTH scoring and ownership rules in its own mode module.
 
 ### Shared objective framework
 
@@ -87,5 +95,9 @@ Introduce shared server helpers for objective entity lifecycle, team presence ch
 - `DMB.GetKOTHSpawnCandidates()` returns every valid authored Domination point.
 - Each CTF team rejects a second authored flag point.
 - Domination accepts any number of authored points.
-- Objective models appear in the editor and never spawn as live gameplay entities.
+- The editor exposes separate Resistance and Combine CTF player-spawn types.
+- CTF team spawns remain excluded from the normal TDM spawn pool.
+- Domination displays every valid Control Point as a non-solid prop.
+- KOTH displays exactly one valid Control Point as a non-solid prop.
+- Display props have no capture or scoring behavior.
 - Existing pickup, player-spawn, zombie-spawn, TDM round, and result behavior remains unchanged.

@@ -38,6 +38,30 @@ DMB.Modes = {
     }
 }
 
+DMB.TeamSpawnPointOrder = {
+    "ctf_resistance_spawn",
+    "ctf_combine_spawn"
+}
+
+DMB.TeamSpawnPointKinds = {
+    ctf_resistance_spawn = {
+        id = "ctf_resistance_spawn",
+        mode = "ctf",
+        teamKey = "resistance",
+        label = "Resistance Player Spawn",
+        shortLabel = "Resistance Spawn",
+        color = Color(255, 210, 35)
+    },
+    ctf_combine_spawn = {
+        id = "ctf_combine_spawn",
+        mode = "ctf",
+        teamKey = "combine",
+        label = "Combine Player Spawn",
+        shortLabel = "Combine Spawn",
+        color = Color(220, 45, 45)
+    }
+}
+
 DMB.ObjectivePointOrder = {
     "ctf_resistance_flag",
     "ctf_combine_flag",
@@ -90,6 +114,39 @@ end
 
 function DMB.GetOrderedModeIDs()
     return table.Copy(DMB.ModeOrder)
+end
+
+function DMB.GetTeamSpawnPointDefinition(kindID)
+    return DMB.TeamSpawnPointKinds[tostring(kindID or "")]
+end
+
+function DMB.IsTeamSpawnPointKind(kindID)
+    return DMB.GetTeamSpawnPointDefinition(kindID) ~= nil
+end
+
+function DMB.GetOrderedTeamSpawnPointKinds()
+    local definitions = {}
+
+    for _, kindID in ipairs(DMB.TeamSpawnPointOrder) do
+        local definition = DMB.TeamSpawnPointKinds[kindID]
+        if definition then
+            definitions[#definitions + 1] = definition
+        end
+    end
+
+    return definitions
+end
+
+function DMB.NormalizeTeamKey(teamValue)
+    if teamValue == 1 or teamValue == "1" then return "resistance" end
+    if teamValue == 2 or teamValue == "2" then return "combine" end
+
+    teamValue = string.lower(tostring(teamValue or ""))
+    if teamValue == "resistance" or teamValue == "combine" then
+        return teamValue
+    end
+
+    return nil
 end
 
 function DMB.NormalizeObjectivePointKind(kindID)

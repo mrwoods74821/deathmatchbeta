@@ -93,8 +93,24 @@ local allowedKinds = {
     player_spawn = true
 }
 
+for kindID in pairs(DMB.TeamSpawnPointKinds or {}) do
+    allowedKinds[kindID] = true
+end
+
 for kindID in pairs(DMB.ObjectivePointKinds or {}) do
     allowedKinds[kindID] = true
+end
+
+local function teamSpawnDefinition(kindID)
+    return DMB.GetTeamSpawnPointDefinition and DMB.GetTeamSpawnPointDefinition(kindID) or nil
+end
+
+local function isTeamSpawnKind(kindID)
+    return teamSpawnDefinition(kindID) ~= nil
+end
+
+local function isPlayerSpawnKind(kindID)
+    return kindID == "player_spawn" or isTeamSpawnKind(kindID)
 end
 
 local function objectiveDefinition(kindID)
@@ -638,7 +654,7 @@ local function traceEditorPlacement(ply, kind)
         return nil, "Aim at a floor surface."
     end
 
-    if kind == "player_spawn" then
+    if isPlayerSpawnKind(kind) then
         return validatePlayerSpawnPosition(trace.HitPos, ply:EyeAngles().y)
     end
 
@@ -1292,17 +1308,36 @@ local function clearAuthoredPlayerSpawns()
         end
     end
 
+    for _, entities in pairs(state.ctfTeamSpawnEntities or {}) do
+        for _, entity in ipairs(entities) do
+            if IsValid(entity) then
+                entity:Remove()
+            end
+        end
+    end
+
     state.playerSpawnEntities = {}
+    state.ctfTeamSpawnEntities = {
+        resistance = {},
+        combine = {}
+    }
 end
 
-local function createAuthoredPlayerSpawn(point, position)
+local function createAuthoredPlayerSpawn(point, position, teamKey)
     local entity = ents.Create("info_target")
     if not IsValid(entity) then return nil end
 
     entity.DMBAuthoredPlayerSpawn = true
-    entity:SetName("dmb_authored_player_spawn_" .. point.id)
+    entity.DMBAuthoredTeamSpawn = teamKey
+    entity:SetName(string.format(
+        "dmb_authored_%s_spawn_%d",
+        teamKey or "player",
+        point.id
+    ))
     entity:SetPos(position)
     entity:SetAngles(Angle(0, point.yaw or 0, 0))
+    entity:SetNWString("DMB_AuthoredSpawnTeam", teamKey or "")
+    entity:SetNWInt("DMB_AuthoredSpawnPointID", point.id)
     entity:Spawn()
     entity:Activate()
     return entity
@@ -1312,6 +1347,22 @@ function DMB.GetAuthoredPlayerSpawns()
     local valid = {}
 
     for _, entity in ipairs(state.playerSpawnEntities or {}) do
+        if IsValid(entity) then
+            valid[#valid + 1] = entity
+        end
+    end
+
+    return valid
+end
+
+function DMB.GetAuthoredCTFPlayerSpawns(teamValue)
+    local teamKey = DMB.NormalizeTeamKey and DMB.NormalizeTeamKey(teamValue) or nil
+    if not teamKey then return {} end
+
+    local valid = {}
+    local entities = state.ctfTeamSpawnEntities and state.ctfTeamSpawnEntities[teamKey] or {}
+
+    for _, entity in ipairs(entities or {}) do
         if IsValid(entity) then
             valid[#valid + 1] = entity
         end
@@ -1371,6 +1422,8 @@ local function rebuildPickupSlots()
     local objectiveCounts = {}
     local invalidPoints = 0
     local playerSpawnCount = 0
+    local resistanceSpawnCount = 0
+    local combineSpawnCount = 0
 
     for _, point in ipairs(state.points or {}) do
         if isObjectiveKind(point.kind) then
@@ -1400,14 +1453,27 @@ local function rebuildPickupSlots()
                     state.invalidPointReasons[tostring(point.id)] = reason or "unknown reason"
                 end
             end
-        elseif point.kind == "player_spawn" then
+        elseif isPlayerSpawnKind(point.kind) then
             local validPosition, reason = validatePlayerSpawnPosition(point.pos, point.yaw)
 
             if validPosition then
-                local spawnEntity = createAuthoredPlayerSpawn(point, validPosition)
+                local definition = teamSpawnDefinition(point.kind)
+                local teamKey = definition and definition.teamKey or nil
+                local spawnEntity = createAuthoredPlayerSpawn(point, validPosition, teamKey)
+
                 if IsValid(spawnEntity) then
-                    state.playerSpawnEntities[#state.playerSpawnEntities + 1] = spawnEntity
-                    playerSpawnCount = playerSpawnCount + 1
+                    if teamKey then
+                        state.ctfTeamSpawnEntities[teamKey][#state.ctfTeamSpawnEntities[teamKey] + 1] = spawnEntity
+
+                        if teamKey == "resistance" then
+                            resistanceSpawnCount = resistanceSpawnCount + 1
+                        elseif teamKey == "combine" then
+                            combineSpawnCount = combineSpawnCount + 1
+                        end
+                    else
+                        state.playerSpawnEntities[#state.playerSpawnEntities + 1] = spawnEntity
+                        playerSpawnCount = playerSpawnCount + 1
+                    end
                 else
                     invalidPoints = invalidPoints + 1
                     state.invalidPointReasons[tostring(point.id)] = "Could not create an info_target."
@@ -1462,6 +1528,7 @@ local function rebuildPickupSlots()
     end
 
     state.rebuilding = false
+    hook.Run("DMB_AuthoredPointsRebuilt")
 
     local healthCount = 0
     local armorCount = 0
@@ -1473,12 +1540,14 @@ local function rebuildPickupSlots()
     end
 
     print(string.format(
-        "[Deathmatch Beta] Loaded %d weapon points, %d health points, %d armor points, %d zombie points, and %d custom player spawns from %s (%d invalid).",
+        "[Deathmatch Beta] Loaded %d weapon points, %d health points, %d armor points, %d zombie points, %d general player spawns, %d Resistance CTF spawns, and %d Combine CTF spawns from %s (%d invalid).",
         #weaponSlots,
         healthCount,
         armorCount,
         zombieCount,
         playerSpawnCount,
+        resistanceSpawnCount,
+        combineSpawnCount,
         "data/" .. DATA_FILE,
         invalidPoints
     ))
@@ -1501,7 +1570,7 @@ local function scheduleRebuild()
 end
 
 local function validateAuthoredPoint(point)
-    if point.kind == "player_spawn" then
+    if isPlayerSpawnKind(point.kind) then
         return validatePlayerSpawnPosition(point.pos, point.yaw)
     elseif point.kind == "zombie" then
         return validateZombieSpawnPosition(point.pos, point.yaw)
@@ -1917,7 +1986,7 @@ net.Receive(NET_UPDATE, function(_, ply)
 
     local validPosition, reason
 
-    if newKind == "player_spawn" then
+    if isPlayerSpawnKind(newKind) then
         validPosition, reason = validatePlayerSpawnPosition(point.pos, newYaw)
     elseif newKind == "zombie" then
         validPosition, reason = validateZombieSpawnPosition(point.pos, newYaw)

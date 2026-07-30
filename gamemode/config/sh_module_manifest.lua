@@ -22,6 +22,7 @@ DMB.ModuleFiles = {
         "systems/gameplay/server/sv_empty_weapon_cleanup.lua",
         "systems/gameplay/server/sv_gameplay.lua",
         "systems/world_pickups/server/sv_world_pickups.lua",
+        "systems/modes/server/sv_objective_displays.lua",
         "systems/spectating/server/sv_spectating.lua",
         "effects/gibbing/server/sv_create_gibs.lua",
         "systems/headcrab_takeover/server/sv_main.lua",

@@ -40,6 +40,16 @@ local kinds = {
     { id = "player_spawn", label = "Custom player spawn", color = Color(190, 105, 255) }
 }
 
+for _, definition in ipairs(DMB.GetOrderedTeamSpawnPointKinds and DMB.GetOrderedTeamSpawnPointKinds() or {}) do
+    kinds[#kinds + 1] = {
+        id = definition.id,
+        label = definition.label,
+        color = definition.color or color_white,
+        mode = definition.mode,
+        teamKey = definition.teamKey
+    }
+end
+
 for _, definition in ipairs(DMB.GetOrderedObjectivePointKinds and DMB.GetOrderedObjectivePointKinds() or {}) do
     kinds[#kinds + 1] = {
         id = definition.id,
@@ -83,6 +93,11 @@ end
 
 local function currentWeapon()
     return editor.weapons[editor.weaponIndex] or editor.weapons[1]
+end
+
+local function isPlayerSpawnKind(kindID)
+    return kindID == "player_spawn"
+        or (DMB.IsTeamSpawnPointKind and DMB.IsTeamSpawnPointKind(kindID))
 end
 
 local function getWeaponLabel(className)
@@ -238,7 +253,7 @@ local function localPlacementValid(trace)
         end
     end
 
-    local standingSpawn = currentKind().id == "player_spawn" or currentKind().id == "zombie"
+    local standingSpawn = isPlayerSpawnKind(currentKind().id) or currentKind().id == "zombie"
     local clearance = util.TraceHull({
         start = position,
         endpos = position,
@@ -414,9 +429,12 @@ end
 local function pointLabel(point)
     local label
     local objective = DMB.GetObjectivePointDefinition and DMB.GetObjectivePointDefinition(point.kind) or nil
+    local teamSpawn = DMB.GetTeamSpawnPointDefinition and DMB.GetTeamSpawnPointDefinition(point.kind) or nil
 
     if objective then
         label = string.format("#%d  %s\n%s", point.id, string.upper(objective.label), objective.model)
+    elseif teamSpawn then
+        label = string.format("#%d  %s", point.id, string.upper(teamSpawn.label))
     elseif point.kind == "weapon" then
         label = string.format("#%d  WEAPON + AMMO\n%s", point.id, getWeaponLabel(point.weapon))
     elseif point.kind == "zombie" then
@@ -532,7 +550,7 @@ local function drawPointMarker(point, highlighted)
         render.DrawWireframeBox(position - right * 18 + Vector(0, 0, 12), angles, Vector(-12, -8, -8), Vector(12, 8, 8), color, true)
         render.DrawWireframeBox(position + right * 18 + Vector(0, 0, 10), angles, Vector(-9, -9, -7), Vector(9, 9, 7), Color(255, 210, 70), true)
         render.DrawLine(position - right * 18 + Vector(0, 0, 2), position + right * 18 + Vector(0, 0, 2), color, true)
-    elseif point.kind == "player_spawn" or point.kind == "zombie" then
+    elseif isPlayerSpawnKind(point.kind) or point.kind == "zombie" then
         drawPlayerHull(position, point.yaw, color)
         labelHeight = 78
     else
@@ -582,7 +600,7 @@ hook.Add("PostDrawTranslucentRenderables", "DMB_SpawnEditorWorldMarkers", functi
         local right = angles:Right()
         render.DrawWireframeBox(preview.pos - right * 18 + Vector(0, 0, 12), angles, Vector(-12, -8, -8), Vector(12, 8, 8), previewColor, true)
         render.DrawWireframeBox(preview.pos + right * 18 + Vector(0, 0, 10), angles, Vector(-9, -9, -7), Vector(9, 9, 7), previewColor, true)
-    elseif preview.kind == "player_spawn" or preview.kind == "zombie" then
+    elseif isPlayerSpawnKind(preview.kind) or preview.kind == "zombie" then
         drawPlayerHull(preview.pos, preview.yaw, previewColor)
         previewHeight = 82
     else
@@ -605,11 +623,17 @@ local function coverageSummary()
     local rotating = 0
     local weaponPoints = 0
     local customPlayerSpawns = 0
+    local resistancePlayerSpawns = 0
+    local combinePlayerSpawns = 0
     local zombiePoints = 0
 
     for _, point in ipairs(editor.points) do
         if DMB.IsObjectivePointKind and DMB.IsObjectivePointKind(point.kind) then
             objectiveCounts[point.kind] = (objectiveCounts[point.kind] or 0) + 1
+        elseif point.kind == "ctf_resistance_spawn" then
+            resistancePlayerSpawns = resistancePlayerSpawns + 1
+        elseif point.kind == "ctf_combine_spawn" then
+            combinePlayerSpawns = combinePlayerSpawns + 1
         elseif point.kind == "player_spawn" then
             customPlayerSpawns = customPlayerSpawns + 1
         elseif point.kind == "zombie" then
@@ -627,7 +651,7 @@ local function coverageSummary()
 
     local exactCount = table.Count(exact)
     local coverage = math.min(editor.weaponCount, exactCount + rotating)
-    return weaponPoints, coverage, rotating, customPlayerSpawns, zombiePoints, objectiveCounts
+    return weaponPoints, coverage, rotating, customPlayerSpawns, resistancePlayerSpawns, combinePlayerSpawns, zombiePoints, objectiveCounts
 end
 
 hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
@@ -635,7 +659,7 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
 
     local kind = currentKind()
     local weapon = currentWeapon()
-    local weaponPoints, coverage, rotating, customPlayerSpawns, zombiePoints, objectiveCounts = coverageSummary()
+    local weaponPoints, coverage, rotating, customPlayerSpawns, resistancePlayerSpawns, combinePlayerSpawns, zombiePoints, objectiveCounts = coverageSummary()
     local invalidCount = table.Count(editor.invalidPoints or {})
     local width = 500
     local x = 24
@@ -654,6 +678,8 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
         selectionText = "Regular npc_zombie; maximum one active per point"
     elseif kind.id == "player_spawn" then
         selectionText = "Custom spawns override every native map spawn"
+    elseif DMB.IsTeamSpawnPointKind and DMB.IsTeamSpawnPointKind(kind.id) then
+        selectionText = "Reserved for Capture the Flag team spawning"
     elseif DMB.IsObjectivePointKind and DMB.IsObjectivePointKind(kind.id) then
         selectionText = tostring(kind.model)
         if kind.maxCount then
@@ -665,7 +691,13 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
 
     draw.SimpleText("Selection: " .. selectionText, "DermaDefaultBold", x + 16, y + 48 + lineHeight * 2, Color(255, 220, 100), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText(string.format("Weapon coverage: %d/%d  |  points: %d  |  rotating: %d", coverage, editor.weaponCount, weaponPoints, rotating), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 3, coverage >= editor.weaponCount and Color(90, 255, 120) or Color(255, 140, 90), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
-    draw.SimpleText(string.format("Player spawns: %d custom  |  %d native map", customPlayerSpawns, #editor.mapSpawns), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 4, customPlayerSpawns > 0 and Color(190, 105, 255) or mapSpawnColor, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+    draw.SimpleText(string.format(
+        "Spawns: General %d  |  CTF R %d  |  CTF C %d  |  Native %d",
+        customPlayerSpawns,
+        resistancePlayerSpawns,
+        combinePlayerSpawns,
+        #editor.mapSpawns
+    ), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 4, customPlayerSpawns > 0 and Color(190, 105, 255) or mapSpawnColor, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText(string.format("Zombie spawns: %d regular npc_zombie  |  Invalid points: %d", zombiePoints, invalidCount), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 5, invalidCount > 0 and Color(255, 65, 65) or Color(255, 125, 70), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText(string.format(
         "Objectives: CTF R %d/1  C %d/1  |  Domination / KOTH candidates %d",
