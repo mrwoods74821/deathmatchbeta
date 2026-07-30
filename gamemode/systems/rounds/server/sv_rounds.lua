@@ -239,17 +239,21 @@ local function resetRoundSystem()
     beginCountdown()
 end
 
-local function startRoundSystemWithModeVote()
+local function startRoundSystemWithTDM()
     if DMB.CancelModeVote then
         DMB.CancelModeVote()
     end
 
+    if DMB.SetCurrentModeID then
+        DMB.SetCurrentModeID("tdm")
+    end
+
     prepareNextRound()
-    beginModeVote()
+    beginCountdown()
 end
 
 hook.Add("InitPostEntity", "DMB_StartRoundSystem", function()
-    timer.Simple(0, startRoundSystemWithModeVote)
+    timer.Simple(0, startRoundSystemWithTDM)
 end)
 
 hook.Add("OnReloaded", "DMB_RestartRoundSystem", function()

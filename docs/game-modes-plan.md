@@ -29,7 +29,7 @@ The selected mode is published through `DMB_CurrentMode` and `DMB_CurrentModeNam
 
 The server lifecycle is:
 
-On initial map load, the server starts with the 30-second `mode_vote` phase, applies the selected mode, then enters the normal round countdown.
+On initial map load, the server starts directly in Team Deathmatch after the normal round countdown. The first mode vote happens after that opening round ends.
 
 1. `active` — current round gameplay.
 2. `results` — existing round-results window.
