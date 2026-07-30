@@ -3,6 +3,8 @@ DMB = DMB or {}
 local NET_STATE = "DMB_ModeVote_State"
 local NET_CAST = "DMB_ModeVote_Cast"
 local NET_RESULT = "DMB_ModeVote_Result"
+local SOUND_HOVER = "buttons/button15.wav"
+local SOUND_CLICK = "buttons/button14.wav"
 
 local COLORS = {
     panel = Color(62, 70, 55),
@@ -168,7 +170,14 @@ function DMB.CreateModeVotePanel(parent)
         button:SetSkin(DMB.Steam2004SkinName or "Steam 2004")
         button.ModeID = modeID
         button.DoClick = function()
-            DMB.CastModeVote(modeID)
+            if DMB.CastModeVote(modeID) then
+                surface.PlaySound(SOUND_CLICK)
+            end
+        end
+        button.OnCursorEntered = function(self)
+            if self:IsEnabled() then
+                surface.PlaySound(SOUND_HOVER)
+            end
         end
         button.Paint = function(self, width, height)
             local enabled = voteState.active and CurTime() < voteState.endsAt

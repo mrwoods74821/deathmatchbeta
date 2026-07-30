@@ -70,19 +70,38 @@ local function refreshControlPoints()
     nextRefreshAt = CurTime() + 0.5
 end
 
-local function ownerColor(entity)
+local function ringFade(entity)
+    local ply = LocalPlayer()
+    if not IsValid(ply) then return 0 end
+
+    local nearDistance = math.max(DMB.ControlPointRingFadeNear or 450, 0)
+    local farDistance = math.max(DMB.ControlPointRingFadeFar or 1400, nearDistance + 1)
+    local distance = ply:EyePos():Distance(entity:GetPos())
+
+    if distance <= nearDistance then return 1 end
+    if distance >= farDistance then return 0 end
+
+    local fraction = math.Clamp((distance - nearDistance) / (farDistance - nearDistance), 0, 1)
+    local smooth = fraction * fraction * (3 - 2 * fraction)
+    return 1 - smooth
+end
+
+local function ownerColor(entity, alphaScale)
     local ownerKey = entity:GetNWString("DMB_ControlPointOwner", "neutral")
     local baseColor = DMB.GetControlPointOwnerColor and DMB.GetControlPointOwnerColor(ownerKey)
         or Color(145, 150, 145)
 
-    return Color(baseColor.r, baseColor.g, baseColor.b, 235)
+    return Color(baseColor.r, baseColor.g, baseColor.b, math.floor(235 * alphaScale))
 end
 
 local function drawCaptureRing(entity)
+    local fade = ringFade(entity)
+    if fade <= 0 then return end
+
     local radius = math.max(entity:GetNWFloat("DMB_CaptureRadius", DMB.ControlPointCaptureRadius or 192), 1)
     local center = entity:GetPos() + Vector(0, 0, RING_HEIGHT)
-    local color = ownerColor(entity)
-    local shadow = Color(15, 18, 15, 190)
+    local color = ownerColor(entity, fade)
+    local shadow = Color(15, 18, 15, math.floor(190 * fade))
 
     cam.IgnoreZ(true)
 

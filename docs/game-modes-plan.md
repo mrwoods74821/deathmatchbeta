@@ -46,6 +46,8 @@ Vote resolution rules:
 - When multiple modes tie for first place, one tied mode is selected randomly.
 - Players may change their vote while voting remains open.
 - Bots do not vote.
+- Voice chat is global and full-volume during round results and mode voting.
+- Vote buttons use default Garry's Mod hover and click sounds.
 
 ## Authored objective points
 
@@ -68,6 +70,7 @@ Display-only Control Point props are mode-aware:
 - Control Point props are static and solid.
 - Each displayed Control Point has a 192-unit capture-area outline.
 - The outline is gray while neutral, yellow for Resistance ownership, and red for Combine ownership.
+- The outline is fully visible within 450 units and smoothly fades out by 1,400 units.
 - Ownership can be updated automatically by the capture scaffold or manually through `DMB.SetControlPointOwner(pointID, ownerValue)`.
 
 Capture the Flag displays both authored flags as non-solid props. Both use `models/debug/debugwhite`; the Resistance flag is yellow and the Combine flag is red by default.
