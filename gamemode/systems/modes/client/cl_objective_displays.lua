@@ -252,6 +252,7 @@ local function createCapturePanel()
     panel:SetMouseInputEnabled(false)
     panel:SetKeyboardInputEnabled(false)
     panel:SetZPos(32740)
+    panel.TitleText = "CONTROL POINT"
     panel.StatusText = ""
     panel.CountsText = ""
 
@@ -268,7 +269,7 @@ local function createCapturePanel()
         surface.DrawRect(1, 1, width - 2, 23)
         drawBevel(0, 0, width, height, true)
 
-        draw.SimpleText("CONTROL POINT", "DMBControlPointTitle", 10, 5, HUD_COLORS.text, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+        draw.SimpleText(self.TitleText or "CONTROL POINT", "DMBControlPointTitle", 10, 5, HUD_COLORS.text, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
         draw.SimpleText(self.CountsText or "", "DMBControlPointCounts", width - 10, 6, HUD_COLORS.muted, TEXT_ALIGN_RIGHT, TEXT_ALIGN_TOP)
         draw.SimpleText(self.StatusText or "", "DMBControlPointStatus", 12, 63, HUD_COLORS.text, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     end
@@ -313,7 +314,9 @@ local function updateCapturePanel()
     local ply = LocalPlayer()
     local resistance = target:GetNWInt("DMB_ResistanceInside", 0)
     local combine = target:GetNWInt("DMB_CombineInside", 0)
+    local objectiveMode = target:GetNWString("DMB_ObjectiveMode", GetGlobalString("DMB_CurrentMode", "domination"))
 
+    capturePanel.TitleText = objectiveMode == "koth" and "THE HILL" or "CONTROL POINT"
     capturePanel.StatusText = statusText(target, localTeamKey(ply))
     capturePanel.CountsText = string.format("Resistance %d    Combine %d", resistance, combine)
     captureProgress:SetFraction(displayedFraction)

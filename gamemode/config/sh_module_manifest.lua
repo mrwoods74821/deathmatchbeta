@@ -13,6 +13,7 @@ DMB.ModuleFiles = {
         "effects/ragdoll_blood/sh_ragdoll_blood.lua",
     },
     server = {
+        "systems/chat/server/sv_gamemode_chat.lua",
         "systems/config/server/sv_settings.lua",
         "systems/modes/server/sv_mode_vote.lua",
         "systems/rounds/server/sv_rounds.lua",
@@ -36,6 +37,8 @@ DMB.ModuleFiles = {
     client = {
         "ui/steam2004/cl_loader.lua",
         "ui/cl_chatbox.lua",
+        "systems/chat/client/cl_gamemode_chat.lua",
+        "ui/cl_ui_sounds.lua",
         "ui/cl_voice_chat.lua",
         "ui/cl_scoreboard.lua",
         "ui/cl_default_weapon_selection_tint.lua",
@@ -63,6 +66,8 @@ DMB.ModuleFiles = {
         "config/sh_modes.lua",
         "ui/steam2004/cl_loader.lua",
         "ui/cl_chatbox.lua",
+        "systems/chat/client/cl_gamemode_chat.lua",
+        "ui/cl_ui_sounds.lua",
         "ui/cl_voice_chat.lua",
         "ui/steam2004/steamgreen.lua",
         "ui/steam2004/dproperties.lua",

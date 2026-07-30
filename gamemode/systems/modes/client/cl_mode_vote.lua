@@ -3,8 +3,6 @@ DMB = DMB or {}
 local NET_STATE = "DMB_ModeVote_State"
 local NET_CAST = "DMB_ModeVote_Cast"
 local NET_RESULT = "DMB_ModeVote_Result"
-local SOUND_HOVER = "buttons/button15.wav"
-local SOUND_CLICK = "buttons/button14.wav"
 
 local COLORS = {
     panel = Color(62, 70, 55),
@@ -138,13 +136,11 @@ net.Receive(NET_RESULT, function()
         reason = "was selected at random from the tied modes"
     end
 
-    chat.AddText(
-        Color(202, 224, 178),
-        "[DMB Mode Vote] ",
-        color_white,
-        modeName(selectedModeID) .. " " .. reason .. "."
-    )
-    surface.PlaySound("buttons/button14.wav")
+    if DMB.AddGamemodeChatMessage then
+        DMB.AddGamemodeChatMessage(modeName(selectedModeID) .. " " .. reason .. ".")
+    end
+
+    surface.PlaySound("buttons/blip1.wav")
 end)
 
 function DMB.CreateModeVotePanel(parent)
@@ -170,14 +166,7 @@ function DMB.CreateModeVotePanel(parent)
         button:SetSkin(DMB.Steam2004SkinName or "Steam 2004")
         button.ModeID = modeID
         button.DoClick = function()
-            if DMB.CastModeVote(modeID) then
-                surface.PlaySound(SOUND_CLICK)
-            end
-        end
-        button.OnCursorEntered = function(self)
-            if self:IsEnabled() then
-                surface.PlaySound(SOUND_HOVER)
-            end
+            DMB.CastModeVote(modeID)
         end
         button.Paint = function(self, width, height)
             local enabled = voteState.active and CurTime() < voteState.endsAt

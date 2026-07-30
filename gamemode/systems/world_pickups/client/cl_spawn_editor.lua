@@ -121,8 +121,9 @@ local function sendActiveState()
 end
 
 local function editorMessage(message, isError)
-    local accent = isError and Color(255, 90, 90) or Color(80, 220, 255)
-    chat.AddText(accent, "[DMB Spawn Editor] ", color_white, tostring(message or ""))
+    if DMB.AddGamemodeChatMessage then
+        DMB.AddGamemodeChatMessage(tostring(message or ""))
+    end
 end
 
 local function toggleEditor(forceState)

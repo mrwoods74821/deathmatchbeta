@@ -1953,9 +1953,9 @@ concommand.Add("dmb_bots_nav_status", function(ply)
         or "No navmesh is loaded. Managed bots are using direct-movement fallback routing."
 
     if IsValid(ply) then
-        ply:ChatPrint("[Deathmatch Beta] " .. message)
+        DMB.SendGamemodeChat(ply, message)
     else
-        print("[Deathmatch Beta] " .. message)
+        print("[DMB] " .. message)
     end
 end)
 

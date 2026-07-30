@@ -90,6 +90,12 @@ Displayed Domination and KOTH Control Points now track capture state during the 
 
 While the local player is inside an active capture circle, a passive Steam 2004 `DProgress` panel shows the current fraction, team counts, and a status such as capturing, neutralizing, reversing, paused, restoring, or secured.
 
+The panel title reads `CONTROL POINT` in Domination and `THE HILL` in King of the Hill.
+
+Gamemode chat uses the exact `[DMB]` prefix. Resistance is yellow and Combine is red. Ownership events announce point captures in Domination and hill captures in KOTH; future flag runtime code can call `DMB.AnnounceFlagTaken(teamValue)` or run `DMB_FlagTaken`.
+
+All Derma buttons use `ui/buttonrollover.wav` on hover and `ui/buttonclickrelease.wav` on click. Mode-vote completion plays `buttons/blip1.wav`.
+
 ## Planned implementation boundaries
 
 ### Capture the Flag

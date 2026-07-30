@@ -359,13 +359,13 @@ function HCDetach.Force(ply, ent)
     if IsValid(ply) then
         local now = CurTime()
         if ForceCooldown[ply] and now < ForceCooldown[ply] then
-            ply:ChatPrint("[Headcrab Detaching] Please wait before forcing another detach.")
+            DMB.SendGamemodeChat(ply, "Please wait before forcing another detach.")
             return
         end
     end
 
     if not IsValid(ent) or not ent:IsNPC() then
-        if IsValid(ply) then ply:ChatPrint("[Headcrab Detaching] That's not a valid zombie NPC.") end
+        if IsValid(ply) then DMB.SendGamemodeChat(ply, "That's not a valid zombie NPC.") end
         return
     end
 
@@ -380,13 +380,13 @@ function HCDetach.Force(ply, ent)
     )
 
     if not validClass then
-        if IsValid(ply) then ply:ChatPrint("[Headcrab Detaching] That NPC doesn't support headcrab detaching.") end
+        if IsValid(ply) then DMB.SendGamemodeChat(ply, "That NPC doesn't support headcrab detaching.") end
         return
     end
 
     local d = GetData(ent)
     if d.DetachDone then
-        if IsValid(ply) then ply:ChatPrint("[Headcrab Detaching] Detach event already in progress on this zombie.") end
+        if IsValid(ply) then DMB.SendGamemodeChat(ply, "Detach event already in progress on this zombie.") end
         return
     end
 
@@ -396,7 +396,7 @@ function HCDetach.Force(ply, ent)
 
     d.DetachRolled  = true
     d.CooldownUntil = 0
-    if IsValid(ply) then ply:ChatPrint("[Headcrab Detaching] Forcing detach on " .. class .. ".") end
+    if IsValid(ply) then DMB.SendGamemodeChat(ply, "Forcing detach on " .. class .. ".") end
     RunDetach(ent)
 end
 

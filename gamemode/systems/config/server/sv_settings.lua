@@ -16,15 +16,15 @@ end
 local function requireAdmin(ply)
     if not IsValid(ply) then return true end
     if ply:IsAdmin() then return true end
-    ply:ChatPrint("[Deathmatch Beta] Administrator access required.")
+    DMB.SendGamemodeChat(ply, "Administrator access required.")
     return false
 end
 
 local function notify(ply, message)
     if IsValid(ply) then
-        ply:ChatPrint("[Deathmatch Beta] " .. message)
+        DMB.SendGamemodeChat(ply, message)
     else
-        print("[Deathmatch Beta] " .. message)
+        print("[DMB] " .. message)
     end
 end
 
