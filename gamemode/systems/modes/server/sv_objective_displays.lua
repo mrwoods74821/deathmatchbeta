@@ -76,6 +76,10 @@ local function createDisplay(point, modeID)
     entity:SetAngles(Angle(0, point.yaw or 0, 0))
     entity:SetKeyValue("solid", isControlPoint and "6" or "0")
     entity:SetKeyValue("DisableBoneFollowers", "1")
+
+    entity:Spawn()
+    entity:Activate()
+
     entity:SetNWBool("DMB_ModeObjectiveDisplay", true)
     entity:SetNWString("DMB_ObjectiveMode", modeID)
     entity:SetNWString("DMB_ObjectiveKind", point.kind or "")
@@ -93,9 +97,6 @@ local function createDisplay(point, modeID)
     elseif definition and definition.teamKey then
         entity:SetNWString("DMB_ObjectiveTeam", definition.teamKey)
     end
-
-    entity:Spawn()
-    entity:Activate()
 
     if definition and definition.material then
         entity:SetMaterial(definition.material)

@@ -1,6 +1,11 @@
 DMB = DMB or {}
 
-local RING_MATERIAL = Material("sprites/physbeam")
+local RING_MATERIAL = CreateMaterial("DMB_ControlPointCaptureRing", "UnlitGeneric", {
+    ["$basetexture"] = "vgui/white",
+    ["$vertexcolor"] = "1",
+    ["$vertexalpha"] = "1",
+    ["$translucent"] = "1"
+})
 local RING_SEGMENTS = 72
 local RING_HEIGHT = 3
 local cachedControlPoints = {}
@@ -55,9 +60,8 @@ end
 local function refreshControlPoints()
     cachedControlPoints = {}
 
-    for _, entity in ipairs(ents.FindByClass("prop_dynamic_override")) do
+    for _, entity in ipairs(ents.GetAll()) do
         if IsValid(entity)
-            and entity:GetNWBool("DMB_ModeObjectiveDisplay", false)
             and entity:GetNWString("DMB_ObjectiveKind", "") == "domination_point" then
             cachedControlPoints[#cachedControlPoints + 1] = entity
         end
@@ -80,13 +84,17 @@ local function drawCaptureRing(entity)
     local color = ownerColor(entity)
     local shadow = Color(15, 18, 15, 190)
 
+    cam.IgnoreZ(true)
+
     for index = 1, RING_SEGMENTS do
         local startPosition = center + unitCircle[index] * radius
         local endPosition = center + unitCircle[index + 1] * radius
 
-        render.DrawBeam(startPosition, endPosition, 8, 0, 1, shadow)
-        render.DrawBeam(startPosition, endPosition, 4, 0, 1, color)
+        render.DrawBeam(startPosition, endPosition, 10, 0, 1, shadow)
+        render.DrawBeam(startPosition, endPosition, 5, 0, 1, color)
     end
+
+    cam.IgnoreZ(false)
 end
 
 local function drawBevel(x, y, width, height, raised)
@@ -171,9 +179,6 @@ end
 local function findLocalControlPoint()
     if GetGlobalString("DMB_RoundPhase", "") ~= "active" then return nil end
 
-    local modeID = GetGlobalString("DMB_CurrentMode", "tdm")
-    if modeID ~= "domination" and modeID ~= "koth" then return nil end
-
     local ply = LocalPlayer()
     if not IsValid(ply) or not ply:Alive() then return nil end
 
@@ -219,10 +224,7 @@ local function createCapturePanel()
         capturePanel:Remove()
     end
 
-    local root = GetHUDPanel()
-    if not IsValid(root) then return end
-
-    local panel = vgui.Create("DPanel", root)
+    local panel = vgui.Create("DPanel")
     capturePanel = panel
     DMB.ControlPointCapturePanel = panel
 
@@ -325,6 +327,23 @@ hook.Add("PostDrawTranslucentRenderables", "DMB_DrawControlPointCaptureAreas", f
 end)
 
 hook.Add("Think", "DMB_UpdateControlPointCapturePanel", updateCapturePanel)
+
+hook.Add("NetworkEntityCreated", "DMB_RefreshControlPointsWhenNetworked", function(entity)
+    timer.Simple(0, function()
+        if IsValid(entity)
+            and entity:GetNWString("DMB_ObjectiveKind", "") == "domination_point" then
+            nextRefreshAt = 0
+        end
+    end)
+end)
+
+hook.Add("EntityRemoved", "DMB_RefreshControlPointsWhenRemoved", function(entity)
+    if entity == captureTarget then
+        captureTarget = nil
+    end
+
+    nextRefreshAt = 0
+end)
 
 hook.Add("InitPostEntity", "DMB_RefreshControlPointCaptureAreas", function()
     cachedControlPoints = {}
