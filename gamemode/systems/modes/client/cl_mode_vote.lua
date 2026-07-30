@@ -159,18 +159,6 @@ function DMB.CreateModeVotePanel(parent)
         drawBevel(0, 0, width, height, false)
 
         draw.SimpleText("VOTE FOR THE NEXT MODE", "DMBModeVoteTitle", 10, 7, COLORS.text, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
-
-        local status
-        if voteState.active then
-            local remaining = math.max(math.ceil(voteState.endsAt - CurTime()), 0)
-            status = string.format("%d second%s remaining", remaining, remaining == 1 and "" or "s")
-        elseif voteState.selectedModeID ~= "" then
-            status = "Selected: " .. modeName(voteState.selectedModeID)
-        else
-            status = "Waiting for the server"
-        end
-
-        draw.SimpleText(status, "DMBModeVoteDetail", width - 10, 8, COLORS.textMuted, TEXT_ALIGN_RIGHT, TEXT_ALIGN_TOP)
     end
 
     for _, modeID in ipairs(DMB.GetOrderedModeIDs and DMB.GetOrderedModeIDs() or { "tdm" }) do
