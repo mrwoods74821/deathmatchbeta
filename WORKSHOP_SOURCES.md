@@ -40,20 +40,6 @@ The source archive used legacy `weapon_bp_*` class names. Its selected 2002 beha
 
 All other SWEP definitions, spawn icons, model families, materials, sounds, ammo entities, and unrelated effects from the source pack were removed. The selected RPG and SLAM retain their required projectile entities.
 
-## Combine prop models
-
-- https://steamcommunity.com/sharedfiles/filedetails/?id=657053833
-  - Steam title: `Combine Flags`
-  - Integrated 21 model/material files (13,189,022 bytes).
-  - Model path: `models/combine_flags/combine_flags.mdl`
-  - Source archive SHA-256: `4ad7d3e9342f39d9a76315062bec0384902badfe34f1b7710e4b43d686b90288`
-- https://steamcommunity.com/sharedfiles/filedetails/?id=2950049732
-  - Steam title: `Half-Life 2 beta stylish Combine statue`
-  - Integrated 9 model/material files (26,505,788 bytes).
-  - Model path: `models/combine_statue/combine_statue.mdl`
-  - Source archive SHA-256: `5231fa26ba4ba62e3eadd1dfd0decbecdd4b5cc555852ef8be6faa6e8926a65b`
-
-Both addons are Lua-free prop packs. Their complete model and material trees are installed under `content/models/` and `content/materials/`.
 
 ## Beta HUD
 

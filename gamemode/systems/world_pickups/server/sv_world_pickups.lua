@@ -93,32 +93,8 @@ local allowedKinds = {
     player_spawn = true
 }
 
-for kindID in pairs(DMB.TeamSpawnPointKinds or {}) do
-    allowedKinds[kindID] = true
-end
-
-for kindID in pairs(DMB.ObjectivePointKinds or {}) do
-    allowedKinds[kindID] = true
-end
-
-local function teamSpawnDefinition(kindID)
-    return DMB.GetTeamSpawnPointDefinition and DMB.GetTeamSpawnPointDefinition(kindID) or nil
-end
-
-local function isTeamSpawnKind(kindID)
-    return teamSpawnDefinition(kindID) ~= nil
-end
-
 local function isPlayerSpawnKind(kindID)
-    return kindID == "player_spawn" or isTeamSpawnKind(kindID)
-end
-
-local function objectiveDefinition(kindID)
-    return DMB.GetObjectivePointDefinition and DMB.GetObjectivePointDefinition(kindID) or nil
-end
-
-local function isObjectiveKind(kindID)
-    return objectiveDefinition(kindID) ~= nil
+    return kindID == "player_spawn"
 end
 
 local function registerResupplyEntity(entity)
@@ -195,22 +171,22 @@ local function sanitizeWeaponClass(value)
 end
 
 local function sanitizeKind(value)
-    if DMB.NormalizeObjectivePointKind then
-        value = DMB.NormalizeObjectivePointKind(value)
-    end
-
+    value = tostring(value or "")
     return allowedKinds[value] and value or "weapon"
 end
 
 local function sanitizePoint(raw, fallbackID)
     if not istable(raw) then return nil end
 
+    local kind = tostring(raw.kind or "")
+    if not allowedKinds[kind] then return nil end
+
     local position = tableToVector(raw.pos or raw.position)
     if not position then return nil end
 
     return {
         id = math.max(1, math.floor(tonumber(raw.id) or fallbackID or 1)),
-        kind = sanitizeKind(raw.kind),
+        kind = kind,
         weapon = sanitizeWeaponClass(raw.weapon),
         pos = position,
         yaw = sanitizeYaw(raw.yaw)
@@ -1308,35 +1284,17 @@ local function clearAuthoredPlayerSpawns()
         end
     end
 
-    for _, entities in pairs(state.ctfTeamSpawnEntities or {}) do
-        for _, entity in ipairs(entities) do
-            if IsValid(entity) then
-                entity:Remove()
-            end
-        end
-    end
-
     state.playerSpawnEntities = {}
-    state.ctfTeamSpawnEntities = {
-        resistance = {},
-        combine = {}
-    }
 end
 
-local function createAuthoredPlayerSpawn(point, position, teamKey)
+local function createAuthoredPlayerSpawn(point, position)
     local entity = ents.Create("info_target")
     if not IsValid(entity) then return nil end
 
     entity.DMBAuthoredPlayerSpawn = true
-    entity.DMBAuthoredTeamSpawn = teamKey
-    entity:SetName(string.format(
-        "dmb_authored_%s_spawn_%d",
-        teamKey or "player",
-        point.id
-    ))
+    entity:SetName(string.format("dmb_authored_player_spawn_%d", point.id))
     entity:SetPos(position)
     entity:SetAngles(Angle(0, point.yaw or 0, 0))
-    entity:SetNWString("DMB_AuthoredSpawnTeam", teamKey or "")
     entity:SetNWInt("DMB_AuthoredSpawnPointID", point.id)
     entity:Spawn()
     entity:Activate()
@@ -1355,56 +1313,6 @@ function DMB.GetAuthoredPlayerSpawns()
     return valid
 end
 
-function DMB.GetAuthoredCTFPlayerSpawns(teamValue)
-    local teamKey = DMB.NormalizeTeamKey and DMB.NormalizeTeamKey(teamValue) or nil
-    if not teamKey then return {} end
-
-    local valid = {}
-    local entities = state.ctfTeamSpawnEntities and state.ctfTeamSpawnEntities[teamKey] or {}
-
-    for _, entity in ipairs(entities or {}) do
-        if IsValid(entity) then
-            valid[#valid + 1] = entity
-        end
-    end
-
-    return valid
-end
-
-function DMB.GetAuthoredObjectivePoints(modeID)
-    local points = {}
-    modeID = modeID and string.lower(tostring(modeID)) or nil
-
-    for _, point in ipairs(state.objectivePoints or {}) do
-        local supportsMode = not modeID
-
-        if modeID then
-            if DMB.ObjectivePointSupportsMode then
-                supportsMode = DMB.ObjectivePointSupportsMode(point.kind, modeID)
-            else
-                supportsMode = point.mode == modeID
-            end
-        end
-
-        if supportsMode then
-            points[#points + 1] = {
-                id = point.id,
-                kind = point.kind,
-                mode = point.mode,
-                modes = table.Copy(point.modes or {}),
-                model = point.model,
-                position = Vector(point.position.x, point.position.y, point.position.z),
-                yaw = point.yaw
-            }
-        end
-    end
-
-    return points
-end
-
-function DMB.GetKOTHSpawnCandidates()
-    return DMB.GetAuthoredObjectivePoints("koth")
-end
 
 local function rebuildPickupSlots()
     state.rebuilding = true
@@ -1416,64 +1324,21 @@ local function rebuildPickupSlots()
 
     clearAuthoredPlayerSpawns()
     state.slots = {}
-    state.objectivePoints = {}
     state.invalidPointReasons = {}
+
     local weaponSlots = {}
-    local objectiveCounts = {}
     local invalidPoints = 0
     local playerSpawnCount = 0
-    local resistanceSpawnCount = 0
-    local combineSpawnCount = 0
 
     for _, point in ipairs(state.points or {}) do
-        if isObjectiveKind(point.kind) then
-            local definition = objectiveDefinition(point.kind)
-            local currentCount = objectiveCounts[point.kind] or 0
-            local maximum = tonumber(definition and definition.maxCount)
-
-            if maximum and currentCount >= maximum then
-                invalidPoints = invalidPoints + 1
-                state.invalidPointReasons[tostring(point.id)] = string.format("Only %d %s point(s) are allowed.", maximum, definition.label)
-            else
-                local validPosition, reason = validateFloorPosition(point.pos, point.yaw)
-
-                if validPosition then
-                    objectiveCounts[point.kind] = currentCount + 1
-                    state.objectivePoints[#state.objectivePoints + 1] = {
-                        id = point.id,
-                        kind = point.kind,
-                        mode = definition.mode,
-                        modes = table.Copy(definition.modes or {}),
-                        model = definition.model,
-                        position = validPosition,
-                        yaw = point.yaw
-                    }
-                else
-                    invalidPoints = invalidPoints + 1
-                    state.invalidPointReasons[tostring(point.id)] = reason or "unknown reason"
-                end
-            end
-        elseif isPlayerSpawnKind(point.kind) then
+        if point.kind == "player_spawn" then
             local validPosition, reason = validatePlayerSpawnPosition(point.pos, point.yaw)
 
             if validPosition then
-                local definition = teamSpawnDefinition(point.kind)
-                local teamKey = definition and definition.teamKey or nil
-                local spawnEntity = createAuthoredPlayerSpawn(point, validPosition, teamKey)
-
+                local spawnEntity = createAuthoredPlayerSpawn(point, validPosition)
                 if IsValid(spawnEntity) then
-                    if teamKey then
-                        state.ctfTeamSpawnEntities[teamKey][#state.ctfTeamSpawnEntities[teamKey] + 1] = spawnEntity
-
-                        if teamKey == "resistance" then
-                            resistanceSpawnCount = resistanceSpawnCount + 1
-                        elseif teamKey == "combine" then
-                            combineSpawnCount = combineSpawnCount + 1
-                        end
-                    else
-                        state.playerSpawnEntities[#state.playerSpawnEntities + 1] = spawnEntity
-                        playerSpawnCount = playerSpawnCount + 1
-                    end
+                    state.playerSpawnEntities[#state.playerSpawnEntities + 1] = spawnEntity
+                    playerSpawnCount = playerSpawnCount + 1
                 else
                     invalidPoints = invalidPoints + 1
                     state.invalidPointReasons[tostring(point.id)] = "Could not create an info_target."
@@ -1528,7 +1393,6 @@ local function rebuildPickupSlots()
     end
 
     state.rebuilding = false
-    hook.Run("DMB_AuthoredPointsRebuilt")
 
     local healthCount = 0
     local armorCount = 0
@@ -1540,14 +1404,12 @@ local function rebuildPickupSlots()
     end
 
     print(string.format(
-        "[Deathmatch Beta] Loaded %d weapon points, %d health points, %d armor points, %d zombie points, %d general player spawns, %d Resistance CTF spawns, and %d Combine CTF spawns from %s (%d invalid).",
+        "[Deathmatch Beta] Loaded %d weapon points, %d health points, %d armor points, %d zombie points, and %d player spawns from %s (%d invalid).",
         #weaponSlots,
         healthCount,
         armorCount,
         zombieCount,
         playerSpawnCount,
-        resistanceSpawnCount,
-        combineSpawnCount,
         "data/" .. DATA_FILE,
         invalidPoints
     ))
@@ -1581,22 +1443,9 @@ end
 
 local function collectInvalidAuthoredPoints()
     local invalid = {}
-    local objectiveCounts = {}
 
     for _, point in ipairs(state.points or {}) do
         local _, reason = validateAuthoredPoint(point)
-
-        if not reason and isObjectiveKind(point.kind) then
-            local definition = objectiveDefinition(point.kind)
-            local currentCount = objectiveCounts[point.kind] or 0
-            local maximum = tonumber(definition and definition.maxCount)
-
-            if maximum and currentCount >= maximum then
-                reason = string.format("Only %d %s point(s) are allowed.", maximum, definition.label)
-            else
-                objectiveCounts[point.kind] = currentCount + 1
-            end
-        end
 
         if reason then
             invalid[#invalid + 1] = {
@@ -1875,26 +1724,6 @@ local function findPointByID(pointID)
     return nil
 end
 
-local function countPointKind(kindID, ignoredPointID)
-    local count = 0
-
-    for _, point in ipairs(state.points or {}) do
-        if point.kind == kindID and point.id ~= ignoredPointID then
-            count = count + 1
-        end
-    end
-
-    return count
-end
-
-local function objectiveLimitAvailable(kindID, ignoredPointID)
-    local definition = objectiveDefinition(kindID)
-    local maximum = tonumber(definition and definition.maxCount)
-    if not maximum then return true end
-
-    return countPointKind(kindID, ignoredPointID) < maximum, definition, maximum
-end
-
 local function actionAllowed(ply)
     if not canEdit(ply) then return false end
     if (ply.DMBSpawnEditorNextAction or 0) > CurTime() then return false end
@@ -1917,13 +1746,6 @@ net.Receive(NET_ADD, function(_, ply)
     local kind = sanitizeKind(net.ReadString())
     local weaponClass = sanitizeWeaponClass(net.ReadString())
     local yaw = sanitizeYaw(net.ReadFloat())
-    local limitAvailable, definition, maximum = objectiveLimitAvailable(kind)
-
-    if not limitAvailable then
-        notify(ply, string.format("%s allows a maximum of %d point(s) on this map.", definition.label, maximum), true)
-        return
-    end
-
     local position, reason = traceEditorPlacement(ply, kind)
 
     if not position then
@@ -1977,13 +1799,6 @@ net.Receive(NET_UPDATE, function(_, ply)
     local newKind = sanitizeKind(net.ReadString())
     local newWeapon = sanitizeWeaponClass(net.ReadString())
     local newYaw = sanitizeYaw(net.ReadFloat())
-    local limitAvailable, definition, maximum = objectiveLimitAvailable(newKind, pointID)
-
-    if not limitAvailable then
-        notify(ply, string.format("%s allows a maximum of %d point(s) on this map.", definition.label, maximum), true)
-        return
-    end
-
     local validPosition, reason
 
     if isPlayerSpawnKind(newKind) then

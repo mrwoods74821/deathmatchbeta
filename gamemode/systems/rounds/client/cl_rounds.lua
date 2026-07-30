@@ -13,7 +13,7 @@ end)
 
 hook.Add("CreateMove", "DMB_LockInactiveRoundMovement", function(command)
     local phase = GetGlobalString("DMB_RoundPhase", "")
-    if phase ~= "countdown" and phase ~= "results" and phase ~= "mode_vote" then return end
+    if phase ~= "countdown" and phase ~= "results" then return end
 
     command:ClearMovement()
     command:ClearButtons()

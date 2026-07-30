@@ -64,25 +64,6 @@
     "model": "models/animations/zombiesoldiertorsocut.mdl",
     "valid": true
   },
-  "models/combine_flags/combine_flags.mdl": {
-    "materials": [
-      "models/combine_flags/flagpole",
-      "models/combine_flags/flagbase",
-      "models/combine_flags/texture_a",
-      "models/combine_flags/texture_alpha",
-      "models/combine_flags/texture_b",
-      "models/combine_flags/texture_c"
-    ],
-    "model": "models/combine_flags/combine_flags.mdl",
-    "valid": true
-  },
-  "models/combine_statue/combine_statue.mdl": {
-    "materials": [
-      "models/combine_statue/combine_statue_mat"
-    ],
-    "model": "models/combine_statue/combine_statue.mdl",
-    "valid": true
-  },
   "models/items/boxbuckshot_leak.mdl": {
     "materials": [
       "models/items_leak/buckshot"

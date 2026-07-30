@@ -1,15 +1,15 @@
 {
   "delete_bytes": 516149495,
   "delete_files": 2108,
-  "final_keep_bytes": 265213355,
-  "final_keep_files": 1372,
-  "keep_bytes": 267817121,
-  "keep_files": 1418,
+  "final_keep_bytes": 225518545,
+  "final_keep_files": 1342,
+  "keep_bytes": 228122311,
+  "keep_files": 1388,
   "post_audit_removed_bytes": 2603766,
   "post_audit_removed_files": 46,
   "replacement_files_removed": 1613,
   "replacement_files_retained_by_exception": 134,
   "replacement_files_total": 1747,
-  "total_bytes": 783966616,
-  "total_files": 3526
+  "total_bytes": 744271806,
+  "total_files": 3496
 }

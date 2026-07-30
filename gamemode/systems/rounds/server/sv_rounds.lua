@@ -2,7 +2,6 @@ DMB = DMB or {}
 DMB.Round = DMB.Round or {}
 
 local ROUND_THINK_INTERVAL = 0.1
-local MODE_VOTE_TIME = 30
 local NET_ROUND_ENDED = "DMB_RoundEnded"
 local NET_ROUND_STARTED = "DMB_RoundStarted"
 local NET_ROUND_RESULT = "DMB_RoundResult"
@@ -142,17 +141,6 @@ local function beginCountdown()
     freezeAll(true)
 end
 
-local function beginModeVote()
-    local voteEndsAt = CurTime() + MODE_VOTE_TIME
-    publishState("mode_vote", voteEndsAt)
-    freezeAll(true)
-    setZombieActivity(false)
-
-    if DMB.StartModeVote then
-        DMB.StartModeVote(voteEndsAt)
-    end
-end
-
 local function prepareNextRound()
     resetScores()
     resetPlayerRoundStats()
@@ -231,29 +219,12 @@ function DMB.GetRoundPhase()
 end
 
 local function resetRoundSystem()
-    if DMB.CancelModeVote then
-        DMB.CancelModeVote()
-    end
-
-    prepareNextRound()
-    beginCountdown()
-end
-
-local function startRoundSystemWithTDM()
-    if DMB.CancelModeVote then
-        DMB.CancelModeVote()
-    end
-
-    if DMB.SetCurrentModeID then
-        DMB.SetCurrentModeID("tdm")
-    end
-
     prepareNextRound()
     beginCountdown()
 end
 
 hook.Add("InitPostEntity", "DMB_StartRoundSystem", function()
-    timer.Simple(0, startRoundSystemWithTDM)
+    timer.Simple(0, resetRoundSystem)
 end)
 
 hook.Add("OnReloaded", "DMB_RestartRoundSystem", function()
@@ -288,14 +259,7 @@ timer.Create("DMB_RoundThink", ROUND_THINK_INTERVAL, 0, function()
     elseif state.phase == "active" then
         DMB.EndRound("time")
     elseif state.phase == "results" then
-        beginModeVote()
-    elseif state.phase == "mode_vote" then
         prepareNextRound()
-
-        if DMB.FinalizeModeVote then
-            DMB.FinalizeModeVote()
-        end
-
         beginCountdown()
     else
         resetRoundSystem()

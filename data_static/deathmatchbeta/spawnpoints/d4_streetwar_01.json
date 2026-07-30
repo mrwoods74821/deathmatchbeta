@@ -783,28 +783,6 @@
 		},
 		{
 			"pos": {
-				"y": 505.458,
-				"x": -2773.498,
-				"z": 35.031
-			},
-			"id": 80,
-			"kind": "ctf_resistance_flag",
-			"yaw": 90.356,
-			"weapon": "random"
-		},
-		{
-			"pos": {
-				"y": 2842.371,
-				"x": -722.279,
-				"z": -28.969
-			},
-			"id": 81,
-			"kind": "ctf_combine_flag",
-			"yaw": -0.693,
-			"weapon": "random"
-		},
-		{
-			"pos": {
 				"y": 2383.861,
 				"x": -711.449,
 				"z": -61.969
@@ -966,39 +944,6 @@
 			"id": 96,
 			"kind": "player_spawn",
 			"yaw": -172.462,
-			"weapon": "random"
-		},
-		{
-			"pos": {
-				"y": 1035.725,
-				"x": 5.545,
-				"z": 59.031
-			},
-			"id": 101,
-			"kind": "domination_point",
-			"yaw": -90.07,
-			"weapon": "random"
-		},
-		{
-			"pos": {
-				"y": 70.874,
-				"x": -2123.246,
-				"z": 27.031
-			},
-			"id": 102,
-			"kind": "domination_point",
-			"yaw": -1.726,
-			"weapon": "random"
-		},
-		{
-			"pos": {
-				"y": 2830.365,
-				"x": -490.822,
-				"z": -4.969
-			},
-			"id": 103,
-			"kind": "domination_point",
-			"yaw": 0.188,
 			"weapon": "random"
 		}
 	],

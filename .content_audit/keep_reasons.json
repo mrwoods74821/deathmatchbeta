@@ -107,69 +107,6 @@
   "materials/missinginformation/particle/snow_mi.vtf": [
     "texture dependency of materials/missinginformation/particle/snow_drift_mi.vmt"
   ],
-  "materials/models/combine_flags/flagbase.vmt": [
-    "GMod material for models/combine_flags/combine_flags.mdl",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/flagbase.vtf": [
-    "texture dependency of materials/models/combine_flags/flagbase.vmt",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/flagbase_n.vtf": [
-    "texture dependency of materials/models/combine_flags/flagbase.vmt",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/flagpole.vmt": [
-    "GMod material for models/combine_flags/combine_flags.mdl",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/flagpole.vtf": [
-    "texture dependency of materials/models/combine_flags/flagpole.vmt",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/flagpole_n.vtf": [
-    "texture dependency of materials/models/combine_flags/flagpole.vmt",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/texture_a.vmt": [
-    "GMod material for models/combine_flags/combine_flags.mdl",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/texture_a.vtf": [
-    "texture dependency of materials/models/combine_flags/texture_a.vmt",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/texture_alpha.vmt": [
-    "GMod material for models/combine_flags/combine_flags.mdl",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/texture_alpha.vtf": [
-    "texture dependency of materials/models/combine_flags/texture_alpha.vmt",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/texture_b.vmt": [
-    "GMod material for models/combine_flags/combine_flags.mdl",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/texture_b.vtf": [
-    "texture dependency of materials/models/combine_flags/texture_b.vmt",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/texture_c.vmt": [
-    "GMod material for models/combine_flags/combine_flags.mdl",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/texture_c.vtf": [
-    "texture dependency of materials/models/combine_flags/texture_c.vmt",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_flags/warp.vtf": [
-    "texture dependency of materials/models/combine_flags/texture_a.vmt",
-    "texture dependency of materials/models/combine_flags/texture_alpha.vmt",
-    "texture dependency of materials/models/combine_flags/texture_b.vmt",
-    "texture dependency of materials/models/combine_flags/texture_c.vmt",
-    "user-protected Combine prop pack"
-  ],
   "materials/models/combine_soldier/arm.vmt": [
     "GMod material for models/player/combine_soldier_hydra_pm.mdl"
   ],
@@ -265,18 +202,6 @@
   ],
   "materials/models/combine_soldier/patch.vtf": [
     "texture dependency of materials/models/combine_soldier/patch.vmt"
-  ],
-  "materials/models/combine_statue/combine_statue_dif.vtf": [
-    "texture dependency of materials/models/combine_statue/combine_statue_mat.vmt",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_statue/combine_statue_mat.vmt": [
-    "GMod material for models/combine_statue/combine_statue.mdl",
-    "user-protected Combine prop pack"
-  ],
-  "materials/models/combine_statue/combine_statue_norm.vtf": [
-    "texture dependency of materials/models/combine_statue/combine_statue_mat.vmt",
-    "user-protected Combine prop pack"
   ],
   "materials/models/conscript/belt_cl.vmt": [
     "material dependency of materials/models/humans/male/belt_cl.vmt"
@@ -1605,54 +1530,6 @@
   ],
   "models/animations/zombiesoldiertorsocut.vvd": [
     "explicit runtime model family"
-  ],
-  "models/combine_flags/combine_flags.dx80.vtx": [
-    "user-protected Combine flag model family",
-    "user-protected Combine prop pack"
-  ],
-  "models/combine_flags/combine_flags.dx90.vtx": [
-    "user-protected Combine flag model family",
-    "user-protected Combine prop pack"
-  ],
-  "models/combine_flags/combine_flags.mdl": [
-    "user-protected Combine flag model family",
-    "user-protected Combine prop pack"
-  ],
-  "models/combine_flags/combine_flags.phy": [
-    "user-protected Combine flag model family",
-    "user-protected Combine prop pack"
-  ],
-  "models/combine_flags/combine_flags.sw.vtx": [
-    "user-protected Combine flag model family",
-    "user-protected Combine prop pack"
-  ],
-  "models/combine_flags/combine_flags.vvd": [
-    "user-protected Combine flag model family",
-    "user-protected Combine prop pack"
-  ],
-  "models/combine_statue/combine_statue.dx80.vtx": [
-    "user-protected Combine prop pack",
-    "user-protected Combine statue model family"
-  ],
-  "models/combine_statue/combine_statue.dx90.vtx": [
-    "user-protected Combine prop pack",
-    "user-protected Combine statue model family"
-  ],
-  "models/combine_statue/combine_statue.mdl": [
-    "user-protected Combine prop pack",
-    "user-protected Combine statue model family"
-  ],
-  "models/combine_statue/combine_statue.phy": [
-    "user-protected Combine prop pack",
-    "user-protected Combine statue model family"
-  ],
-  "models/combine_statue/combine_statue.sw.vtx": [
-    "user-protected Combine prop pack",
-    "user-protected Combine statue model family"
-  ],
-  "models/combine_statue/combine_statue.vvd": [
-    "user-protected Combine prop pack",
-    "user-protected Combine statue model family"
   ],
   "models/items/boxbuckshot_leak.dx80.vtx": [
     "explicit runtime model family"

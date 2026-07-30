@@ -4,7 +4,7 @@ local muteVolume = CreateConVar("proximity_mute", 0.3, { FCVAR_ARCHIVE, FCVAR_RE
 
 local function isOpenVoicePhase()
     local phase = GetGlobalString("DMB_RoundPhase", "")
-    return phase == "results" or phase == "mode_vote"
+    return phase == "results"
 end
 
 local function updateVoiceDSP(listener, talker)

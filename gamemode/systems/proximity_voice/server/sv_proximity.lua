@@ -5,7 +5,7 @@ CreateConVar("proximity_enabled", 1, { FCVAR_ARCHIVE, FCVAR_REPLICATED }, "Switc
 
 local function isOpenVoicePhase()
     local phase = GetGlobalString("DMB_RoundPhase", "")
-    return phase == "results" or phase == "mode_vote"
+    return phase == "results"
 end
 
 hook.Add("PlayerCanHearPlayersVoice", "Maximum Range", function(listener, talker)

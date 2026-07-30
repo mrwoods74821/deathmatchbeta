@@ -258,7 +258,7 @@ local function updateRoundPhase()
     if phase == "active" then
         stopVictoryMusic()
         startRoundMusic()
-    elseif phase == "results" or phase == "mode_vote" then
+    elseif phase == "results" then
         stopRoundMusic()
     else
         stopRoundMusic()

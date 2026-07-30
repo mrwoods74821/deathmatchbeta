@@ -2,7 +2,6 @@ DMB = DMB or {}
 DMB.ModuleFiles = {
     shared = {
         "config/sh_settings.lua",
-        "config/sh_modes.lua",
         "effects/gibbing/sh_global.lua",
         "effects/gibbing/sh_console.lua",
         "effects/gibbing/sh_main.lua",
@@ -15,7 +14,6 @@ DMB.ModuleFiles = {
     server = {
         "systems/chat/server/sv_gamemode_chat.lua",
         "systems/config/server/sv_settings.lua",
-        "systems/modes/server/sv_mode_vote.lua",
         "systems/rounds/server/sv_rounds.lua",
         "systems/scoring/server/sv_scoring.lua",
         "systems/spawning/server/sv_safe_spawns.lua",
@@ -23,8 +21,6 @@ DMB.ModuleFiles = {
         "systems/gameplay/server/sv_empty_weapon_cleanup.lua",
         "systems/gameplay/server/sv_gameplay.lua",
         "systems/world_pickups/server/sv_world_pickups.lua",
-        "systems/modes/server/sv_objective_displays.lua",
-        "systems/modes/server/sv_control_point_capture.lua",
         "systems/spectating/server/sv_spectating.lua",
         "effects/gibbing/server/sv_create_gibs.lua",
         "systems/headcrab_takeover/server/sv_main.lua",
@@ -44,8 +40,6 @@ DMB.ModuleFiles = {
         "ui/cl_default_weapon_selection_tint.lua",
         "systems/rounds/client/cl_rounds.lua",
         "systems/rounds/client/cl_round_music.lua",
-        "systems/modes/client/cl_mode_vote.lua",
-        "systems/modes/client/cl_objective_displays.lua",
         "ui/cl_round_results.lua",
         "ui/cl_killfeed.lua",
         "ui/cl_pickup_notifications.lua",
@@ -63,7 +57,6 @@ DMB.ModuleFiles = {
     },
     send = {
         "config/sh_settings.lua",
-        "config/sh_modes.lua",
         "ui/steam2004/cl_loader.lua",
         "ui/cl_chatbox.lua",
         "systems/chat/client/cl_gamemode_chat.lua",
@@ -76,8 +69,6 @@ DMB.ModuleFiles = {
         "ui/cl_default_weapon_selection_tint.lua",
         "systems/rounds/client/cl_rounds.lua",
         "systems/rounds/client/cl_round_music.lua",
-        "systems/modes/client/cl_mode_vote.lua",
-        "systems/modes/client/cl_objective_displays.lua",
         "ui/cl_round_results.lua",
         "ui/cl_killfeed.lua",
         "ui/cl_pickup_notifications.lua",

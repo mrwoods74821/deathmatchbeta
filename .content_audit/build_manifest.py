@@ -46,14 +46,6 @@ def mark_prefix(prefix: str, reason: str, *, collision_ok: bool = False) -> None
             mark(rel, reason, collision_ok=collision_ok)
 
 
-# User-protected prop packs: preserve their complete source trees.
-for prefix in (
-    "models/combine_flags/",
-    "materials/models/combine_flags/",
-    "models/combine_statue/",
-    "materials/models/combine_statue/",
-):
-    mark_prefix(prefix, "user-protected Combine prop pack", collision_ok=True)
 
 # Preserve every zombie/headcrab replacement sound family, as explicitly requested.
 for prefix in (
@@ -223,9 +215,6 @@ for rel in sorted(explicit_models):
     regular = rel.startswith("models/zombie/classic") or rel.startswith("models/zombie/anims_classic")
     model_queue.append((rel, regular, "explicit runtime model"))
 
-# Protected models are roots even if not referenced by Lua.
-model_queue.append(("models/combine_flags/combine_flags.mdl", True, "user-protected Combine flag model"))
-model_queue.append(("models/combine_statue/combine_statue.mdl", True, "user-protected Combine statue model"))
 
 seen_models: set[str] = set()
 material_roots: deque[tuple[str, bool, str]] = deque(pcf_material_roots)
@@ -271,8 +260,6 @@ while model_queue:
         target_ok = collision_ok and (
             target.startswith("models/zombie/classic")
             or target.startswith("models/zombie/anims_classic")
-            or target.startswith("models/combine_flags/")
-            or target.startswith("models/combine_statue/")
         )
         model_queue.append((target, target_ok, f"compiled model dependency of {rel}"))
 
@@ -374,16 +361,6 @@ while material_roots:
 all_paths = set(files)
 delete = all_paths - keep
 
-# Sanity rules mandated by the user.
-for prefix in (
-    "models/combine_flags/",
-    "materials/models/combine_flags/",
-    "models/combine_statue/",
-    "materials/models/combine_statue/",
-):
-    missing = sorted(rel for rel in all_paths if rel.startswith(prefix) and rel not in keep)
-    if missing:
-        raise RuntimeError(f"Protected prop files missing from keep set: {missing}")
 
 for prefix in (
     "sound/npc/zombie/",
