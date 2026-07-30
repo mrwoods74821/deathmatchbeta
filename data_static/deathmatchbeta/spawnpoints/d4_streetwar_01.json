@@ -618,17 +618,6 @@
 		},
 		{
 			"pos": {
-				"y": 2845.805,
-				"x": -726.081,
-				"z": -29.969
-			},
-			"id": 60,
-			"kind": "player_spawn",
-			"yaw": 0.06,
-			"weapon": "random"
-		},
-		{
-			"pos": {
 				"y": 723.357,
 				"x": 1025.39,
 				"z": 34.031
@@ -780,8 +769,239 @@
 			"kind": "zombie",
 			"yaw": -90.668,
 			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": -107.336,
+				"x": -1952.088,
+				"z": 34.031
+			},
+			"id": 75,
+			"kind": "zombie",
+			"yaw": -91.121,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 505.458,
+				"x": -2773.498,
+				"z": 35.031
+			},
+			"id": 80,
+			"kind": "ctf_resistance_flag",
+			"yaw": 90.356,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 2842.371,
+				"x": -722.279,
+				"z": -28.969
+			},
+			"id": 81,
+			"kind": "ctf_combine_flag",
+			"yaw": -0.693,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 2383.861,
+				"x": -711.449,
+				"z": -61.969
+			},
+			"id": 82,
+			"kind": "player_spawn",
+			"yaw": -2.409,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 3324.706,
+				"x": -712.784,
+				"z": -61.969
+			},
+			"id": 83,
+			"kind": "player_spawn",
+			"yaw": 8.745,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 3237.039,
+				"x": -1274.148,
+				"z": -61.969
+			},
+			"id": 84,
+			"kind": "player_spawn",
+			"yaw": -176.025,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 2463.34,
+				"x": -1283.772,
+				"z": -61.969
+			},
+			"id": 85,
+			"kind": "player_spawn",
+			"yaw": -96.627,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 3115.19,
+				"x": -378.973,
+				"z": 2.031
+			},
+			"id": 86,
+			"kind": "player_spawn",
+			"yaw": -4.161,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 2674.351,
+				"x": -251.205,
+				"z": 2.031
+			},
+			"id": 87,
+			"kind": "player_spawn",
+			"yaw": -88.245,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 2216.599,
+				"x": 309.677,
+				"z": 2.031
+			},
+			"id": 88,
+			"kind": "player_spawn",
+			"yaw": 178.761,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 1503.675,
+				"x": 1070.841,
+				"z": 34.031
+			},
+			"id": 89,
+			"kind": "player_spawn",
+			"yaw": 178.497,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 785.38,
+				"x": 195.307,
+				"z": 66.031
+			},
+			"id": 90,
+			"kind": "player_spawn",
+			"yaw": -0.201,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 1273.516,
+				"x": -699.494,
+				"z": 66.031
+			},
+			"id": 91,
+			"kind": "player_spawn",
+			"yaw": 91.706,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": -785.582,
+				"x": -118.581,
+				"z": 2.031
+			},
+			"id": 92,
+			"kind": "player_spawn",
+			"yaw": 177.938,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": -1039.044,
+				"x": -274.205,
+				"z": 2.031
+			},
+			"id": 93,
+			"kind": "player_spawn",
+			"yaw": -91.18,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": -775.915,
+				"x": -1286.199,
+				"z": 34.031
+			},
+			"id": 94,
+			"kind": "player_spawn",
+			"yaw": 90.62,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": -114.283,
+				"x": -2650.361,
+				"z": 34.031
+			},
+			"id": 95,
+			"kind": "player_spawn",
+			"yaw": -93.064,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 119.566,
+				"x": -2981.004,
+				"z": 34.031
+			},
+			"id": 96,
+			"kind": "player_spawn",
+			"yaw": -172.462,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 1035.725,
+				"x": 5.545,
+				"z": 59.031
+			},
+			"id": 101,
+			"kind": "domination_point",
+			"yaw": -90.07,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 70.874,
+				"x": -2123.246,
+				"z": 27.031
+			},
+			"id": 102,
+			"kind": "domination_point",
+			"yaw": -1.726,
+			"weapon": "random"
+		},
+		{
+			"pos": {
+				"y": 2830.365,
+				"x": -490.822,
+				"z": -4.969
+			},
+			"id": 103,
+			"kind": "domination_point",
+			"yaw": 0.188,
+			"weapon": "random"
 		}
 	],
-	"version": 1,
+	"version": 2,
 	"map": "d4_streetwar_01"
 }
