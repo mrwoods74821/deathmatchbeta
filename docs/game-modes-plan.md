@@ -29,6 +29,8 @@ The selected mode is published through `DMB_CurrentMode` and `DMB_CurrentModeNam
 
 The server lifecycle is:
 
+On initial map load, the server starts with the 30-second `mode_vote` phase, applies the selected mode, then enters the normal round countdown.
+
 1. `active` — current round gameplay.
 2. `results` — existing round-results window.
 3. `mode_vote` — separate 30-second Steam 2004 vote window.
