@@ -68,6 +68,13 @@ DMB.ObjectivePointOrder = {
     "domination_point"
 }
 
+DMB.ControlPointCaptureRadius = 192
+DMB.ControlPointOwnerColors = {
+    neutral = Color(145, 150, 145),
+    resistance = Color(255, 210, 35),
+    combine = Color(220, 45, 45)
+}
+
 DMB.ObjectivePointKinds = {
     ctf_resistance_flag = {
         id = "ctf_resistance_flag",
@@ -75,9 +82,10 @@ DMB.ObjectivePointKinds = {
         label = "CTF — Resistance Flag",
         shortLabel = "Resistance Flag",
         model = "models/combine_flags/combine_flags.mdl",
+        material = "models/debug/debugwhite",
         maxCount = 1,
         teamKey = "resistance",
-        color = Color(243, 207, 25)
+        color = Color(255, 210, 35)
     },
     ctf_combine_flag = {
         id = "ctf_combine_flag",
@@ -85,9 +93,10 @@ DMB.ObjectivePointKinds = {
         label = "CTF — Combine Flag",
         shortLabel = "Combine Flag",
         model = "models/combine_flags/combine_flags.mdl",
+        material = "models/debug/debugwhite",
         maxCount = 1,
         teamKey = "combine",
-        color = Color(232, 55, 55)
+        color = Color(220, 45, 45)
     },
     domination_point = {
         id = "domination_point",
@@ -147,6 +156,15 @@ function DMB.NormalizeTeamKey(teamValue)
     end
 
     return nil
+end
+
+function DMB.NormalizeControlPointOwner(ownerValue)
+    return DMB.NormalizeTeamKey(ownerValue) or "neutral"
+end
+
+function DMB.GetControlPointOwnerColor(ownerValue)
+    local ownerKey = DMB.NormalizeControlPointOwner(ownerValue)
+    return DMB.ControlPointOwnerColors[ownerKey] or DMB.ControlPointOwnerColors.neutral
 end
 
 function DMB.NormalizeObjectivePointKind(kindID)

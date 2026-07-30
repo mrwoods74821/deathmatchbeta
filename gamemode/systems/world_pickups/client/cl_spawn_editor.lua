@@ -508,6 +508,7 @@ local function drawObjectiveModel(cacheKey, position, yaw, definition, color, al
     local angles = Angle(0, yaw or 0, 0)
     model:SetPos(position)
     model:SetAngles(angles)
+    model:SetMaterial(definition.material or "")
 
     render.SetColorModulation(color.r / 255, color.g / 255, color.b / 255)
     render.SetBlend(alpha or 0.7)

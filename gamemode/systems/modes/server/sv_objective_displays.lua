@@ -61,26 +61,60 @@ local function createDisplay(point, modeID)
         return nil
     end
 
+    local definition = DMB.GetObjectivePointDefinition and DMB.GetObjectivePointDefinition(point.kind) or nil
+    local isControlPoint = point.kind == "domination_point"
     local entity = ents.Create("prop_dynamic_override")
     if not IsValid(entity) then return nil end
 
     entity.DMBModeObjectiveDisplay = true
     entity.DMBObjectivePointID = point.id
     entity.DMBObjectiveMode = modeID
+    entity.DMBObjectiveKind = point.kind
     entity:SetName(string.format("dmb_%s_objective_display_%d", modeID, point.id))
     entity:SetModel(model)
     entity:SetPos(point.position)
     entity:SetAngles(Angle(0, point.yaw or 0, 0))
-    entity:SetKeyValue("solid", "0")
+    entity:SetKeyValue("solid", isControlPoint and "6" or "0")
     entity:SetKeyValue("DisableBoneFollowers", "1")
     entity:SetNWBool("DMB_ModeObjectiveDisplay", true)
     entity:SetNWString("DMB_ObjectiveMode", modeID)
+    entity:SetNWString("DMB_ObjectiveKind", point.kind or "")
     entity:SetNWInt("DMB_ObjectivePointID", point.id)
+
+    if isControlPoint then
+        entity:SetNWString("DMB_ControlPointOwner", "neutral")
+        entity:SetNWFloat("DMB_CaptureRadius", DMB.ControlPointCaptureRadius or 192)
+    elseif definition and definition.teamKey then
+        entity:SetNWString("DMB_ObjectiveTeam", definition.teamKey)
+    end
+
     entity:Spawn()
     entity:Activate()
-    entity:SetMoveType(MOVETYPE_NONE)
-    entity:SetSolid(SOLID_NONE)
-    entity:SetCollisionGroup(COLLISION_GROUP_IN_VEHICLE)
+
+    if definition and definition.material then
+        entity:SetMaterial(definition.material)
+    end
+
+    if definition and definition.color then
+        entity:SetColor(definition.color)
+    end
+
+    if isControlPoint then
+        entity:PhysicsInit(SOLID_VPHYSICS)
+        entity:SetMoveType(MOVETYPE_NONE)
+        entity:SetSolid(SOLID_VPHYSICS)
+        entity:SetCollisionGroup(COLLISION_GROUP_NONE)
+
+        local physics = entity:GetPhysicsObject()
+        if IsValid(physics) then
+            physics:EnableMotion(false)
+            physics:Sleep()
+        end
+    else
+        entity:SetMoveType(MOVETYPE_NONE)
+        entity:SetSolid(SOLID_NONE)
+        entity:SetCollisionGroup(COLLISION_GROUP_IN_VEHICLE)
+    end
 
     return entity
 end
@@ -97,7 +131,10 @@ function DMB.RebuildModeObjectiveDisplays(chooseNewKOTHPoint)
     local modeID = currentModeID()
     local points = {}
 
-    if modeID == "domination" and DMB.GetAuthoredObjectivePoints then
+    if modeID == "ctf" and DMB.GetAuthoredObjectivePoints then
+        points = DMB.GetAuthoredObjectivePoints("ctf")
+        state.selectedKOTHPointID = nil
+    elseif modeID == "domination" and DMB.GetAuthoredObjectivePoints then
         points = DMB.GetAuthoredObjectivePoints("domination")
         state.selectedKOTHPointID = nil
     elseif modeID == "koth" and DMB.GetKOTHSpawnCandidates then
@@ -131,6 +168,44 @@ function DMB.GetModeObjectiveDisplayEntities()
     end
 
     return valid
+end
+
+function DMB.SetControlPointOwner(pointID, ownerValue)
+    pointID = tonumber(pointID)
+    if not pointID then return false end
+
+    local ownerKey = DMB.NormalizeControlPointOwner and DMB.NormalizeControlPointOwner(ownerValue) or "neutral"
+    local updated = false
+
+    for _, entity in ipairs(state.entities or {}) do
+        if IsValid(entity)
+            and entity.DMBObjectiveKind == "domination_point"
+            and entity.DMBObjectivePointID == pointID then
+            entity:SetNWString("DMB_ControlPointOwner", ownerKey)
+            updated = true
+        end
+    end
+
+    if updated then
+        hook.Run("DMB_ControlPointOwnerChanged", pointID, ownerKey)
+    end
+
+    return updated
+end
+
+function DMB.GetControlPointOwner(pointID)
+    pointID = tonumber(pointID)
+    if not pointID then return "neutral" end
+
+    for _, entity in ipairs(state.entities or {}) do
+        if IsValid(entity)
+            and entity.DMBObjectiveKind == "domination_point"
+            and entity.DMBObjectivePointID == pointID then
+            return entity:GetNWString("DMB_ControlPointOwner", "neutral")
+        end
+    end
+
+    return "neutral"
 end
 
 function DMB.GetSelectedKOTHPointID()

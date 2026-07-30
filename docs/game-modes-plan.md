@@ -63,7 +63,12 @@ Display-only Control Point props are mode-aware:
 
 - Domination displays every valid authored Control Point.
 - King of the Hill displays one randomly selected valid Control Point.
-- The props are static and non-solid. They have no capture, contest, scoring, or interaction behavior.
+- Control Point props are static and solid.
+- Each displayed Control Point has a 192-unit capture-area outline.
+- The outline is gray while neutral, yellow for Resistance ownership, and red for Combine ownership.
+- Ownership can be updated through `DMB.SetControlPointOwner(pointID, ownerValue)`; capture logic remains deferred.
+
+Capture the Flag displays both authored flags as non-solid props. Both use `models/debug/debugwhite`; the Resistance flag is yellow and the Combine flag is red by default.
 
 ## Planned implementation boundaries
 
@@ -97,7 +102,9 @@ Introduce shared server helpers for objective entity lifecycle, team presence ch
 - Domination accepts any number of authored points.
 - The editor exposes separate Resistance and Combine CTF player-spawn types.
 - CTF team spawns remain excluded from the normal TDM spawn pool.
-- Domination displays every valid Control Point as a non-solid prop.
-- KOTH displays exactly one valid Control Point as a non-solid prop.
+- Domination displays every valid Control Point as a solid prop.
+- KOTH displays exactly one valid Control Point as a solid prop.
+- Every displayed Control Point renders a neutral/team-colored capture outline.
+- CTF displays both team-colored debug-white flag props.
 - Display props have no capture or scoring behavior.
 - Existing pickup, player-spawn, zombie-spawn, TDM round, and result behavior remains unchanged.
