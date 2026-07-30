@@ -72,7 +72,7 @@ DMB.ObjectivePointKinds = {
             domination = true,
             koth = true
         },
-        label = "Domination Control Point",
+        label = "Control Point",
         shortLabel = "Control Point",
         model = "models/combine_statue/combine_statue.mdl",
         color = Color(105, 190, 255)
