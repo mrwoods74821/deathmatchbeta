@@ -92,6 +92,18 @@ local allowedKinds = {
     player_spawn = true
 }
 
+for kindID in pairs(DMB.ObjectivePointKinds or {}) do
+    allowedKinds[kindID] = true
+end
+
+local function objectiveDefinition(kindID)
+    return DMB.GetObjectivePointDefinition and DMB.GetObjectivePointDefinition(kindID) or nil
+end
+
+local function isObjectiveKind(kindID)
+    return objectiveDefinition(kindID) ~= nil
+end
+
 local function registerResupplyEntity(entity)
     if not IsValid(entity) then return end
     state.resupplyEntities[#state.resupplyEntities + 1] = entity
@@ -209,7 +221,7 @@ local function savePoints()
     file.CreateDir(DATA_DIRECTORY)
 
     local payload = {
-        version = 1,
+        version = 2,
         map = game.GetMap(),
         points = serializePoints()
     }
@@ -243,7 +255,7 @@ local function loadPoints()
 
     local decoded = util.JSONToTable(rawJSON)
     if not istable(decoded) or not istable(decoded.points) then
-        print("[Deathmatch Beta] Could not parse authored pickup points: " .. tostring(sourcePath))
+        print("[Deathmatch Beta] Could not parse authored map points: " .. tostring(sourcePath))
         return
     end
 
@@ -1285,6 +1297,26 @@ function DMB.GetAuthoredPlayerSpawns()
     return valid
 end
 
+function DMB.GetAuthoredObjectivePoints(modeID)
+    local points = {}
+    modeID = modeID and string.lower(tostring(modeID)) or nil
+
+    for _, point in ipairs(state.objectivePoints or {}) do
+        if not modeID or point.mode == modeID then
+            points[#points + 1] = {
+                id = point.id,
+                kind = point.kind,
+                mode = point.mode,
+                model = point.model,
+                position = Vector(point.position.x, point.position.y, point.position.z),
+                yaw = point.yaw
+            }
+        end
+    end
+
+    return points
+end
+
 local function rebuildPickupSlots()
     state.rebuilding = true
     state.resupplyEntities = {}
@@ -1295,13 +1327,41 @@ local function rebuildPickupSlots()
 
     clearAuthoredPlayerSpawns()
     state.slots = {}
+    state.objectivePoints = {}
     state.invalidPointReasons = {}
     local weaponSlots = {}
+    local objectiveCounts = {}
     local invalidPoints = 0
     local playerSpawnCount = 0
 
     for _, point in ipairs(state.points or {}) do
-        if point.kind == "player_spawn" then
+        if isObjectiveKind(point.kind) then
+            local definition = objectiveDefinition(point.kind)
+            local currentCount = objectiveCounts[point.kind] or 0
+            local maximum = tonumber(definition and definition.maxCount)
+
+            if maximum and currentCount >= maximum then
+                invalidPoints = invalidPoints + 1
+                state.invalidPointReasons[tostring(point.id)] = string.format("Only %d %s point(s) are allowed.", maximum, definition.label)
+            else
+                local validPosition, reason = validateFloorPosition(point.pos, point.yaw)
+
+                if validPosition then
+                    objectiveCounts[point.kind] = currentCount + 1
+                    state.objectivePoints[#state.objectivePoints + 1] = {
+                        id = point.id,
+                        kind = point.kind,
+                        mode = definition.mode,
+                        model = definition.model,
+                        position = validPosition,
+                        yaw = point.yaw
+                    }
+                else
+                    invalidPoints = invalidPoints + 1
+                    state.invalidPointReasons[tostring(point.id)] = reason or "unknown reason"
+                end
+            end
+        elseif point.kind == "player_spawn" then
             local validPosition, reason = validatePlayerSpawnPosition(point.pos, point.yaw)
 
             if validPosition then
@@ -1413,9 +1473,23 @@ end
 
 local function collectInvalidAuthoredPoints()
     local invalid = {}
+    local objectiveCounts = {}
 
     for _, point in ipairs(state.points or {}) do
         local _, reason = validateAuthoredPoint(point)
+
+        if not reason and isObjectiveKind(point.kind) then
+            local definition = objectiveDefinition(point.kind)
+            local currentCount = objectiveCounts[point.kind] or 0
+            local maximum = tonumber(definition and definition.maxCount)
+
+            if maximum and currentCount >= maximum then
+                reason = string.format("Only %d %s point(s) are allowed.", maximum, definition.label)
+            else
+                objectiveCounts[point.kind] = currentCount + 1
+            end
+        end
+
         if reason then
             invalid[#invalid + 1] = {
                 id = point.id,
@@ -1477,7 +1551,7 @@ function DMB.ExportAuthoredWorld()
     local filename = string.format("%s_%s.json", MAP_NAME, os.date("%Y%m%d_%H%M%S"))
     local path = "deathmatchbeta/exports/" .. filename
     local payload = {
-        version = 1,
+        version = 2,
         map = game.GetMap(),
         points = serializePoints()
     }
@@ -1693,6 +1767,26 @@ local function findPointByID(pointID)
     return nil
 end
 
+local function countPointKind(kindID, ignoredPointID)
+    local count = 0
+
+    for _, point in ipairs(state.points or {}) do
+        if point.kind == kindID and point.id ~= ignoredPointID then
+            count = count + 1
+        end
+    end
+
+    return count
+end
+
+local function objectiveLimitAvailable(kindID, ignoredPointID)
+    local definition = objectiveDefinition(kindID)
+    local maximum = tonumber(definition and definition.maxCount)
+    if not maximum then return true end
+
+    return countPointKind(kindID, ignoredPointID) < maximum, definition, maximum
+end
+
 local function actionAllowed(ply)
     if not canEdit(ply) then return false end
     if (ply.DMBSpawnEditorNextAction or 0) > CurTime() then return false end
@@ -1711,6 +1805,13 @@ net.Receive(NET_ADD, function(_, ply)
     local kind = sanitizeKind(net.ReadString())
     local weaponClass = sanitizeWeaponClass(net.ReadString())
     local yaw = sanitizeYaw(net.ReadFloat())
+    local limitAvailable, definition, maximum = objectiveLimitAvailable(kind)
+
+    if not limitAvailable then
+        notify(ply, string.format("%s allows a maximum of %d point(s) on this map.", definition.label, maximum), true)
+        return
+    end
+
     local position, reason = traceEditorPlacement(ply, kind)
 
     if not position then
@@ -1731,7 +1832,7 @@ net.Receive(NET_ADD, function(_, ply)
     savePoints()
     scheduleRebuild()
     syncPoints()
-    notify(ply, "Created " .. kind .. " spawn point #" .. point.id .. ".")
+    notify(ply, "Created " .. kind .. " authored point #" .. point.id .. ".")
 end)
 
 net.Receive(NET_REMOVE, function(_, ply)
@@ -1740,7 +1841,7 @@ net.Receive(NET_REMOVE, function(_, ply)
     local pointID = net.ReadUInt(32)
     local point, index = findPointByID(pointID)
     if not point then
-        notify(ply, "That spawn point no longer exists.", true)
+        notify(ply, "That authored point no longer exists.", true)
         return
     end
 
@@ -1748,7 +1849,7 @@ net.Receive(NET_REMOVE, function(_, ply)
     savePoints()
     scheduleRebuild()
     syncPoints()
-    notify(ply, "Removed spawn point #" .. pointID .. ".")
+    notify(ply, "Removed authored point #" .. pointID .. ".")
 end)
 
 net.Receive(NET_UPDATE, function(_, ply)
@@ -1757,13 +1858,20 @@ net.Receive(NET_UPDATE, function(_, ply)
     local pointID = net.ReadUInt(32)
     local point = findPointByID(pointID)
     if not point then
-        notify(ply, "That spawn point no longer exists.", true)
+        notify(ply, "That authored point no longer exists.", true)
         return
     end
 
     local newKind = sanitizeKind(net.ReadString())
     local newWeapon = sanitizeWeaponClass(net.ReadString())
     local newYaw = sanitizeYaw(net.ReadFloat())
+    local limitAvailable, definition, maximum = objectiveLimitAvailable(newKind, pointID)
+
+    if not limitAvailable then
+        notify(ply, string.format("%s allows a maximum of %d point(s) on this map.", definition.label, maximum), true)
+        return
+    end
+
     local validPosition, reason
 
     if newKind == "player_spawn" then
@@ -1787,7 +1895,7 @@ net.Receive(NET_UPDATE, function(_, ply)
     savePoints()
     scheduleRebuild()
     syncPoints()
-    notify(ply, "Updated spawn point #" .. pointID .. ".")
+    notify(ply, "Updated authored point #" .. pointID .. ".")
 end)
 
 concommand.Add("dmb_spawn_editor_clear", function(ply, _, args)
@@ -1809,7 +1917,7 @@ concommand.Add("dmb_spawn_editor_clear", function(ply, _, args)
     syncPoints()
 
     if IsValid(ply) then
-        notify(ply, "Removed every authored pickup point on " .. game.GetMap() .. ".")
+        notify(ply, "Removed every authored point on " .. game.GetMap() .. ".")
     end
 end)
 

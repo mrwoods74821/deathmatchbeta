@@ -39,7 +39,31 @@ local kinds = {
     { id = "player_spawn", label = "Custom player spawn", color = Color(190, 105, 255) }
 }
 
+for _, definition in ipairs(DMB.GetOrderedObjectivePointKinds and DMB.GetOrderedObjectivePointKinds() or {}) do
+    kinds[#kinds + 1] = {
+        id = definition.id,
+        label = definition.label,
+        color = definition.color or color_white,
+        model = definition.model,
+        mode = definition.mode,
+        maxCount = definition.maxCount
+    }
+end
+
 local mapSpawnColor = Color(255, 105, 170)
+local objectiveRenderModels = DMB.SpawnEditor.ObjectiveRenderModels or {}
+DMB.SpawnEditor.ObjectiveRenderModels = objectiveRenderModels
+
+local function clearObjectiveRenderModels()
+    for _, model in pairs(objectiveRenderModels) do
+        if IsValid(model) then model:Remove() end
+    end
+
+    objectiveRenderModels = {}
+    DMB.SpawnEditor.ObjectiveRenderModels = objectiveRenderModels
+end
+
+clearObjectiveRenderModels()
 
 local function tableToVector(value)
     if isvector(value) then return value end
@@ -99,6 +123,7 @@ local function toggleEditor(forceState)
         requestSync()
         editorMessage("Editor enabled. Authored points are stored per map.")
     else
+        clearObjectiveRenderModels()
         editorMessage("Editor disabled.")
     end
 end
@@ -117,6 +142,8 @@ hook.Add("PlayerButtonDown", "DMB_SpawnEditorToggleKey", function(ply, button)
 end)
 
 net.Receive(NET_SYNC, function()
+    clearObjectiveRenderModels()
+
     local length = net.ReadUInt(32)
     local compressed = length > 0 and net.ReadData(length) or ""
     local json = compressed ~= "" and util.Decompress(compressed) or "{}"
@@ -158,6 +185,8 @@ net.Receive(NET_SYNC, function()
 
     editor.weaponIndex = math.Clamp(editor.weaponIndex, 1, math.max(#editor.weapons, 1))
 end)
+
+hook.Add("ShutDown", "DMB_SpawnEditorClearObjectiveModels", clearObjectiveRenderModels)
 
 net.Receive(NET_NOTIFY, function()
     local isError = net.ReadBool()
@@ -226,11 +255,36 @@ local function actionReady()
     return true
 end
 
+local function countPointsOfKind(kindID, ignoredPointID)
+    local count = 0
+
+    for _, point in ipairs(editor.points) do
+        if point.kind == kindID and point.id ~= ignoredPointID then
+            count = count + 1
+        end
+    end
+
+    return count
+end
+
+local function kindLimitAvailable(kind, ignoredPointID)
+    local maximum = tonumber(kind and kind.maxCount)
+    if not maximum then return true end
+
+    if countPointsOfKind(kind.id, ignoredPointID) < maximum then
+        return true
+    end
+
+    editorMessage(string.format("%s allows a maximum of %d point(s) on this map.", kind.label, maximum), true)
+    return false
+end
+
 local function addPoint()
     if not actionReady() then return end
 
     local kind = currentKind()
     local weapon = currentWeapon()
+    if not kindLimitAvailable(kind) then return end
 
     net.Start(NET_ADD)
     net.WriteString(kind.id)
@@ -264,6 +318,7 @@ local function updatePoint()
 
     local kind = currentKind()
     local weapon = currentWeapon()
+    if not kindLimitAvailable(kind, point.id) then return end
 
     net.Start(NET_UPDATE)
     net.WriteUInt(point.id, 32)
@@ -339,7 +394,11 @@ end
 
 local function pointLabel(point)
     local label
-    if point.kind == "weapon" then
+    local objective = DMB.GetObjectivePointDefinition and DMB.GetObjectivePointDefinition(point.kind) or nil
+
+    if objective then
+        label = string.format("#%d  %s\n%s", point.id, string.upper(objective.label), objective.model)
+    elseif point.kind == "weapon" then
         label = string.format("#%d  WEAPON + AMMO\n%s", point.id, getWeaponLabel(point.weapon))
     elseif point.kind == "zombie" then
         label = string.format("#%d  REGULAR ZOMBIE\n%d SECOND RESPAWN", point.id, editor.zombieRespawnDelay)
@@ -392,6 +451,38 @@ local function drawPlayerHull(position, yaw, color)
     render.DrawLine(position + Vector(0, 0, 36), position + angles:Forward() * 34 + Vector(0, 0, 36), color, true)
 end
 
+local function drawObjectiveModel(cacheKey, position, yaw, definition, color, alpha)
+    if not definition or not definition.model then return false, 50 end
+
+    local model = objectiveRenderModels[cacheKey]
+    if IsValid(model) and model:GetModel() ~= definition.model then
+        model:Remove()
+        model = nil
+    end
+
+    if not IsValid(model) then
+        model = ClientsideModel(definition.model, RENDERGROUP_TRANSLUCENT)
+        if not IsValid(model) then return false, 50 end
+
+        model:SetNoDraw(true)
+        objectiveRenderModels[cacheKey] = model
+    end
+
+    local angles = Angle(0, yaw or 0, 0)
+    model:SetPos(position)
+    model:SetAngles(angles)
+
+    render.SetColorModulation(color.r / 255, color.g / 255, color.b / 255)
+    render.SetBlend(alpha or 0.7)
+    model:DrawModel()
+    render.SetBlend(1)
+    render.SetColorModulation(1, 1, 1)
+
+    local mins, maxs = model:GetRenderBounds()
+    render.DrawWireframeBox(position, angles, mins, maxs, color, true)
+    return true, math.max((maxs and maxs.z or 42) + 10, 50)
+end
+
 local function drawMapSpawnMarker(spawn)
     drawPlayerHull(spawn.pos, spawn.yaw, mapSpawnColor)
     drawWorldLabel(
@@ -411,20 +502,25 @@ local function drawPointMarker(point, highlighted)
 
     local angles = Angle(0, point.yaw or 0, 0)
     local position = point.pos
+    local objective = DMB.GetObjectivePointDefinition and DMB.GetObjectivePointDefinition(point.kind) or nil
+    local labelHeight = 38
 
-    if point.kind == "weapon" then
+    if objective then
+        local _, modelHeight = drawObjectiveModel("point_" .. point.id, position, point.yaw, objective, color, highlighted and 0.9 or 0.65)
+        labelHeight = modelHeight
+    elseif point.kind == "weapon" then
         local right = angles:Right()
         render.DrawWireframeBox(position - right * 18 + Vector(0, 0, 12), angles, Vector(-12, -8, -8), Vector(12, 8, 8), color, true)
         render.DrawWireframeBox(position + right * 18 + Vector(0, 0, 10), angles, Vector(-9, -9, -7), Vector(9, 9, 7), Color(255, 210, 70), true)
         render.DrawLine(position - right * 18 + Vector(0, 0, 2), position + right * 18 + Vector(0, 0, 2), color, true)
     elseif point.kind == "player_spawn" or point.kind == "zombie" then
         drawPlayerHull(position, point.yaw, color)
+        labelHeight = 78
     else
         render.DrawWireframeBox(position + Vector(0, 0, 10), angles, Vector(-10, -10, -8), Vector(10, 10, 8), color, true)
     end
 
     render.DrawLine(position, position + Vector(0, 0, 32), color, true)
-    local labelHeight = (point.kind == "player_spawn" or point.kind == "zombie") and 78 or 38
     drawWorldLabel(position + Vector(0, 0, labelHeight), pointLabel(point), color)
 end
 
@@ -444,8 +540,9 @@ hook.Add("PostDrawTranslucentRenderables", "DMB_SpawnEditorWorldMarkers", functi
 
     if not trace or not trace.Hit or trace.HitSky then return end
 
-    local valid = localPlacementValid(trace)
     local kind = currentKind()
+    local limitReached = kind.maxCount and countPointsOfKind(kind.id) >= kind.maxCount
+    local valid = localPlacementValid(trace) and not limitReached
     local preview = {
         id = 0,
         kind = kind.id,
@@ -456,30 +553,45 @@ hook.Add("PostDrawTranslucentRenderables", "DMB_SpawnEditorWorldMarkers", functi
 
     local previewColor = valid and Color(80, 255, 120) or Color(255, 70, 70)
     local angles = Angle(0, preview.yaw, 0)
+    local objective = DMB.GetObjectivePointDefinition and DMB.GetObjectivePointDefinition(preview.kind) or nil
+    local previewHeight = 40
 
-    if preview.kind == "weapon" then
+    if objective then
+        local _, modelHeight = drawObjectiveModel("preview", preview.pos, preview.yaw, objective, previewColor, 0.55)
+        previewHeight = modelHeight
+    elseif preview.kind == "weapon" then
         local right = angles:Right()
         render.DrawWireframeBox(preview.pos - right * 18 + Vector(0, 0, 12), angles, Vector(-12, -8, -8), Vector(12, 8, 8), previewColor, true)
         render.DrawWireframeBox(preview.pos + right * 18 + Vector(0, 0, 10), angles, Vector(-9, -9, -7), Vector(9, 9, 7), previewColor, true)
     elseif preview.kind == "player_spawn" or preview.kind == "zombie" then
         drawPlayerHull(preview.pos, preview.yaw, previewColor)
+        previewHeight = 82
     else
         render.DrawWireframeBox(preview.pos + Vector(0, 0, 10), angles, Vector(-10, -10, -8), Vector(10, 10, 8), previewColor, true)
     end
 
-    local previewHeight = (preview.kind == "player_spawn" or preview.kind == "zombie") and 82 or 40
-    drawWorldLabel(preview.pos + Vector(0, 0, previewHeight), valid and "PLACEMENT PREVIEW" or "INVALID SURFACE", previewColor)
+    local previewLabel = "PLACEMENT PREVIEW"
+    if limitReached then
+        previewLabel = "POINT LIMIT REACHED"
+    elseif not valid then
+        previewLabel = "INVALID SURFACE"
+    end
+
+    drawWorldLabel(preview.pos + Vector(0, 0, previewHeight), previewLabel, previewColor)
 end)
 
 local function coverageSummary()
     local exact = {}
+    local objectiveCounts = {}
     local rotating = 0
     local weaponPoints = 0
     local customPlayerSpawns = 0
     local zombiePoints = 0
 
     for _, point in ipairs(editor.points) do
-        if point.kind == "player_spawn" then
+        if DMB.IsObjectivePointKind and DMB.IsObjectivePointKind(point.kind) then
+            objectiveCounts[point.kind] = (objectiveCounts[point.kind] or 0) + 1
+        elseif point.kind == "player_spawn" then
             customPlayerSpawns = customPlayerSpawns + 1
         elseif point.kind == "zombie" then
             zombiePoints = zombiePoints + 1
@@ -496,7 +608,7 @@ local function coverageSummary()
 
     local exactCount = table.Count(exact)
     local coverage = math.min(editor.weaponCount, exactCount + rotating)
-    return weaponPoints, coverage, rotating, customPlayerSpawns, zombiePoints
+    return weaponPoints, coverage, rotating, customPlayerSpawns, zombiePoints, objectiveCounts
 end
 
 hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
@@ -504,14 +616,14 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
 
     local kind = currentKind()
     local weapon = currentWeapon()
-    local weaponPoints, coverage, rotating, customPlayerSpawns, zombiePoints = coverageSummary()
+    local weaponPoints, coverage, rotating, customPlayerSpawns, zombiePoints, objectiveCounts = coverageSummary()
     local invalidCount = table.Count(editor.invalidPoints or {})
     local width = 500
     local x = 24
     local y = 90
     local lineHeight = 22
 
-    draw.RoundedBox(8, x, y, width, 368, Color(7, 10, 14, 225))
+    draw.RoundedBox(8, x, y, width, 390, Color(7, 10, 14, 225))
     draw.SimpleText("DEATHMATCH BETA — VISUAL SPAWN EDITOR", "DermaLarge", x + 16, y + 12, Color(90, 220, 255), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText("Map: " .. tostring(editor.map), "DermaDefaultBold", x + 16, y + 48, color_white, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText("Mode: " .. kind.label, "DermaDefaultBold", x + 16, y + 48 + lineHeight, kind.color, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
@@ -523,28 +635,42 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
         selectionText = "Regular npc_zombie; maximum one active per point"
     elseif kind.id == "player_spawn" then
         selectionText = "Custom spawns override every native map spawn"
+    elseif DMB.IsObjectivePointKind and DMB.IsObjectivePointKind(kind.id) then
+        selectionText = tostring(kind.model)
+        if kind.maxCount then
+            selectionText = selectionText .. string.format("; maximum %d on this map", kind.maxCount)
+        else
+            selectionText = selectionText .. "; host may place any amount"
+        end
     end
 
     draw.SimpleText("Selection: " .. selectionText, "DermaDefaultBold", x + 16, y + 48 + lineHeight * 2, Color(255, 220, 100), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText(string.format("Weapon coverage: %d/%d  |  points: %d  |  rotating: %d", coverage, editor.weaponCount, weaponPoints, rotating), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 3, coverage >= editor.weaponCount and Color(90, 255, 120) or Color(255, 140, 90), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText(string.format("Player spawns: %d custom  |  %d native map", customPlayerSpawns, #editor.mapSpawns), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 4, customPlayerSpawns > 0 and Color(190, 105, 255) or mapSpawnColor, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText(string.format("Zombie spawns: %d regular npc_zombie  |  Invalid points: %d", zombiePoints, invalidCount), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 5, invalidCount > 0 and Color(255, 65, 65) or Color(255, 125, 70), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
-    draw.SimpleText(string.format("Respawn: weapon/ammo %ds  |  health/armor %ds  |  zombies %ds", editor.weaponRespawnDelay, editor.resourceRespawnDelay, editor.zombieRespawnDelay), "DermaDefault", x + 16, y + 48 + lineHeight * 6, Color(205, 215, 225), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+    draw.SimpleText(string.format(
+        "Objectives: CTF R %d/1  C %d/1  |  Domination %d  |  KOTH %d/1",
+        objectiveCounts.ctf_resistance_flag or 0,
+        objectiveCounts.ctf_combine_flag or 0,
+        objectiveCounts.domination_point or 0,
+        objectiveCounts.koth_point or 0
+    ), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 6, Color(202, 224, 178), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+    draw.SimpleText(string.format("Respawn: weapon/ammo %ds  |  health/armor %ds  |  zombies %ds", editor.weaponRespawnDelay, editor.resourceRespawnDelay, editor.zombieRespawnDelay), "DermaDefault", x + 16, y + 48 + lineHeight * 7, Color(205, 215, 225), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
 
     local controls = {
         "LMB  Place point at the aimed floor",
         "RMB  Remove the aimed point",
-        "R  Cycle Weapon / Health / Armor / Zombie / Player Spawn",
+        "R  Cycle all pickup, spawn, and objective point types",
         "Mouse wheel  Cycle exact weapon or Rotating",
         "E  Apply current mode/weapon/yaw to aimed point",
         "F6 or dmb_spawn_editor  Exit editor"
     }
 
     for index, line in ipairs(controls) do
-        draw.SimpleText(line, "DermaDefaultBold", x + 16, y + 214 + (index - 1) * 18, color_white, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+        draw.SimpleText(line, "DermaDefaultBold", x + 16, y + 236 + (index - 1) * 18, color_white, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     end
 
     if coverage < editor.weaponCount then
-        draw.SimpleText(string.format("Add/configure %d more weapon point(s) for full simultaneous coverage.", editor.weaponCount - coverage), "DermaDefaultBold", x + 16, y + 342, Color(255, 100, 90), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+        draw.SimpleText(string.format("Add/configure %d more weapon point(s) for full simultaneous coverage.", editor.weaponCount - coverage), "DermaDefaultBold", x + 16, y + 364, Color(255, 100, 90), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     end
 end)
