@@ -58,8 +58,7 @@ local victoryState = {
     channel = nil,
     loading = false,
     generation = 0,
-    winner = 0,
-    endsAt = 0
+    winner = 0
 }
 
 local function channelIsValid(channel)
@@ -89,28 +88,22 @@ local function stopVictoryMusic()
     victoryState.channel = nil
     victoryState.loading = false
     victoryState.winner = 0
-    victoryState.endsAt = 0
 end
 
-local function startVictoryMusic(winner, endsAt)
+local function startVictoryMusic(winner)
     stopVictoryMusic()
 
     local fileName = victoryTracks[winner]
     if not fileName then return end
 
-    endsAt = tonumber(endsAt) or 0
-    if endsAt <= CurTime() then return end
-
     victoryState.generation = victoryState.generation + 1
     victoryState.loading = true
     victoryState.winner = winner
-    victoryState.endsAt = endsAt
     local generation = victoryState.generation
     local path = "sound/beta_music/" .. fileName
 
     sound.PlayFile(path, "noplay noblock", function(channel, errorID, errorName)
-        if generation ~= victoryState.generation
-            or CurTime() >= victoryState.endsAt then
+        if generation ~= victoryState.generation then
             if channelIsValid(channel) then channel:Stop() end
             return
         end
@@ -131,14 +124,6 @@ local function startVictoryMusic(winner, endsAt)
         channel:SetVolume(victoryMusicVolume())
         channel:Play()
     end)
-end
-
-local function updateVictoryMusic()
-    if victoryState.winner == 0 and not victoryState.loading and not channelIsValid(victoryState.channel) then return end
-
-    if CurTime() >= victoryState.endsAt then
-        stopVictoryMusic()
-    end
 end
 
 DMB.RoundMusic.PlayVictory = startVictoryMusic
@@ -271,19 +256,13 @@ local function updateRoundPhase()
     state.phase = phase
 
     if phase == "active" then
-        if victoryState.endsAt > CurTime() then
-            stopRoundMusic()
-        else
-            stopVictoryMusic()
-            startRoundMusic()
-        end
-    elseif phase == "results" then
+        stopVictoryMusic()
+        startRoundMusic()
+    elseif phase == "results" or phase == "mode_vote" then
         stopRoundMusic()
     else
         stopRoundMusic()
-        if victoryState.endsAt <= CurTime() then
-            stopVictoryMusic()
-        end
+        stopVictoryMusic()
     end
 end
 
@@ -340,7 +319,6 @@ hook.Add("Think", "DMB_RoundMusicThink", function()
     updateRoundPhase()
     updateLifeState()
     updateTrackProgress()
-    updateVictoryMusic()
 end)
 
 hook.Add("DMB_RoundEndedClient", "DMB_StopRoundMusicImmediately", function()
@@ -356,10 +334,8 @@ hook.Add("DMB_RoundResultClient", "DMB_PlayTeamVictoryMusic", function(result)
         return
     end
 
-    startVictoryMusic(result.winner, result.endsAt)
+    startVictoryMusic(result.winner)
 end)
-
-hook.Add("DMB_RoundResultClosedClient", "DMB_StopVictoryMusicWithResults", stopVictoryMusic)
 
 hook.Add("DMB_RoundStartedClient", "DMB_ResetMusicForNewRound", function()
     stopVictoryMusic()

@@ -39,6 +39,8 @@ On initial map load, the server starts with the 30-second `mode_vote` phase, app
 6. `countdown` — existing round-start timer.
 7. `active` — the selected mode begins.
 
+The winning team's round-results music continues uninterrupted through `results` and `mode_vote`, then stops when the next countdown begins.
+
 Vote resolution rules:
 
 - The mode with the most votes is selected.
