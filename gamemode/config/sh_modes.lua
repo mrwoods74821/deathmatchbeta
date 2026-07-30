@@ -33,7 +33,7 @@ DMB.Modes = {
         id = "koth",
         name = "King of the Hill",
         shortName = "KOTH",
-        description = "Hold the map's single authored hill point.",
+        description = "Hold one hill selected from the map's shared control points.",
         implemented = false
     }
 }
@@ -41,8 +41,7 @@ DMB.Modes = {
 DMB.ObjectivePointOrder = {
     "ctf_resistance_flag",
     "ctf_combine_flag",
-    "domination_point",
-    "koth_point"
+    "domination_point"
 }
 
 DMB.ObjectivePointKinds = {
@@ -69,19 +68,14 @@ DMB.ObjectivePointKinds = {
     domination_point = {
         id = "domination_point",
         mode = "domination",
+        modes = {
+            domination = true,
+            koth = true
+        },
         label = "Domination Control Point",
         shortLabel = "Control Point",
         model = "models/combine_statue/combine_statue.mdl",
         color = Color(105, 190, 255)
-    },
-    koth_point = {
-        id = "koth_point",
-        mode = "koth",
-        label = "King of the Hill Point",
-        shortLabel = "Hill Point",
-        model = "models/combine_statue/combine_statue.mdl",
-        maxCount = 1,
-        color = Color(210, 145, 255)
     }
 }
 
@@ -98,12 +92,35 @@ function DMB.GetOrderedModeIDs()
     return table.Copy(DMB.ModeOrder)
 end
 
+function DMB.NormalizeObjectivePointKind(kindID)
+    kindID = tostring(kindID or "")
+
+    if kindID == "koth_point" then
+        return "domination_point"
+    end
+
+    return kindID
+end
+
 function DMB.GetObjectivePointDefinition(kindID)
-    return DMB.ObjectivePointKinds[tostring(kindID or "")]
+    return DMB.ObjectivePointKinds[DMB.NormalizeObjectivePointKind(kindID)]
 end
 
 function DMB.IsObjectivePointKind(kindID)
     return DMB.GetObjectivePointDefinition(kindID) ~= nil
+end
+
+function DMB.ObjectivePointSupportsMode(kindID, modeID)
+    local definition = DMB.GetObjectivePointDefinition(kindID)
+    if not definition then return false end
+
+    modeID = string.lower(tostring(modeID or ""))
+
+    if definition.modes then
+        return definition.modes[modeID] == true
+    end
+
+    return definition.mode == modeID
 end
 
 function DMB.GetOrderedObjectivePointKinds()

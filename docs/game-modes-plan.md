@@ -53,10 +53,9 @@ Objective points use the existing per-map authored-point JSON format. Schema ver
 | --- | --- | --- | --- |
 | `ctf_resistance_flag` | Capture the Flag | `models/combine_flags/combine_flags.mdl` | One |
 | `ctf_combine_flag` | Capture the Flag | `models/combine_flags/combine_flags.mdl` | One |
-| `domination_point` | Domination | `models/combine_statue/combine_statue.mdl` | Unlimited |
-| `koth_point` | King of the Hill | `models/combine_statue/combine_statue.mdl` | One |
+| `domination_point` | Domination and King of the Hill | `models/combine_statue/combine_statue.mdl` | Unlimited |
 
-The visual spawn editor renders translucent clientside model previews and authored markers. The server validates placement and count limits, stores valid objective metadata in `DMB.GetAuthoredObjectivePoints(modeID)`, and excludes objective points from the pickup-spawning runtime.
+The visual spawn editor renders translucent clientside model previews and authored markers. The server validates placement and count limits, stores valid objective metadata in `DMB.GetAuthoredObjectivePoints(modeID)`, and excludes objective points from the pickup-spawning runtime. Legacy saved `koth_point` entries are normalized to `domination_point` when loaded.
 
 ## Planned implementation boundaries
 
@@ -70,7 +69,7 @@ Create one runtime control point for every authored domination point. Each point
 
 ### King of the Hill
 
-Create one runtime hill from the single authored KOTH point. Reuse capture-zone primitives from Domination where practical, while keeping KOTH scoring and ownership rules in its own mode module.
+Select one runtime hill from the authored `domination_point` pool when KOTH begins. Every authored control point is a valid KOTH spawn candidate. Reuse capture-zone primitives from Domination where practical, while keeping KOTH scoring and ownership rules in its own mode module.
 
 ### Shared objective framework
 
@@ -83,7 +82,9 @@ Introduce shared server helpers for objective entity lifecycle, team presence ch
 - Zero-vote and tied-vote outcomes select randomly from the correct candidate set.
 - The selected mode is published before the countdown begins.
 - The vote window closes when voting ends.
-- KOTH rejects a second authored hill point on both client and server.
+- The editor exposes no separate KOTH point type.
+- Domination points have no authored count limit.
+- `DMB.GetKOTHSpawnCandidates()` returns every valid authored Domination point.
 - Each CTF team rejects a second authored flag point.
 - Domination accepts any number of authored points.
 - Objective models appear in the editor and never spawn as live gameplay entities.

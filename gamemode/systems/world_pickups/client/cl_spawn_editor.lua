@@ -668,11 +668,10 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
     draw.SimpleText(string.format("Player spawns: %d custom  |  %d native map", customPlayerSpawns, #editor.mapSpawns), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 4, customPlayerSpawns > 0 and Color(190, 105, 255) or mapSpawnColor, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText(string.format("Zombie spawns: %d regular npc_zombie  |  Invalid points: %d", zombiePoints, invalidCount), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 5, invalidCount > 0 and Color(255, 65, 65) or Color(255, 125, 70), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText(string.format(
-        "Objectives: CTF R %d/1  C %d/1  |  Domination %d  |  KOTH %d/1",
+        "Objectives: CTF R %d/1  C %d/1  |  Domination / KOTH candidates %d",
         objectiveCounts.ctf_resistance_flag or 0,
         objectiveCounts.ctf_combine_flag or 0,
-        objectiveCounts.domination_point or 0,
-        objectiveCounts.koth_point or 0
+        objectiveCounts.domination_point or 0
     ), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 6, Color(202, 224, 178), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText(string.format("Respawn: weapon/ammo %ds  |  health/armor %ds  |  zombies %ds", editor.weaponRespawnDelay, editor.resourceRespawnDelay, editor.zombieRespawnDelay), "DermaDefault", x + 16, y + 48 + lineHeight * 7, Color(205, 215, 225), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
 

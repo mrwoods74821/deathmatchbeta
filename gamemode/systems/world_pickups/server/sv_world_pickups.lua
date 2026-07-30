@@ -179,6 +179,10 @@ local function sanitizeWeaponClass(value)
 end
 
 local function sanitizeKind(value)
+    if DMB.NormalizeObjectivePointKind then
+        value = DMB.NormalizeObjectivePointKind(value)
+    end
+
     return allowedKinds[value] and value or "weapon"
 end
 
@@ -1321,11 +1325,22 @@ function DMB.GetAuthoredObjectivePoints(modeID)
     modeID = modeID and string.lower(tostring(modeID)) or nil
 
     for _, point in ipairs(state.objectivePoints or {}) do
-        if not modeID or point.mode == modeID then
+        local supportsMode = not modeID
+
+        if modeID then
+            if DMB.ObjectivePointSupportsMode then
+                supportsMode = DMB.ObjectivePointSupportsMode(point.kind, modeID)
+            else
+                supportsMode = point.mode == modeID
+            end
+        end
+
+        if supportsMode then
             points[#points + 1] = {
                 id = point.id,
                 kind = point.kind,
                 mode = point.mode,
+                modes = table.Copy(point.modes or {}),
                 model = point.model,
                 position = Vector(point.position.x, point.position.y, point.position.z),
                 yaw = point.yaw
@@ -1334,6 +1349,10 @@ function DMB.GetAuthoredObjectivePoints(modeID)
     end
 
     return points
+end
+
+function DMB.GetKOTHSpawnCandidates()
+    return DMB.GetAuthoredObjectivePoints("koth")
 end
 
 local function rebuildPickupSlots()
@@ -1371,6 +1390,7 @@ local function rebuildPickupSlots()
                         id = point.id,
                         kind = point.kind,
                         mode = definition.mode,
+                        modes = table.Copy(definition.modes or {}),
                         model = definition.model,
                         position = validPosition,
                         yaw = point.yaw
