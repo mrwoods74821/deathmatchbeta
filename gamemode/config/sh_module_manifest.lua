@@ -18,6 +18,7 @@ DMB.ModuleFiles = {
         "systems/scoring/server/sv_scoring.lua",
         "systems/spawning/server/sv_safe_spawns.lua",
         "systems/bots/server/sv_bots.lua",
+        "systems/gameplay/server/sv_pickup_physics.lua",
         "systems/gameplay/server/sv_empty_weapon_cleanup.lua",
         "systems/gameplay/server/sv_gameplay.lua",
         "systems/world_pickups/server/sv_world_pickups.lua",

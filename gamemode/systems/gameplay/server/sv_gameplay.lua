@@ -2,32 +2,9 @@ DMB = DMB or {}
 
 local NET_SPAWN_PROTECTION = "DMB_SpawnProtectionState"
 local NET_WEAPON_LOST = "DMB_WeaponLostWarning"
-local METROPOLICE_STUNSTICK = "weapon_hl2b_stunstick_2002"
 
 util.AddNetworkString(NET_SPAWN_PROTECTION)
 util.AddNetworkString(NET_WEAPON_LOST)
-
-local function isMetropoliceClass(ply)
-    if not IsValid(ply) or not ply:IsPlayer() then return false end
-
-    local classID = ply.DMBClassID or ply:GetNWString("DMB_Class", "")
-    return classID == "metropolice"
-end
-
-hook.Add("PlayerCanPickupWeapon", "DMB_RestrictStunstickToMetropolice", function(ply, weapon)
-    if not IsValid(weapon) or weapon:GetClass() ~= METROPOLICE_STUNSTICK then return end
-    return isMetropoliceClass(ply)
-end)
-
-hook.Add("WeaponEquip", "DMB_RemoveUnauthorizedStunstick", function(weapon, owner)
-    if not IsValid(weapon) or weapon:GetClass() ~= METROPOLICE_STUNSTICK then return end
-
-    timer.Simple(0, function()
-        if not IsValid(weapon) or not IsValid(owner) then return end
-        if isMetropoliceClass(owner) then return end
-        weapon:Remove()
-    end)
-end)
 
 local function enforceFlashlight()
     local flashlight = GetConVar("mp_flashlight")
@@ -183,11 +160,15 @@ local function spawnDeathWeaponDrop(ply, weapon, index, total)
         dropped:SetClip2(weapon:Clip2())
     end
 
-    local physics = dropped:GetPhysicsObject()
-    if IsValid(physics) then
-        physics:SetVelocity(ply:GetVelocity() + outward * 110 + Vector(0, 0, 85))
-        physics:AddAngleVelocity(VectorRand() * 140)
-        physics:Wake()
+    local physicsReady = DMB.EnsurePickupPhysics and DMB.EnsurePickupPhysics(dropped, {
+        velocity = ply:GetVelocity() + outward * 110 + Vector(0, 0, 85),
+        angularVelocity = VectorRand() * 140,
+        collisionGroup = COLLISION_GROUP_WEAPON
+    })
+
+    if not physicsReady then
+        dropped:Remove()
+        return nil
     end
 
     if DMB.RegisterDeathWeaponDrop then

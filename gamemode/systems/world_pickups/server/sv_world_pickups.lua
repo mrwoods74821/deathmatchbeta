@@ -699,17 +699,6 @@ local function clearSlotEntities(slot, preservedEntity)
     slot.entities = {}
 end
 
-local function enableEntityPhysics(entity)
-    local physics = entity:GetPhysicsObject()
-    if not IsValid(physics) then return end
-
-    physics:EnableGravity(true)
-    physics:EnableMotion(true)
-    physics:SetVelocity(vector_origin)
-    physics:AddAngleVelocity(-physics:GetAngleVelocity())
-    physics:Wake()
-end
-
 local function spawnManagedEntity(className, floorPosition, angles)
     local entity = ents.Create(className)
     if not IsValid(entity) then
@@ -739,10 +728,6 @@ local function spawnManagedEntity(className, floorPosition, angles)
     local forcedModel = managedModelOverrides[className]
     if forcedModel then
         entity:SetModel(forcedModel)
-        entity:PhysicsInit(SOLID_VPHYSICS)
-        entity:SetMoveType(MOVETYPE_VPHYSICS)
-        entity:SetSolid(SOLID_VPHYSICS)
-        entity:SetCollisionGroup(COLLISION_GROUP_NONE)
     end
 
     local mins = entity:OBBMins()
@@ -755,7 +740,17 @@ local function spawnManagedEntity(className, floorPosition, angles)
         return nil
     end
 
-    enableEntityPhysics(entity)
+    local physicsReady = DMB.EnsurePickupPhysics and DMB.EnsurePickupPhysics(entity, {
+        forceReinitialize = forcedModel ~= nil,
+        resetVelocity = true,
+        collisionGroup = entity:IsWeapon() and COLLISION_GROUP_WEAPON or COLLISION_GROUP_NONE
+    })
+
+    if not physicsReady then
+        entity:Remove()
+        return nil
+    end
+
     return entity
 end
 
