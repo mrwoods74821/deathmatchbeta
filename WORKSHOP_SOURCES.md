@@ -20,25 +20,32 @@ Player-model registrations are consolidated in `gamemode/sh_playermodels.lua`.
 
 ## 2002 weapons
 
-- https://steamcommunity.com/sharedfiles/filedetails/?id=254077907
+- https://steamcommunity.com/sharedfiles/filedetails/?id=3382135503
+  - Steam title: `Half-Life 2 Beta Mega Build Weapon Pack`
+  - Downloaded GMA size: 205,895,290 bytes.
+  - Downloaded GMA SHA-256: `2b155338cf2306624b9a3636542b9fa081de907675ced517b389b432ed89fbe5`.
+  - The archive contained 68 Lua files and 2,141 total files. It did not include a license or readme file.
 
-The source archive used legacy `weapon_bp_*` class names. Its selected 2002 behavior and content were ported to exactly these classes:
+Only these four Workshop weapon classes were integrated:
 
 - `weapon_hl2b_pistol_2002`
-- `weapon_hl2b_ar1_2002`
-- `weapon_hl2b_ar2_2002`
-- `weapon_hl2b_frag_2002`
-- `weapon_hl2b_hmg1_2002`
-- `weapon_hl2b_iceaxe_2002`
-- `weapon_hl2b_rpg_2002`
-- `weapon_hl2b_shotgun_2002`
 - `weapon_hl2b_slam_2002`
-- `weapon_hl2b_smg1_2002`
-- `weapon_hl2b_smg2_2002`
-- `weapon_hl2b_sniperrifle_2002`
 - `weapon_hl2b_stunstick_2002`
+- `weapon_hl2b_frag_2002`
 
-All other SWEP definitions, spawn icons, model families, materials, sounds, ammo entities, and unrelated effects from the source pack were removed. The selected RPG and SLAM retain their required projectile entities.
+The source classes depended on `weapon_hl2b_base`, which in turn required the absent external `weapon_hl1_base`. The four selected weapons were adapted into standalone `weapon_base` SWEPs. Their requested viewmodels, worldmodels, selection materials, model materials, and used sounds were retained. The final allowlist contains 133 files totaling 3,622,628 bytes. Exact embedded-file sizes and SHA-256 hashes are stored in `.content_audit/workshop_3382135503_files.json`.
+
+`weapon_hl2b_rpg_2002` was explicitly excluded. Only its `hl2b/weapons/rpg` weapon-selection material was copied and assigned to the gamemode's existing `weapon_bp_rlauncher`.
+
+Every other SWEP, the Workshop RPG code and rocket entity, NPC registration, unrelated model family, unused sound, and unused material from item `3382135503` was excluded. The earlier item `254077907` is retained here only as historical provenance and is not a current runtime source.
+
+The weapon pack declares `Half-Life SWEPs` as a required item:
+
+- https://steamcommunity.com/sharedfiles/filedetails/?id=1360233031
+  - Downloaded GMA size: 22,614,828 bytes.
+  - Downloaded GMA SHA-256: `37e2fa53f3fdcc52112567be3e6a5268ff1dfbd396b9f0bdef940e8af82393e3`.
+
+Only its `hl1/sprites/crosshairs` material pair and the corresponding 24×24 crop at sprite coordinates `(48, 24)` were integrated. The gamemode renders that orange `(255, 180, 0)` beta crosshair globally from `gamemode/ui/cl_hl2b_crosshair.lua`. Exact source-file hashes are stored in `.content_audit/workshop_1360233031_crosshair_files.json`. All other Half-Life SWEPs files were excluded.
 
 
 ## Beta HUD
@@ -51,8 +58,22 @@ The HUD sprites are installed in `materials/vgui/hud/tfa_betahud/`. The addon Lu
 - Combine HUD color: red (`220, 45, 45`)
 ## Additional integrated addons
 
+- https://steamcommunity.com/sharedfiles/filedetails/?id=2977798409
+  - Steam title: `Leak Beta Dropship Replacement`.
+  - Downloaded GMA size: 1,154,862 bytes.
+  - Downloaded GMA SHA-256: `7a61d575d87b8c4f730410dd62c5d59d0ceadbfea91193d0c7c41b2904af998a`.
+  - All 30 model and material files (1,153,103 bytes) are embedded under `content/`, replacing the retail dropship through the original virtual paths.
+- https://steamcommunity.com/sharedfiles/filedetails/?id=3032623820
+  - Steam title: `Beta Chopper Replacement (Port)`.
+  - Downloaded GMA size: 1,869,144 bytes.
+  - Downloaded GMA SHA-256: `cbad64b4a16af9b930b7a11ed3d651189d7003695a590c00edb6b382d7a15bd7`.
+  - All 79 model and material files (1,864,009 bytes) are embedded under `content/`, replacing the retail helicopter and its gib models through the original virtual paths.
 - https://steamcommunity.com/sharedfiles/filedetails/?id=861054207
-  - Integrated restored materials and sounds.
+  - Steam title: `Half-Life 2 Beta Interface And Sound Replacement`.
+  - Steam's legacy compressed payload is 506,930 bytes with SHA-256 `940739620bf41815a55f9455440422dec0c29e7c52352b566f3392ddd2787b9b`.
+  - Its decoded GMA is 1,194,504 bytes with SHA-256 `1f12f4c786a19a3e09c8b9530869153539d4b6c38f5c9949540fc62d768f193f`.
+  - All 63 material and sound files (1,190,849 bytes) are embedded under `content/`.
+- The three archives contain no Lua, license, notice, or readme files. They share no paths with each other and had no pre-existing path collisions in the gamemode at integration time. Exact embedded-file hashes are stored in `.content_audit/workshop_requested_20260730_embedded_files.json`.
 - https://steamcommunity.com/sharedfiles/filedetails/?id=3597784225
   - BetterLights was previously integrated and later removed completely, including runtime, localization, changelog data, and dedicated sounds.
 - https://steamcommunity.com/sharedfiles/filedetails/?id=131756354
@@ -86,7 +107,7 @@ Resistance classes: Citizen, Refugee, Conscript. Combine classes: Metropolice, I
   - Steam title: `E3 2002 Beta Combine Soldier Voice-Over`
   - All 244 sound files were integrated.
 
-The current `content/sound/beta_music/` directory contains 16 MP3 files: 14 active-round playlist tracks plus `CombineWin.mp3` and `ResistanceWin.mp3` reserved for round results.
+The current `content/sound/beta_music/` directory contains 16 MP3 files: 14 active-round playlist tracks plus `combinewin.mp3` and `resistancewin.mp3` reserved for round results.
 
 ## Optional Half-Life SWEP dependency audit
 
@@ -603,13 +624,13 @@ Both player self-explosion console commands are removed. The Hopwire entity's in
 - Active-round tracks play one after another without repeating until all 14 entries have been used; a reshuffle avoids placing the previous cycle's last track first.
 - `sound.PlayFile` uses `noplay noblock`, one gameplay channel plus one isolated result channel, and generation tokens invalidate stale asynchronous callbacks.
 - Death pauses only the active-round channel. Respawn resumes that same channel at its previous position.
-- Round end stops the active-round channel immediately. During the result phase, Combine victory plays `CombineWin.mp3`, Resistance victory plays `ResistanceWin.mp3`, and a draw uses the existing warning-bell cue.
+- Round end stops the active-round channel immediately. During the result phase, Combine victory plays `combinewin.mp3`, Resistance victory plays `resistancewin.mp3`, and a draw uses the existing warning-bell cue.
 - Victory music stops when the result phase ends, when a new active round begins, or when the client reloads.
 - Joining during an active round starts the shuffled playlist. Joining during an in-progress result phase receives the current result and starts the matching victory track if time remains.
 
 Measured active-round track durations in seconds:
 
-- `HL2_song3.mp3` — `61.946667`
+- `hl2_song3.mp3` — `61.946667`
 - `hl2_song14.mp3` — `262.306667`
 - `hl2_song15.mp3` — `85.681633`
 - `hl2_song16.mp3` — `175.496417`
@@ -626,8 +647,8 @@ Measured active-round track durations in seconds:
 
 Measured victory-track durations in seconds:
 
-- `CombineWin.mp3` — `85.297833`
-- `ResistanceWin.mp3` — `58.178027`
+- `combinewin.mp3` — `85.297833`
+- `resistancewin.mp3` — `58.178027`
 
 ## Steam 2004 voice chat cards
 

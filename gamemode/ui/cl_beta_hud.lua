@@ -427,9 +427,3 @@ if surface then
 
 	hook.Add( 'HUDPaint', 'DMB_BetaHUD_Draw', TFAHudDraw )
 end
-
-hook.Add("HUDShouldDraw", "DMB_KeepDefaultCrosshair", function(name)
-    if name == "CHudCrosshair" then
-        return true
-    end
-end)

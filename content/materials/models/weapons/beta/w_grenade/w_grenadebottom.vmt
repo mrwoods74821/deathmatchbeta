@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	// Original shader: VertexLitTexture
+	"$baseTexture" "Models/Weapons/beta/W_grenade/W_grenadebottom"
+}

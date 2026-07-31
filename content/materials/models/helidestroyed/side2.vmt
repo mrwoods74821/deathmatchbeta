@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+	$basetexture "models/helidestroyed/side2"
+
+	$detail "detail/detailash001a"
+	$detailscale 1
+}

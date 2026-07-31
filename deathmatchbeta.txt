@@ -223,5 +223,77 @@
 			"default"		"1"
 			"singleplayer"	"1"
 		}
+		"25"
+		{
+			"name"			"dmb_aircraft_flyovers_enabled"
+			"text"			"Atmospheric aircraft flyovers"
+			"help"			"Enable decorative helicopter and dropship flyover waves on configured maps."
+			"type"			"CheckBox"
+			"default"		"1"
+			"singleplayer"	"1"
+		}
+		"26"
+		{
+			"name"			"dmb_aircraft_flyover_helicopters_enabled"
+			"text"			"Allow helicopter flyovers"
+			"help"			"Allow npc_helicopter to be selected for atmospheric flyovers."
+			"type"			"CheckBox"
+			"default"		"1"
+			"singleplayer"	"1"
+		}
+		"27"
+		{
+			"name"			"dmb_aircraft_flyover_dropships_enabled"
+			"text"			"Allow dropship flyovers"
+			"help"			"Allow npc_combinedropship to be selected for atmospheric flyovers."
+			"type"			"CheckBox"
+			"default"		"1"
+			"singleplayer"	"1"
+		}
+		"28"
+		{
+			"name"			"dmb_aircraft_flyover_max_active"
+			"text"			"Maximum simultaneous aircraft (1-2)"
+			"help"			"Use 2 to schedule a second aircraft after a randomized delay with different route endpoints."
+			"type"			"Numeric"
+			"default"		"2"
+			"singleplayer"	"1"
+		}
+		"29"
+		{
+			"name"			"dmb_aircraft_flyover_min_interval"
+			"text"			"Minimum aircraft wave interval"
+			"help"			"Minimum seconds between completed atmospheric flyover waves."
+			"type"			"Numeric"
+			"default"		"90"
+			"singleplayer"	"1"
+		}
+		"30"
+		{
+			"name"			"dmb_aircraft_flyover_max_interval"
+			"text"			"Maximum aircraft wave interval"
+			"help"			"Maximum seconds between completed atmospheric flyover waves."
+			"type"			"Numeric"
+			"default"		"180"
+			"singleplayer"	"1"
+		}
+		"31"
+		{
+			"name"			"dmb_aircraft_flyover_second_min_delay"
+			"text"			"Minimum second-aircraft delay"
+			"help"			"Minimum seconds before the second aircraft joins a two-aircraft wave."
+			"type"			"Numeric"
+			"default"		"18"
+			"singleplayer"	"1"
+		}
+		"32"
+		{
+			"name"			"dmb_aircraft_flyover_second_max_delay"
+			"text"			"Maximum second-aircraft delay"
+			"help"			"Maximum seconds before the second aircraft joins a non-crossing route."
+			"type"			"Numeric"
+			"default"		"32"
+			"singleplayer"	"1"
+		}
 	}
 }

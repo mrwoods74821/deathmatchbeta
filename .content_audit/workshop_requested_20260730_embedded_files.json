@@ -1,0 +1,880 @@
+{
+  "2977798409": {
+    "file_count": 30,
+    "bytes": 1153103,
+    "files": [
+      {
+        "path": "materials/models/dropship/backbody.vmt",
+        "bytes": 109,
+        "sha256": "aaf9eb2f80395b09a6bb1906e9d09dd55e213c1a1318ea65a9fb22e9be0c2060"
+      },
+      {
+        "path": "materials/models/dropship/backbody.vtf",
+        "bytes": 43896,
+        "sha256": "aca2957648bef34b42384e02473bfe6ddb8be3eef25a2b07e607f88fbf6371d2"
+      },
+      {
+        "path": "materials/models/dropship/backdoor.vmt",
+        "bytes": 109,
+        "sha256": "d68ffdd6861ff256d12bf35bb7c7989b63a1f225403ae17ff85dbcd2bf54cecd"
+      },
+      {
+        "path": "materials/models/dropship/backdoor.vtf",
+        "bytes": 43896,
+        "sha256": "80e72d041e61928f6596324447abafcc66db897c85fe0ff01c6ff6a81391a6b1"
+      },
+      {
+        "path": "materials/models/dropship/ball.vmt",
+        "bytes": 105,
+        "sha256": "663fe8cc4af6a6d81edd5702c1bb6296369926c374d2b8c4c3588bf2cb3eaba7"
+      },
+      {
+        "path": "materials/models/dropship/ball.vtf",
+        "bytes": 5608,
+        "sha256": "4ff0813d4510b4f8a96c63569fbc87dea0ed5e21f02fd69f497417a491f1452c"
+      },
+      {
+        "path": "materials/models/dropship/dropship_env.vtf",
+        "bytes": 11128,
+        "sha256": "e6ef774a66664d4d6170a6b37fe0969a16c9942ee9714485b6f3ffc9537e3d63"
+      },
+      {
+        "path": "materials/models/dropship/guns.vmt",
+        "bytes": 105,
+        "sha256": "c5a4a33de940cde7d976591c6e4b62972403f6732eb21dedac9ba4590e1971b2"
+      },
+      {
+        "path": "materials/models/dropship/guns.vtf",
+        "bytes": 21992,
+        "sha256": "5f2e173cde7a27b605dafad13ba74c133ed393e87b47bab5026bf1a31e050908"
+      },
+      {
+        "path": "materials/models/dropship/innernose.vmt",
+        "bytes": 110,
+        "sha256": "9b2f7b930b00c9c32860c6390313631016539afd38983a3340751d9d6359cb84"
+      },
+      {
+        "path": "materials/models/dropship/innernose.vtf",
+        "bytes": 2936,
+        "sha256": "eff2a9c915dfa12e1ce00950b6aad433bbcd6af4f0b44d480212dbf7c9dd2945"
+      },
+      {
+        "path": "materials/models/dropship/leftjet.vmt",
+        "bytes": 108,
+        "sha256": "965ec692f575a125077a44f1621a4869734b69eff8f4e3ec52c7aacc34cff42b"
+      },
+      {
+        "path": "materials/models/dropship/leftjet.vtf",
+        "bytes": 43896,
+        "sha256": "d7d74267390a1d427061354e48a5ea0480b3fbb4a3aeee3aafb31defea7f1d3d"
+      },
+      {
+        "path": "materials/models/dropship/mainbody.vmt",
+        "bytes": 252,
+        "sha256": "c630345aedd32af3fe681a3945515038528496cf3862e932b710419b93e1a4e2"
+      },
+      {
+        "path": "materials/models/dropship/mainbody.vtf",
+        "bytes": 349744,
+        "sha256": "5624b678115d2068a3ff83ea96357ce3b34ed70c60ae817bffa7e42db5375be4"
+      },
+      {
+        "path": "materials/models/dropship/mainbody_mask.vtf",
+        "bytes": 174968,
+        "sha256": "d4fc57cd6dbd96252b6cea3ca7159346ad4d08fa5d7d472ee4cf51eb8d050de7"
+      },
+      {
+        "path": "materials/models/dropship/nose.vmt",
+        "bytes": 105,
+        "sha256": "71d8b78934454a5106d0e4711040547005e20ce2e432d70ab2b59f74739a6eed"
+      },
+      {
+        "path": "materials/models/dropship/nose.vtf",
+        "bytes": 11128,
+        "sha256": "45f2dd4ad0de1c4219db1d8aefaa4d384d79419f089d1ad21a22d5ea45787118"
+      },
+      {
+        "path": "materials/models/dropship/sidebody.vmt",
+        "bytes": 109,
+        "sha256": "59e095a34ada13dcd151b3c2711f0ae9eeee9d90a10ff8695c2ef53138d06785"
+      },
+      {
+        "path": "materials/models/dropship/sidebody.vtf",
+        "bytes": 43896,
+        "sha256": "85c2c339babeccbfd47894e868686b81df096a5fd1e80900e4831f58c50b45c9"
+      },
+      {
+        "path": "materials/models/dropship/sidebox.vmt",
+        "bytes": 108,
+        "sha256": "804120704f6a79601f2d1f6a658bc9ba64e0346c9ff9e98ca106fdd74f4228a8"
+      },
+      {
+        "path": "materials/models/dropship/sidebox.vtf",
+        "bytes": 11048,
+        "sha256": "7e65516fd5ed8e9a030413013f6e29192033dd1a35c7d365e82d109e13ae6d9d"
+      },
+      {
+        "path": "models/combine_dropship.dx80.vtx",
+        "bytes": 49313,
+        "sha256": "66bac6fb1f86a3daa05f91c8611ada433b4b2486c99ea622a2ffcceeb3e5fe9c"
+      },
+      {
+        "path": "models/combine_dropship.dx90.vtx",
+        "bytes": 49313,
+        "sha256": "4ca4948daaa80c98429e1ea4770fc3d698a865ef638d9fddb6d69708d557abbb"
+      },
+      {
+        "path": "models/combine_dropship.mdl",
+        "bytes": 7856,
+        "sha256": "52514513a603fd89c2447a94bec8fffa0064c3defebd95a5b35903ff52319e8f"
+      },
+      {
+        "path": "models/combine_dropship.phy",
+        "bytes": 3212,
+        "sha256": "bd962c8b3a878b6db38a470b7e26be74e8822fb60e8503dff51d056b50ee0de0"
+      },
+      {
+        "path": "models/combine_dropship.sw.vtx",
+        "bytes": 49201,
+        "sha256": "1be221bf4db36de7fa9db2a6e702bf619b8b979f9e5dc2f38a38625bcfb5a7bd"
+      },
+      {
+        "path": "models/combine_dropship.vvd",
+        "bytes": 172800,
+        "sha256": "ecd708470ebe1792984de7d150c5d1fca6e0c603a5b00510707d306c2f787ab1"
+      },
+      {
+        "path": "models/combine_dropship_animations.ani",
+        "bytes": 26076,
+        "sha256": "df345bc3535da0b8ccefaa41fb14e0256919ff8e941905c06abb3c18c3adc085"
+      },
+      {
+        "path": "models/combine_dropship_animations.mdl",
+        "bytes": 29976,
+        "sha256": "c55229688283b4ed7f856d2a333a39c7c22406e9067b8cb30026b0e7b3205f94"
+      }
+    ]
+  },
+  "3032623820": {
+    "file_count": 79,
+    "bytes": 1864009,
+    "files": [
+      {
+        "path": "materials/detail/detailash001a.vtf",
+        "bytes": 349744,
+        "sha256": "a82b4967be448ee044c11352cf6290f47f924ab0c6011ef6c79961ad77349b68"
+      },
+      {
+        "path": "materials/models/attack_helicopter/blurred_blade.vmt",
+        "bytes": 153,
+        "sha256": "a64d4f2895644be842de43ba2f17c18cff5851df17cb6235ba19b20f2dc4b4cb"
+      },
+      {
+        "path": "materials/models/attack_helicopter/blurred_blade.vtf",
+        "bytes": 87600,
+        "sha256": "d20e699e97797d63a6343b9d45956e3f4b26524b8e375e90a4c2ddad2e32764b"
+      },
+      {
+        "path": "materials/models/attack_helicopter/exhaust.vmt",
+        "bytes": 117,
+        "sha256": "381a263ba0c8c5ea4612dd0a574c7ff6ad0d38044c943b2d08e999ffdc5b8e87"
+      },
+      {
+        "path": "materials/models/attack_helicopter/exhaust.vtf",
+        "bytes": 2936,
+        "sha256": "40c9c048fe707c54a98ab4d5fa28c463c5ed8afa7e0cecdb46e4dc03a743e5e5"
+      },
+      {
+        "path": "materials/models/attack_helicopter/exhaust2.vmt",
+        "bytes": 118,
+        "sha256": "2e7994d2916a2c9dc41742aa2ce41708290d130d2fb22cec48b076fd26b6a22e"
+      },
+      {
+        "path": "materials/models/attack_helicopter/exhaust2.vtf",
+        "bytes": 2936,
+        "sha256": "496d8b2de7dcd1f26a18585c9d4f124f9ec450d9270e05b4d8ad274d521fc02c"
+      },
+      {
+        "path": "materials/models/attack_helicopter/landinggear.vmt",
+        "bytes": 121,
+        "sha256": "1d0ef0f298bf17037d227db06c70004dedcfbb540d3502bc36ca066f57bfdb46"
+      },
+      {
+        "path": "materials/models/attack_helicopter/landinggear.vtf",
+        "bytes": 5608,
+        "sha256": "bb30339e1816ee455d3af02ca84ed70484f73d635f01edf0a7fdde97476e0b2b"
+      },
+      {
+        "path": "materials/models/attack_helicopter/missle_pylon.vmt",
+        "bytes": 122,
+        "sha256": "ca028eb22ba43280b4105b93f8972f32faa7d8653a2fdc2ac9165710b7131bea"
+      },
+      {
+        "path": "materials/models/attack_helicopter/missle_pylon.vtf",
+        "bytes": 5608,
+        "sha256": "86766580ccd0182931165fff589acc72a26bd13b02649f3ff3783704a1d485f6"
+      },
+      {
+        "path": "materials/models/attack_helicopter/refuel_probe.vmt",
+        "bytes": 122,
+        "sha256": "95b2c2d465c99a6e56b574a5cfb0fcb5e976457be1e2ccfa59ece15340806110"
+      },
+      {
+        "path": "materials/models/attack_helicopter/refuel_probe.vtf",
+        "bytes": 5608,
+        "sha256": "f7e00309379e34a9b8c9086e7a676495c9a60b6620e9c98ed3690e74bd19a277"
+      },
+      {
+        "path": "materials/models/attack_helicopter/rotor_post.vmt",
+        "bytes": 120,
+        "sha256": "bfd9650a95dff77068580a29034642661d7a71cbf28a77f6ba986e71fa62ee34"
+      },
+      {
+        "path": "materials/models/attack_helicopter/rotor_post.vtf",
+        "bytes": 1512,
+        "sha256": "bf027a94e291b6912664835ec65059aee64d542a24c7d80e4b11c755ee4f1ccc"
+      },
+      {
+        "path": "materials/models/attack_helicopter/rotor_post2.vmt",
+        "bytes": 151,
+        "sha256": "851ffb5222fded6bc87b08b5d0c1380560330c3956c87342ab6a634115bbd8ed"
+      },
+      {
+        "path": "materials/models/attack_helicopter/rotor_post2.vtf",
+        "bytes": 5680,
+        "sha256": "6a44645095d1ca47275aafdeb670e88424eaf47d11be7aa7047a3ed622f33fee"
+      },
+      {
+        "path": "materials/models/attack_helicopter/sensor1.vmt",
+        "bytes": 117,
+        "sha256": "16895832273562345346c4a8aad8fddd1cf2f69ef1700629367058f085bb6cf0"
+      },
+      {
+        "path": "materials/models/attack_helicopter/sensor1.vtf",
+        "bytes": 1512,
+        "sha256": "8780334639951671a8f45c01d5508c2b88e3eaa1df93d3405409a7902c4b3a42"
+      },
+      {
+        "path": "materials/models/attack_helicopter/side2.vmt",
+        "bytes": 115,
+        "sha256": "01e371419dc4c5b51d25ee5fd57e065765c41b49322ede52951e450713daa80e"
+      },
+      {
+        "path": "materials/models/attack_helicopter/side2.vtf",
+        "bytes": 87528,
+        "sha256": "6565461b5f0ec3e02d35a987c0a2e2a280c2ae23547f3bb732747fe20fbb2713"
+      },
+      {
+        "path": "materials/models/attack_helicopter/side3.vmt",
+        "bytes": 115,
+        "sha256": "5faf10194f9bd9cb53cd6688e7f618de60c2470297d7e0d602729f59a7102a9c"
+      },
+      {
+        "path": "materials/models/attack_helicopter/side3.vtf",
+        "bytes": 21992,
+        "sha256": "129dba175d27aca884ff2bee4a2a02baf9e4ee28857de68f6f1e833b63ea19d0"
+      },
+      {
+        "path": "materials/models/attack_helicopter/w_test.vmt",
+        "bytes": 116,
+        "sha256": "7538e8ef5aeb42a220e55f1b65dee409287d3b0740461ed139a05d32bc311d7d"
+      },
+      {
+        "path": "materials/models/attack_helicopter/w_test.vtf",
+        "bytes": 888,
+        "sha256": "99c86ab4cc1e1ff120113a2b50a40ce3df3f1297d2d67fb477a5fc4161da7eb8"
+      },
+      {
+        "path": "materials/models/helidestroyed/blurred_blade.vmt",
+        "bytes": 153,
+        "sha256": "a64d4f2895644be842de43ba2f17c18cff5851df17cb6235ba19b20f2dc4b4cb"
+      },
+      {
+        "path": "materials/models/helidestroyed/blurred_blade.vtf",
+        "bytes": 87600,
+        "sha256": "d20e699e97797d63a6343b9d45956e3f4b26524b8e375e90a4c2ddad2e32764b"
+      },
+      {
+        "path": "materials/models/helidestroyed/exhaust.vmt",
+        "bytes": 68,
+        "sha256": "80f814f82bef10fcdb9ffc19b372224434288f80ae88564c0996cdf9a3f647a6"
+      },
+      {
+        "path": "materials/models/helidestroyed/exhaust.vtf",
+        "bytes": 2936,
+        "sha256": "40c9c048fe707c54a98ab4d5fa28c463c5ed8afa7e0cecdb46e4dc03a743e5e5"
+      },
+      {
+        "path": "materials/models/helidestroyed/exhaust2.vmt",
+        "bytes": 69,
+        "sha256": "d09c20efcc22de2f955d7c09624b2c1d768e25e8fe966cd8719578d1413042c4"
+      },
+      {
+        "path": "materials/models/helidestroyed/exhaust2.vtf",
+        "bytes": 2936,
+        "sha256": "496d8b2de7dcd1f26a18585c9d4f124f9ec450d9270e05b4d8ad274d521fc02c"
+      },
+      {
+        "path": "materials/models/helidestroyed/landinggear.vmt",
+        "bytes": 72,
+        "sha256": "85f8e9218993930cae675bc7de21eec231d0f404b4a4fc4e4eb407c641a33411"
+      },
+      {
+        "path": "materials/models/helidestroyed/landinggear.vtf",
+        "bytes": 5608,
+        "sha256": "bb30339e1816ee455d3af02ca84ed70484f73d635f01edf0a7fdde97476e0b2b"
+      },
+      {
+        "path": "materials/models/helidestroyed/missle_pylon.vmt",
+        "bytes": 122,
+        "sha256": "ca028eb22ba43280b4105b93f8972f32faa7d8653a2fdc2ac9165710b7131bea"
+      },
+      {
+        "path": "materials/models/helidestroyed/missle_pylon.vtf",
+        "bytes": 5608,
+        "sha256": "86766580ccd0182931165fff589acc72a26bd13b02649f3ff3783704a1d485f6"
+      },
+      {
+        "path": "materials/models/helidestroyed/refuel_probe.vmt",
+        "bytes": 122,
+        "sha256": "95b2c2d465c99a6e56b574a5cfb0fcb5e976457be1e2ccfa59ece15340806110"
+      },
+      {
+        "path": "materials/models/helidestroyed/refuel_probe.vtf",
+        "bytes": 5608,
+        "sha256": "f7e00309379e34a9b8c9086e7a676495c9a60b6620e9c98ed3690e74bd19a277"
+      },
+      {
+        "path": "materials/models/helidestroyed/rotor_post.vmt",
+        "bytes": 120,
+        "sha256": "bfd9650a95dff77068580a29034642661d7a71cbf28a77f6ba986e71fa62ee34"
+      },
+      {
+        "path": "materials/models/helidestroyed/rotor_post.vtf",
+        "bytes": 1512,
+        "sha256": "bf027a94e291b6912664835ec65059aee64d542a24c7d80e4b11c755ee4f1ccc"
+      },
+      {
+        "path": "materials/models/helidestroyed/rotor_post2.vmt",
+        "bytes": 151,
+        "sha256": "851ffb5222fded6bc87b08b5d0c1380560330c3956c87342ab6a634115bbd8ed"
+      },
+      {
+        "path": "materials/models/helidestroyed/rotor_post2.vtf",
+        "bytes": 5680,
+        "sha256": "6a44645095d1ca47275aafdeb670e88424eaf47d11be7aa7047a3ed622f33fee"
+      },
+      {
+        "path": "materials/models/helidestroyed/sensor1.vmt",
+        "bytes": 117,
+        "sha256": "16895832273562345346c4a8aad8fddd1cf2f69ef1700629367058f085bb6cf0"
+      },
+      {
+        "path": "materials/models/helidestroyed/sensor1.vtf",
+        "bytes": 1512,
+        "sha256": "8780334639951671a8f45c01d5508c2b88e3eaa1df93d3405409a7902c4b3a42"
+      },
+      {
+        "path": "materials/models/helidestroyed/side2.vmt",
+        "bytes": 118,
+        "sha256": "e6a2686658d39fc2fa8b5aedd921baaa3f2d65c2c7c114787c1af4a9a52cdbda"
+      },
+      {
+        "path": "materials/models/helidestroyed/side2.vtf",
+        "bytes": 174944,
+        "sha256": "6a75315a3c01172a5d45eadf005a232e626f5f4404ea8ce1edf072475020b531"
+      },
+      {
+        "path": "materials/models/helidestroyed/side3.vmt",
+        "bytes": 122,
+        "sha256": "f2620ac161afc716e3044ae4d776c49562e59d3151531a0b63a7376332ece934"
+      },
+      {
+        "path": "materials/models/helidestroyed/side3.vtf",
+        "bytes": 21992,
+        "sha256": "129dba175d27aca884ff2bee4a2a02baf9e4ee28857de68f6f1e833b63ea19d0"
+      },
+      {
+        "path": "materials/models/helidestroyed/w_test.vmt",
+        "bytes": 116,
+        "sha256": "7538e8ef5aeb42a220e55f1b65dee409287d3b0740461ed139a05d32bc311d7d"
+      },
+      {
+        "path": "materials/models/helidestroyed/w_test.vtf",
+        "bytes": 888,
+        "sha256": "99c86ab4cc1e1ff120113a2b50a40ce3df3f1297d2d67fb477a5fc4161da7eb8"
+      },
+      {
+        "path": "models/combine_helicopter.dx80.vtx",
+        "bytes": 53600,
+        "sha256": "970b6287f93bb26da4d1a9cccbfc61ed33668abea56abe65f427b1815e1bcdfa"
+      },
+      {
+        "path": "models/combine_helicopter.dx90.vtx",
+        "bytes": 53600,
+        "sha256": "0ec2a780db8cf6846c68e07db301381b2751ebefb22469f29e5c52f264ab17cb"
+      },
+      {
+        "path": "models/combine_helicopter.mdl",
+        "bytes": 12688,
+        "sha256": "d66b4e738db1894e7e9f4555930003e8ce98bdbc825ff33a4b0f4ea5eb26c56c"
+      },
+      {
+        "path": "models/combine_helicopter.phy",
+        "bytes": 58635,
+        "sha256": "e0aa980c1de39ed5855fb673d38a1c521bb297fd8dcd560e2c0780a13f360dd3"
+      },
+      {
+        "path": "models/combine_helicopter.sw.vtx",
+        "bytes": 53432,
+        "sha256": "884d40eb758812d473b37a2a64c42d2ca988673edac10034eecc44592f6cc2da"
+      },
+      {
+        "path": "models/combine_helicopter.vvd",
+        "bytes": 241792,
+        "sha256": "ed1c0a67b37a4ddac76fafe1d2a6eb091aad5ab9c628e3b9afd5c3ef088b8515"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_01.dx80.vtx",
+        "bytes": 765,
+        "sha256": "446cb9a095fc13a8d2f9e477076f4c2769d7cf58a5102d0113e4b3c6db57aee4"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_01.dx90.vtx",
+        "bytes": 765,
+        "sha256": "6e70f77be68a667cc1170f1f7af950d19c1cd0983fc7fcd2b35045dc0ad3bcb2"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_01.mdl",
+        "bytes": 1748,
+        "sha256": "36f4590aaa32d2b6fd43e59fbe5294ea85f9f6fb2043bdf73f08f672e59ab986"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_01.phy",
+        "bytes": 2989,
+        "sha256": "ac146d6569641dde03a3e5e88162ff8aee1543a4d8231c6c54b2fdb3aca86f0c"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_01.sw.vtx",
+        "bytes": 757,
+        "sha256": "fe868fc9c59d3038b3ef4105e3414b3728325ff7294025843800278c0e390be0"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_01.vvd",
+        "bytes": 2624,
+        "sha256": "86d425b508563c8787d6f7ee9a16aab4033ffb47ab0c80bad8aabf0dfe320ca6"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_04_cockpit.dx80.vtx",
+        "bytes": 13185,
+        "sha256": "2e9ab79d665ffaac1e71a9f27a12986deb2564838a837c4c58b650e4e21304cc"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_04_cockpit.dx90.vtx",
+        "bytes": 13185,
+        "sha256": "a1e668045046748e45f23fb111388e12d546c80676d69eaf1f48e86eccba4da9"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_04_cockpit.mdl",
+        "bytes": 2628,
+        "sha256": "1a01f11db4ebf396e2adda357af2e9a6ba968b0123e34bd41f3a088908c54711"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_04_cockpit.phy",
+        "bytes": 21030,
+        "sha256": "48ffb01a0658a02d021804e26afcfcbc28d6a94a4cf67860859c955acd0a98b1"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_04_cockpit.sw.vtx",
+        "bytes": 13145,
+        "sha256": "6936471bed54a30261c435debf1fbaaff9813c42767efb5cb51527ec466d370d"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_04_cockpit.vvd",
+        "bytes": 61120,
+        "sha256": "a745b00fa3a25f4e3271360ba2b73000a6521e39546201e9d671603732021f23"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_05_tailfan.dx80.vtx",
+        "bytes": 4956,
+        "sha256": "849b1ac5eb165cbab318d8cac6b3885a913d4472be6316876e36e2fc086b512e"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_05_tailfan.dx90.vtx",
+        "bytes": 4956,
+        "sha256": "bbcb89a7978e8ce505a1c76d736bfa872611181d1fea30c1211a01d9b701022b"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_05_tailfan.mdl",
+        "bytes": 2052,
+        "sha256": "f7f4c80497bee9c3e528eb156f025fb511c5408ccf6762b7dc16c7c6ba17199a"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_05_tailfan.phy",
+        "bytes": 12443,
+        "sha256": "45b5e36c70066f0a4123437b7d95dd0c663af1028c9bad4a5afba8de3c653ba1"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_05_tailfan.sw.vtx",
+        "bytes": 4940,
+        "sha256": "25b75a9cafd8c0976abe2ffedb78c2aed4659fd5fd9fda3ee2623c5a9c185096"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_05_tailfan.vvd",
+        "bytes": 21696,
+        "sha256": "3ac3058ecbc19edaedcb7216070525853f100d0ef8ee34ca52330368ffa491fe"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_06_body.dx80.vtx",
+        "bytes": 33819,
+        "sha256": "d4cbdc652093dcfc6cb51443fc50e0126cbce154853c60d07bec00bd8bdf5ae8"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_06_body.dx90.vtx",
+        "bytes": 33819,
+        "sha256": "0a9e7f2f6577240bffe7fac2fa4592eac13f6e26b5e8aa0d3bc162911b07c123"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_06_body.mdl",
+        "bytes": 3008,
+        "sha256": "80f6bede88087d83e5f2145e2442f1d56baf10a67a930015004e9aa8d686febb"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_06_body.phy",
+        "bytes": 50568,
+        "sha256": "79a2fd99bf1b2e0991ba0f61fd2ed1c0220d808e32dfac6b54afee21248ba487"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_06_body.sw.vtx",
+        "bytes": 33763,
+        "sha256": "bbfc1a98e48896f75814028e5e10d8045432803ffe86058cfa17f5d16e6ab78c"
+      },
+      {
+        "path": "models/gibs/helicopter_brokenpiece_06_body.vvd",
+        "bytes": 151488,
+        "sha256": "54cfe59ebd6e0a091de748fff84cc7e24cc337fc9489516b59f523ea28ac79b5"
+      }
+    ]
+  },
+  "861054207": {
+    "file_count": 63,
+    "bytes": 1190849,
+    "files": [
+      {
+        "path": "materials/console/background01.vtf",
+        "bytes": 174968,
+        "sha256": "2f4e60c07b01df9cb89c19c1ee7e48317b4f4d8e3ded064c7e4f03bfc17dc10a"
+      },
+      {
+        "path": "materials/effects/muzzleflash1.vtf",
+        "bytes": 5680,
+        "sha256": "98dc2449855041cfd145573b7d763fb2911d8fcbb2862f116b040e2523985960"
+      },
+      {
+        "path": "materials/effects/muzzleflash2.vtf",
+        "bytes": 5680,
+        "sha256": "e8f60a64d34df3c42ef4e9bf71c8fad7142476360b29527cdc18fec2432e8c7d"
+      },
+      {
+        "path": "materials/effects/muzzleflash3.vtf",
+        "bytes": 5680,
+        "sha256": "8c7d79167116ded33f75cbf3d9a14ea327731ffb544cd469c1d2aa2ccd22d6c8"
+      },
+      {
+        "path": "materials/effects/muzzleflash4.vtf",
+        "bytes": 5680,
+        "sha256": "ed56e17089b77f3b6c3af1a765942f5540cc35fba7ad512b3432e2cae8a3ebdb"
+      },
+      {
+        "path": "sound/doors/doormove1.wav",
+        "bytes": 23018,
+        "sha256": "9bcd6969456c3a96437098a53c40d16c2c0cf36a0f5ad4ceb19def00377559b0"
+      },
+      {
+        "path": "sound/doors/doormove2.wav",
+        "bytes": 23018,
+        "sha256": "9bcd6969456c3a96437098a53c40d16c2c0cf36a0f5ad4ceb19def00377559b0"
+      },
+      {
+        "path": "sound/doors/doormove3.wav",
+        "bytes": 23018,
+        "sha256": "9bcd6969456c3a96437098a53c40d16c2c0cf36a0f5ad4ceb19def00377559b0"
+      },
+      {
+        "path": "sound/doors/doormove7.wav",
+        "bytes": 23018,
+        "sha256": "9bcd6969456c3a96437098a53c40d16c2c0cf36a0f5ad4ceb19def00377559b0"
+      },
+      {
+        "path": "sound/doors/doorstop1.wav",
+        "bytes": 13342,
+        "sha256": "547c6550077416b7fb17780a0c2a3542783966394d44184709ad3d36c8b69f2c"
+      },
+      {
+        "path": "sound/garrysmod/ui_click.wav",
+        "bytes": 1778,
+        "sha256": "cc9137f8ba0c6439679095914a698cc0bde326a385a63ae425dbf6ff4504aaa1"
+      },
+      {
+        "path": "sound/garrysmod/ui_hover.wav",
+        "bytes": 632,
+        "sha256": "f74ff5cc83fb595f2d4ccd1923bb04ce8f1db9122c2dd86bd63c364212051434"
+      },
+      {
+        "path": "sound/garrysmod/ui_return.wav",
+        "bytes": 708,
+        "sha256": "ec328ad43899db776743a4f63eac2db3332ac97d41750209a0251195a2b55536"
+      },
+      {
+        "path": "sound/items/ammocrate_close.wav",
+        "bytes": 39362,
+        "sha256": "15e8da516884d02c10fddbbfb0ed3325737594bd8abdf3e5d19f6288b5ef681b"
+      },
+      {
+        "path": "sound/items/ammocrate_open.wav",
+        "bytes": 107180,
+        "sha256": "1fb55290d75f8385567d3c2d5a64e16ad2486a3000896bb82e984fa6b8fb2aa4"
+      },
+      {
+        "path": "sound/physics/body/body_medium_break2.wav",
+        "bytes": 21114,
+        "sha256": "c766d41474c6cb68bc8203fddbe533939ac010115898c30dce90a9bab2811686"
+      },
+      {
+        "path": "sound/physics/body/body_medium_break3.wav",
+        "bytes": 21114,
+        "sha256": "c766d41474c6cb68bc8203fddbe533939ac010115898c30dce90a9bab2811686"
+      },
+      {
+        "path": "sound/physics/body/body_medium_break4.wav",
+        "bytes": 21114,
+        "sha256": "c766d41474c6cb68bc8203fddbe533939ac010115898c30dce90a9bab2811686"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_hard1.wav",
+        "bytes": 23034,
+        "sha256": "75bb4bebdb002df1d9e2b470aff3f00464883371a79ba202ea76f351018407fb"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_hard2.wav",
+        "bytes": 17308,
+        "sha256": "0496228d0b793ff1870aa19aa8a31f20be25dcc156fbda9caad04e98e0ce0ffc"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_hard3.wav",
+        "bytes": 17818,
+        "sha256": "bef20e82cb446929710fed2c79c25a83b58f47e177dd3302b09803b244fc1ca1"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_hard4.wav",
+        "bytes": 18320,
+        "sha256": "fde6e8805d2af7a8fd56c14ae88f556d92ff69d4bb2131cc8b0a18380880e8a6"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_hard5.wav",
+        "bytes": 17008,
+        "sha256": "cffa2cf639d8992654eea5aaa50346550b2534e124fcbe00e172cb72b682db33"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_hard6.wav",
+        "bytes": 20626,
+        "sha256": "7ff7cfad26478b83a8c650636bb22174b852d8573c1b3bd9a90e9506cccd5134"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_soft1.wav",
+        "bytes": 23034,
+        "sha256": "75bb4bebdb002df1d9e2b470aff3f00464883371a79ba202ea76f351018407fb"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_soft2.wav",
+        "bytes": 17308,
+        "sha256": "0496228d0b793ff1870aa19aa8a31f20be25dcc156fbda9caad04e98e0ce0ffc"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_soft3.wav",
+        "bytes": 17818,
+        "sha256": "bef20e82cb446929710fed2c79c25a83b58f47e177dd3302b09803b244fc1ca1"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_soft4.wav",
+        "bytes": 18320,
+        "sha256": "fde6e8805d2af7a8fd56c14ae88f556d92ff69d4bb2131cc8b0a18380880e8a6"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_soft5.wav",
+        "bytes": 17008,
+        "sha256": "cffa2cf639d8992654eea5aaa50346550b2534e124fcbe00e172cb72b682db33"
+      },
+      {
+        "path": "sound/physics/body/body_medium_impact_soft6.wav",
+        "bytes": 20626,
+        "sha256": "7ff7cfad26478b83a8c650636bb22174b852d8573c1b3bd9a90e9506cccd5134"
+      },
+      {
+        "path": "sound/physics/body/body_medium_scrape_rough_loop1.wav",
+        "bytes": 54866,
+        "sha256": "eb09d0b3652499fd3f5d776e338a4247219aa13629049b28168f60ef896d6200"
+      },
+      {
+        "path": "sound/physics/metal/metal_grenade_impact_hard1.wav",
+        "bytes": 5266,
+        "sha256": "14b89fb0d06cde8abea43a7fdc8b20ea884912e989ed38e0c8fb8a677d6a17a2"
+      },
+      {
+        "path": "sound/physics/metal/metal_grenade_impact_hard2.wav",
+        "bytes": 4338,
+        "sha256": "4185925673bb30b70d1f3737f5cf13a10b224a27670a1cff43cd37d412aa0194"
+      },
+      {
+        "path": "sound/physics/metal/metal_grenade_impact_hard3.wav",
+        "bytes": 4418,
+        "sha256": "bf07c1e34ae2c1122d3794c280b9a47757bdc73a6b690d1d84f5da7be9fab271"
+      },
+      {
+        "path": "sound/physics/metal/metal_grenade_impact_soft1.wav",
+        "bytes": 5266,
+        "sha256": "14b89fb0d06cde8abea43a7fdc8b20ea884912e989ed38e0c8fb8a677d6a17a2"
+      },
+      {
+        "path": "sound/physics/metal/metal_grenade_impact_soft2.wav",
+        "bytes": 4338,
+        "sha256": "4185925673bb30b70d1f3737f5cf13a10b224a27670a1cff43cd37d412aa0194"
+      },
+      {
+        "path": "sound/physics/metal/metal_grenade_impact_soft3.wav",
+        "bytes": 4418,
+        "sha256": "bf07c1e34ae2c1122d3794c280b9a47757bdc73a6b690d1d84f5da7be9fab271"
+      },
+      {
+        "path": "sound/physics/metal/soda_can_impact_hard1.wav",
+        "bytes": 17300,
+        "sha256": "68fdd708c1c0948bc16c8e45aa9d79e1184da509b9a66dd454b02b9f0c7c002d"
+      },
+      {
+        "path": "sound/physics/metal/soda_can_impact_hard2.wav",
+        "bytes": 34660,
+        "sha256": "2564b70eab3fad21ab50662457cc71722b471366a283782a0617e6dfb27d4fc6"
+      },
+      {
+        "path": "sound/physics/metal/soda_can_impact_hard3.wav",
+        "bytes": 28612,
+        "sha256": "597909d8f914382032844e58e73c782b5880e9aee7a61e6a80668ffe18c571bf"
+      },
+      {
+        "path": "sound/physics/metal/soda_can_impact_soft1.wav",
+        "bytes": 17300,
+        "sha256": "68fdd708c1c0948bc16c8e45aa9d79e1184da509b9a66dd454b02b9f0c7c002d"
+      },
+      {
+        "path": "sound/physics/metal/soda_can_impact_soft2.wav",
+        "bytes": 34660,
+        "sha256": "2564b70eab3fad21ab50662457cc71722b471366a283782a0617e6dfb27d4fc6"
+      },
+      {
+        "path": "sound/physics/metal/soda_can_impact_soft3.wav",
+        "bytes": 28612,
+        "sha256": "597909d8f914382032844e58e73c782b5880e9aee7a61e6a80668ffe18c571bf"
+      },
+      {
+        "path": "sound/physics/metal/weapon_impact_hard1.wav",
+        "bytes": 16522,
+        "sha256": "54f4d297afbecd11b827ea99dc50faa23d11bc16b9dcbc58021c6bac1c48590e"
+      },
+      {
+        "path": "sound/physics/metal/weapon_impact_hard2.wav",
+        "bytes": 17400,
+        "sha256": "3934316f835c0e36955241fc463195b249485b127b6c9af9681c6609a886ed3d"
+      },
+      {
+        "path": "sound/physics/metal/weapon_impact_hard3.wav",
+        "bytes": 18214,
+        "sha256": "9c3757ffb569e92f37fd4d23b48b450d2926b544bb4760e11f291d0da10a2891"
+      },
+      {
+        "path": "sound/physics/metal/weapon_impact_soft1.wav",
+        "bytes": 16522,
+        "sha256": "54f4d297afbecd11b827ea99dc50faa23d11bc16b9dcbc58021c6bac1c48590e"
+      },
+      {
+        "path": "sound/physics/metal/weapon_impact_soft2.wav",
+        "bytes": 17400,
+        "sha256": "3934316f835c0e36955241fc463195b249485b127b6c9af9681c6609a886ed3d"
+      },
+      {
+        "path": "sound/physics/metal/weapon_impact_soft3.wav",
+        "bytes": 18214,
+        "sha256": "9c3757ffb569e92f37fd4d23b48b450d2926b544bb4760e11f291d0da10a2891"
+      },
+      {
+        "path": "sound/player/flashlight1.wav",
+        "bytes": 6188,
+        "sha256": "4653beec13dbf6d28e7eb6b9ed374d2679a56814a5182d04b95fad1b0f5b5cf6"
+      },
+      {
+        "path": "sound/player/pl_fallpain1.wav",
+        "bytes": 11080,
+        "sha256": "173283340dd9f843bd1a1fa0b046bf2093ecaea36712a5dd2a3a5e2fa638d7dc"
+      },
+      {
+        "path": "sound/player/pl_fallpain2.wav",
+        "bytes": 11080,
+        "sha256": "9fbef260c5bb6af5117104eaa69c0849863ef6c2945ca82f8e37c269c31af1db"
+      },
+      {
+        "path": "sound/player/pl_fallpain3.wav",
+        "bytes": 7308,
+        "sha256": "a15ae69b7b714ab5306490dae98b106577f20ee287a13459e61067d2604aab17"
+      },
+      {
+        "path": "sound/player/pl_pain2.wav",
+        "bytes": 6504,
+        "sha256": "626e4b5159df1f100878cd728836556e9d25065f846eb9067e2dd97baf7f21eb"
+      },
+      {
+        "path": "sound/player/pl_pain4.wav",
+        "bytes": 3950,
+        "sha256": "2497b4028834677077c9c1ccbeb3af28f5333f636bcc576d46ceb32e021ccb07"
+      },
+      {
+        "path": "sound/player/pl_pain5.wav",
+        "bytes": 3412,
+        "sha256": "3197e6ba6d6c38cbc6a2b9403f2ca561441f945ebca2c63f73acc8e4f891702c"
+      },
+      {
+        "path": "sound/player/pl_pain6.wav",
+        "bytes": 4866,
+        "sha256": "57ab5ad5fbe5e109156b71459313176efe65f86e2e3ff61886a9334846ab1591"
+      },
+      {
+        "path": "sound/player/pl_pain7.wav",
+        "bytes": 4420,
+        "sha256": "71f49330df2247cabd87a78a6cddf247900d79b363747e5092c75c54ef9e6b04"
+      },
+      {
+        "path": "sound/ui/buttonclick.wav",
+        "bytes": 1778,
+        "sha256": "cc9137f8ba0c6439679095914a698cc0bde326a385a63ae425dbf6ff4504aaa1"
+      },
+      {
+        "path": "sound/ui/buttonclickrelease.wav",
+        "bytes": 708,
+        "sha256": "ec328ad43899db776743a4f63eac2db3332ac97d41750209a0251195a2b55536"
+      },
+      {
+        "path": "sound/ui/buttonrollover.wav",
+        "bytes": 2077,
+        "sha256": "043c7db547473536d128eeee88fd53a4873ae8f2452e6d1d376c944532a40602"
+      },
+      {
+        "path": "sound/ui/buttonrollovers.wav",
+        "bytes": 632,
+        "sha256": "f74ff5cc83fb595f2d4ccd1923bb04ce8f1db9122c2dd86bd63c364212051434"
+      },
+      {
+        "path": "sound/vehicles/apc/apc_idle1.wav",
+        "bytes": 34188,
+        "sha256": "c60247ee3a671beeb15cf1948878c0afa3d71f2bfcdcd667063ed72eb6c12664"
+      }
+    ]
+  }
+}

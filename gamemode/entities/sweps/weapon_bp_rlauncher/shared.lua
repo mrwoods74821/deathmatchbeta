@@ -13,7 +13,7 @@ if CLIENT then
 	SWEP.CSMuzzleFlashes	= true
 	SWEP.DrawWeaponInfoBox	= false
 	SWEP.BounceWeaponIcon 	= false 
-	SWEP.WepSelectIcon = surface.GetTextureID("HUD/swepicons/weapon_launcher") 
+	SWEP.WepSelectIcon = surface.GetTextureID("hl2b/weapons/rpg")
 end
 
 SWEP.data = {}

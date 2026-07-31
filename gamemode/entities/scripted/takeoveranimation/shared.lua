@@ -5,6 +5,8 @@ end
 ENT.Type = "anim"
 ENT.AutomaticFrameAdvance = true 
 
+local COLLISION_CHECK_INTERVAL = 0.05
+
 function ENT:Initialize()
 	self:SetModel("models/animations/headcrabtakeoveranimation.mdl")
 	self:SetBodygroup(0,0)
@@ -20,6 +22,7 @@ function ENT:Initialize()
 	self.nextsoundtime = CurTime() + math.random(3,15)
 	self:ManipulateBoneScale(self:LookupBone("ValveBiped.Bip01_Head1"), Vector(0.7, 0.7, 0.7))
 	if SERVER then
+		self.DMBNextCollisionCheckAt = 0
 		timer.Simple(0.15, function()
 			if !IsValid(self) || self.zombieangles == nil || self.zombiespawnposition == nil then return end
 			self.zombieangles.pitch = 0
@@ -464,9 +467,15 @@ end
 function ENT:Collide()
 	local multiplier = 1
 	if !self.gettingup then multiplier = 0.4 end
-	local bonepos = self:GetBonePosition(self:LookupBone("ValveBiped.Bip01_Spine1"))
+
+	local spineBoneID = self:LookupBone("ValveBiped.Bip01_Spine1")
+	if spineBoneID == nil then return end
+
+	local bonepos = self:GetBonePosition(spineBoneID)
 	if bonepos == self:GetPos() then
-		bonepos = self:GetBoneMatrix(boneid):GetTranslation()
+		local spineMatrix = self:GetBoneMatrix(spineBoneID)
+		if not spineMatrix then return end
+		bonepos = spineMatrix:GetTranslation()
 	end
 
 	bonepos = bonepos + Vector(0, 0, -10)
@@ -476,8 +485,6 @@ function ENT:Collide()
 		endpos = bonepos + (self:GetAngles() + Angle(0,-19,0)):Forward() * 30 * multiplier,
 		mask = MASK_SOLID_BRUSHONLY
 	})
-
-	debugoverlay.Line(trforward.StartPos, trforward.HitPos, 3)
 
 	if trforward.Hit then
 		self:SetPos(self:GetPos() + (self:GetAngles() + Angle(0,-19,0)):Forward() * -10)
@@ -489,8 +496,6 @@ function ENT:Collide()
 		mask = MASK_SOLID_BRUSHONLY
 	})
 
-	debugoverlay.Line(trback.StartPos, trback.HitPos, 3)
-
 	if trback.Hit then
 		self:SetPos(self:GetPos() + (self:GetAngles() + Angle(0,-19,0)):Forward() * 5)
 	end
@@ -500,8 +505,6 @@ function ENT:Collide()
 		endpos = bonepos + (self:GetAngles() + Angle(0,-19,0)):Right() * 10,
 		mask = MASK_SOLID_BRUSHONLY
 	})
-
-	debugoverlay.Line(tright.StartPos, tright.HitPos, 3)
 
 	if tright.Hit then
 		self:SetPos(self:GetPos() + (self:GetAngles() + Angle(0,-19,0)):Right() * -6.5)
@@ -513,23 +516,24 @@ function ENT:Collide()
 		mask = MASK_SOLID_BRUSHONLY
 	})
 
-	debugoverlay.Line(trleft.StartPos, trleft.HitPos, 3)
-
 	if trleft.Hit then
 		self:SetPos(self:GetPos() + (self:GetAngles() + Angle(0,-19,0)):Right() * 6.5)
 	end
 
-	local footpos = self:GetBonePosition(self:LookupBone("ValveBiped.Bip01_L_Foot"))
+	local footBoneID = self:LookupBone("ValveBiped.Bip01_L_Foot")
+	if footBoneID == nil then return end
+
+	local footpos = self:GetBonePosition(footBoneID)
 	if footpos == self:GetPos() then
-		footpos = self:GetBoneMatrix(boneid):GetTranslation()
+		local footMatrix = self:GetBoneMatrix(footBoneID)
+		if not footMatrix then return end
+		footpos = footMatrix:GetTranslation()
 	end
 	local trfromground = util.TraceLine({
 		start = footpos - Vector(0, 0, 4),
 		endpos = footpos + Vector(0, 0, 10),
 		mask = MASK_SOLID_BRUSHONLY
 	})
-
-	debugoverlay.Line(trfromground.StartPos, trfromground.HitPos, 3, Color( 0, 255, 0 ))
 
 	if trfromground.FractionLeftSolid >= 0.5 then
 		self:SetPos(self:GetPos() + Vector(0, 0, 4))
@@ -542,8 +546,6 @@ function ENT:Collide()
 			endpos = self:GetPos() - Vector(0, 0, 1),
 			mask = MASK_SOLID_BRUSHONLY
 		})
-
-		debugoverlay.Line(trground.StartPos, trground.HitPos, 3, Color( 255, 0, 0 ))
 
 		if !trground.Hit then
 			if self.acceleration == nil then
@@ -562,7 +564,10 @@ end
 
 function ENT:Think()
 	if SERVER then
-		self:Collide()
+		if CurTime() >= (self.DMBNextCollisionCheckAt or 0) then
+			self.DMBNextCollisionCheckAt = CurTime() + COLLISION_CHECK_INTERVAL
+			self:Collide()
+		end
 		if self.ragdolltime && self.ragdolltime < CurTime() && !self.gettingup && !self.dead then
 			self.dead = true
 			self:CreateServerRagdoll(Vector(0, 0, 0), true)

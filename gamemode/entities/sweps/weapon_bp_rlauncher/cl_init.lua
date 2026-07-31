@@ -6,4 +6,4 @@
 	SWEP.ViewModelFOV	= 64
 	SWEP.Drawammo 		= true
 	SWEP.DrawCrosshair 	= true
-	SWEP.WepSelectIcon = surface.GetTextureID("HUD/swepicons/weapon_launcher")
+	SWEP.WepSelectIcon = surface.GetTextureID("hl2b/weapons/rpg")

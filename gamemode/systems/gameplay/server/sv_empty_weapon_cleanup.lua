@@ -6,7 +6,9 @@ local EQUIP_GRACE_TIME = 0.75
 
 local throwableWeaponClasses = {
     weapon_bp_cocktail = true,
-    weapon_bp_hopwire = true
+    weapon_bp_hopwire = true,
+    weapon_hl2b_frag_2002 = true,
+    weapon_hl2b_slam_2002 = true
 }
 
 local function getPrimaryAmmoName(weapon)
@@ -27,9 +29,46 @@ local function throwableIsEmpty(owner, weapon)
     return owner:GetAmmoCount(ammoName) <= 0
 end
 
+local function removeEmptyDroppedThrowable(weapon)
+    if not IsValid(weapon) then return false end
+    if not throwableWeaponClasses[weapon:GetClass()] then return false end
+
+    local storedAmount = weapon.DMBStoredThrowableAmmoAmount
+    if storedAmount ~= nil and math.max(math.floor(tonumber(storedAmount) or 0), 0) <= 0 then
+        weapon:Remove()
+        return true
+    end
+
+    if weapon.DMBEmptyDroppedThrowable then
+        weapon:Remove()
+        return true
+    end
+
+    return false
+end
+
+hook.Add("PlayerDroppedWeapon", "DMB_RemoveEmptyDroppedThrowables", function(owner, weapon)
+    if not IsValid(owner) or not owner:IsPlayer() then return end
+    if not IsValid(weapon) or not throwableWeaponClasses[weapon:GetClass()] then return end
+
+    local ammoName = getPrimaryAmmoName(weapon)
+    if not ammoName or owner:GetAmmoCount(ammoName) > 0 then return end
+
+    weapon.DMBEmptyDroppedThrowable = true
+    weapon:Remove()
+end)
+
+hook.Add("PlayerCanPickupWeapon", "DMB_BlockEmptyDroppedThrowablePickup", function(_, weapon)
+    if removeEmptyDroppedThrowable(weapon) then
+        return false
+    end
+end)
+
 hook.Add("WeaponEquip", "DMB_EmptyThrowableEquipGrace", function(weapon, owner)
     if not IsValid(weapon) or not IsValid(owner) or not owner:IsPlayer() then return end
     if not throwableWeaponClasses[weapon:GetClass()] then return end
+
+    if removeEmptyDroppedThrowable(weapon) then return end
 
     local storedAmmoType = weapon.DMBStoredThrowableAmmoType
     local storedAmmoAmount = math.max(math.floor(tonumber(weapon.DMBStoredThrowableAmmoAmount) or 0), 0)

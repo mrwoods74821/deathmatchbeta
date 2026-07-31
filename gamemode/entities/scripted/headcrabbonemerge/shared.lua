@@ -5,6 +5,10 @@ function ENT:Initialize()
 	self:AddEffects(EF_BONEMERGE)
 	if SERVER then
 		self.nextupdatetime = CurTime()
+	else
+		self.DMBNextBloodDecalAttempt = CurTime() + 0.1
+		self.DMBNextBoneVisualUpdate = 0
+		self:CreateShadow()
 	end
 end
 
@@ -40,6 +44,9 @@ end
 function ENT:Draw()
 	local parent = self:GetParent()
 	if IsValid(parent) then
+		if CurTime() >= (self.DMBNextBoneVisualUpdate or 0) then
+			self.DMBNextBoneVisualUpdate = CurTime() + 0.25
+
 		if string.find(self:GetModel(), "models/animations/zomb") == nil then
 			if parent.gettingup || parent.iscustomheadcrabzombie || parent.islegsbonemerge then
 				self:TryScaleBone(self:LookupBone("ValveBiped.Bip01_R_Hand"), Vector(0.1, 0.1, 0.1))
@@ -195,13 +202,64 @@ function ENT:Draw()
 				self:SetBodygroup(0,1)
 			end
 		end
+		end
+
 		self:SetColor(parent:GetColor())
 		self:SetNoDraw(parent:GetNoDraw())
 		self:DrawModel()
-		self:CreateShadow()
 	else
 		self:SetNoDraw(true)
 	end
+end
+
+local bloodDecalMaterial
+
+local function applyBloodDecals(ent, boneName, count, jitter, size)
+	local boneID = ent:LookupBone(boneName)
+	if boneID == nil then return false end
+
+	local matrix = ent:GetBoneMatrix(boneID)
+	if not matrix then return false end
+
+	bloodDecalMaterial = bloodDecalMaterial or Material(util.DecalMaterial("Blood"))
+	local origin = matrix:GetTranslation()
+
+	for _ = 1, count do
+		util.DecalEx(
+			bloodDecalMaterial,
+			ent,
+			origin + Vector(math.random(-jitter, jitter), math.random(-jitter, jitter), math.random(-jitter, jitter)),
+			VectorRand(),
+			Color(255, 255, 255),
+			size,
+			size
+		)
+	end
+
+	return true
+end
+
+function ENT:TryApplyBloodDecals(parent)
+	if self.blooddecalapplied or not IsValid(parent) then return end
+
+	local model = self:GetModel() or ""
+	if string.find(model, "models/animations/zomb", 1, true)
+		or model == "models/zombie/classic.mdl"
+		or model == "models/zombie/zombie_soldier.mdl"
+		or model == "models/zombie/zombie_soldier_torso.mdl"
+		or model == "models/zombie/classic_torso.mdl" then
+		self.blooddecalapplied = true
+		return
+	end
+
+	if parent:GetModel() == "models/zombie/poison.mdl" then
+		local rightApplied = applyBloodDecals(self, "ValveBiped.Bip01_R_Thigh", 3, 3, 2)
+		local leftApplied = applyBloodDecals(self, "ValveBiped.Bip01_L_Thigh", 3, 3, 2)
+		self.blooddecalapplied = rightApplied and leftApplied
+		return
+	end
+
+	self.blooddecalapplied = applyBloodDecals(self, "ValveBiped.Bip01_Spine4", 5, 5, 1.2)
 end
 
 function ENT:Think()
@@ -209,38 +267,20 @@ function ENT:Think()
 		local parent = self:GetParent()
 		if IsValid(parent) && parent:GetInternalVariable("m_bFadingOut") == true then
 			self:Remove()
+			return
 		end
-		timer.Simple(0.1, function()
-			if IsValid(parent) && IsValid(self) && string.find(self:GetModel(), "models/animations/zomb") == nil && !self.blooddecalapplied && (self:GetModel() != "models/zombie/classic.mdl" && self:GetModel() != "models/zombie/zombie_soldier.mdl" && self:GetModel() != "models/zombie/zombie_soldier_torso.mdl" && self:GetModel() != "models/zombie/classic_torso.mdl") then
-				if parent:GetModel() == "models/zombie/poison.mdl" then
-					if IsValid(self) && IsValid(parent) && self:LookupBone("ValveBiped.Bip01_R_Thigh") != nil && self:LookupBone("ValveBiped.Bip01_L_Thigh") != nil then
-						for i = 1,3 do
-							if IsValid(self) && IsValid(parent) && self:LookupBone("ValveBiped.Bip01_R_Thigh") != nil && self:GetBoneMatrix(self:LookupBone("ValveBiped.Bip01_R_Thigh")) then
-								util.DecalEx(Material(util.DecalMaterial("Blood")),self,self:GetBoneMatrix(self:LookupBone("ValveBiped.Bip01_R_Thigh")):GetTranslation() + Vector(math.random(-3,3),math.random(-3,3),math.random(-3,3)),VectorRand(),Color(255,255,255),2,2)
-							end
-						end
-						for i = 1,3 do
-							if IsValid(self) && IsValid(parent) && self:LookupBone("ValveBiped.Bip01_L_Thigh") != nil && self:GetBoneMatrix(self:LookupBone("ValveBiped.Bip01_L_Thigh")) then
-								util.DecalEx(Material(util.DecalMaterial("Blood")),self,self:GetBoneMatrix(self:LookupBone("ValveBiped.Bip01_L_Thigh")):GetTranslation() + Vector(math.random(-3,3),math.random(-3,3),math.random(-3,3)),VectorRand(),Color(255,255,255),2,2)
-							end
-						end
-						self.blooddecalapplied = true
-					end
-				else
-					if IsValid(self) && IsValid(parent) && self:LookupBone("ValveBiped.Bip01_Spine4") != nil then
-						for i = 1,5 do
-							if IsValid(self) && IsValid(parent) && self:LookupBone("ValveBiped.Bip01_Spine4") != nil && self:GetBoneMatrix(self:LookupBone("ValveBiped.Bip01_Spine4")) then
-								util.DecalEx(Material(util.DecalMaterial("Blood")),self,self:GetBoneMatrix(self:LookupBone("ValveBiped.Bip01_Spine4")):GetTranslation() + Vector(math.random(-5,5),math.random(-5,5),math.random(-5,5)),VectorRand(),Color(255,255,255),1.2,1.2)
-							end
-						end
-						self.blooddecalapplied = true
-					end
-				end
-			end
-		end)
-		if IsValid(self) && GetConVarNumber("r_performant_enable") == 1 then
+
+		if not self.blooddecalapplied and CurTime() >= (self.DMBNextBloodDecalAttempt or 0) then
+			self.DMBNextBloodDecalAttempt = CurTime() + 0.1
+			self:TryApplyBloodDecals(parent)
+		end
+
+		if GetConVarNumber("r_performant_enable") == 1 then
 			self:SetNoDraw(false)
 		end
+
+		self:NextThink(CurTime() + 0.1)
+		return true
 	end
 	if SERVER then
 		local parent = self:GetParent()

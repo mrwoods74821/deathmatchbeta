@@ -52,19 +52,23 @@ for _, messageName in ipairs({ NET_REQUEST, NET_SYNC, NET_ADD, NET_REMOVE, NET_U
 end
 
 local weaponPool = {
-    { class = "weapon_bp_ar1", label = "AR1", ammoClass = "bp_medium_ammo", ammoType = "bp_medium" },
-    { class = "weapon_bp_cocktail", label = "Molotov Cocktail", ammoClass = "bp_molotov_ammo", ammoType = "bp_molotov" },
-    { class = "weapon_bp_flaregun", label = "Flare Gun", ammoClass = "bp_flare_ammo", ammoType = "bp_flare" },
-    { class = "weapon_bp_hmg1", label = "HMG1", ammoClass = "bp_large_ammo", ammoType = "bp_large" },
-    { class = "weapon_bp_hopwire", label = "Hopwire", ammoClass = "bp_hopwire_ammo", ammoType = "bp_hopwire" },
-    { class = "weapon_bp_iceaxe", label = "Ice Axe", melee = true },
-    { class = "weapon_bp_immolator", label = "Immolator", ammoClass = "bp_immolator_ammo", ammoType = "bp_immolator" },
-    { class = "weapon_bp_oicw", label = "OICW", ammoClass = "bp_medium_ammo", ammoType = "bp_medium" },
-    { class = "weapon_bp_rlauncher", label = "Rocket Launcher", ammoClass = "bp_rocket_ammo", ammoType = "bp_rocket" },
-    { class = "weapon_bp_shotgun", label = "Shotgun", ammoClass = "bp_shotgun_ammo", ammoType = "bp_shotgun" },
-    { class = "weapon_bp_smg2", label = "SMG2", ammoClass = "bp_medium_ammo", ammoType = "bp_medium" },
-    { class = "weapon_bp_smg3", label = "SMG3", ammoClass = "bp_small_ammo", ammoType = "bp_small" },
-    { class = "weapon_bp_sniper", label = "Sniper Rifle", ammoClass = "bp_sniper_ammo", ammoType = "bp_sniper" }
+    { class = "weapon_bp_ar1", label = "AR1" },
+    { class = "weapon_bp_cocktail", label = "Molotov Cocktail" },
+    { class = "weapon_bp_flaregun", label = "Flare Gun" },
+    { class = "weapon_bp_hmg1", label = "HMG1" },
+    { class = "weapon_bp_hopwire", label = "Hopwire" },
+    { class = "weapon_bp_iceaxe", label = "Ice Axe" },
+    { class = "weapon_bp_immolator", label = "Immolator" },
+    { class = "weapon_bp_oicw", label = "OICW" },
+    { class = "weapon_bp_rlauncher", label = "Rocket Launcher" },
+    { class = "weapon_bp_shotgun", label = "Shotgun" },
+    { class = "weapon_bp_smg2", label = "SMG2" },
+    { class = "weapon_bp_smg3", label = "SMG3" },
+    { class = "weapon_bp_sniper", label = "Sniper Rifle" },
+    { class = "weapon_hl2b_pistol_2002", label = "2002 9mm Handgun" },
+    { class = "weapon_hl2b_slam_2002", label = "2002 SLAM" },
+    { class = "weapon_hl2b_stunstick_2002", label = "2002 Stunbaton" },
+    { class = "weapon_hl2b_frag_2002", label = "2002 Hand Grenade" }
 }
 
 local ammoPool = {
@@ -79,11 +83,6 @@ local ammoPool = {
     { class = "bp_small_ammo", ammoType = "bp_small" },
     { class = "bp_sniper_ammo", ammoType = "bp_sniper" }
 }
-
-local weaponByClass = {}
-for _, entry in ipairs(weaponPool) do
-    weaponByClass[entry.class] = entry
-end
 
 local allowedKinds = {
     weapon = true,
@@ -126,22 +125,6 @@ local managedModelOverrides = {
     bp_rocket_ammo = "models/items/ml_missile.mdl"
 }
 
-local function copyArray(values)
-    local copied = {}
-    for index, value in ipairs(values) do
-        copied[index] = value
-    end
-    return copied
-end
-
-local function shuffle(values)
-    for index = #values, 2, -1 do
-        local swapIndex = math.random(index)
-        values[index], values[swapIndex] = values[swapIndex], values[index]
-    end
-    return values
-end
-
 local function vectorToTable(position)
     return {
         x = math.Round(position.x, 3),
@@ -164,9 +147,8 @@ local function sanitizeYaw(value)
     return math.NormalizeAngle(tonumber(value) or 0)
 end
 
-local function sanitizeWeaponClass(value)
-    if value == "random" then return "random" end
-    if weaponByClass[value] then return value end
+local function sanitizeWeaponClass()
+    -- Every authored weapon point rolls uniformly from the full pool.
     return "random"
 end
 
@@ -338,15 +320,8 @@ end
 
 local function makeSyncPayload()
     local weapons = {
-        { class = "random", label = "Rotating / automatic coverage" }
+        { class = "random", label = "Uniform random weapon + uniform random ammo" }
     }
-
-    for _, entry in ipairs(weaponPool) do
-        weapons[#weapons + 1] = {
-            class = entry.class,
-            label = entry.label
-        }
-    end
 
     return {
         map = game.GetMap(),
@@ -355,6 +330,7 @@ local function makeSyncPayload()
         mapSpawns = collectMapSpawns(),
         weapons = weapons,
         weaponCount = #weaponPool,
+        ammoCount = #ammoPool,
         weaponRespawnDelay = weaponRespawnDelay(),
         resourceRespawnDelay = resourceRespawnDelay(),
         zombieRespawnDelay = zombieRespawnDelay(),
@@ -669,13 +645,28 @@ end
 
 local function spawnManagedEntity(className, floorPosition, angles)
     local entity = ents.Create(className)
-    if not IsValid(entity) then return nil end
+    if not IsValid(entity) then
+        state.spawnFailureWarnings = state.spawnFailureWarnings or {}
+        if CurTime() >= (state.spawnFailureWarnings[className] or 0) then
+            state.spawnFailureWarnings[className] = CurTime() + 30
+            print("[Deathmatch Beta] Could not create managed pickup class " .. tostring(className) .. ".")
+        end
+        return nil
+    end
 
     entity.DMBManagedPickup = true
     entity:SetNWBool("DMB_ManagedPickup", true)
     entity:SetPos(floorPosition + Vector(0, 0, 12))
     entity:SetAngles(angles)
     entity:Spawn()
+    if not IsValid(entity) then
+        state.spawnFailureWarnings = state.spawnFailureWarnings or {}
+        if CurTime() >= (state.spawnFailureWarnings[className] or 0) then
+            state.spawnFailureWarnings[className] = CurTime() + 30
+            print("[Deathmatch Beta] Managed pickup class removed itself during Spawn(): " .. tostring(className) .. ".")
+        end
+        return nil
+    end
     entity:Activate()
 
     local forcedModel = managedModelOverrides[className]
@@ -701,41 +692,12 @@ local function spawnManagedEntity(className, floorPosition, angles)
     return entity
 end
 
-local function chooseRandomAmmo(previousAmmoClass)
-    local choices = {}
-
-    for _, ammo in ipairs(ammoPool) do
-        if ammo.class ~= previousAmmoClass then
-            choices[#choices + 1] = ammo
-        end
-    end
-
-    if #choices == 0 then choices = ammoPool end
-    return choices[math.random(#choices)]
+local function chooseRandomWeapon()
+    return weaponPool[math.random(#weaponPool)]
 end
 
-local function resolveAmmoForWeapon(entry, previousAmmoClass)
-    if entry.melee or entry.noAmmo then
-        return chooseRandomAmmo(previousAmmoClass)
-    end
-
-    return {
-        class = entry.ammoClass,
-        ammoType = entry.ammoType
-    }
-end
-
-local function chooseRotatingWeapon(slot)
-    local choices = {}
-
-    for _, entry in ipairs(weaponPool) do
-        if entry.class ~= slot.lastWeaponClass then
-            choices[#choices + 1] = entry
-        end
-    end
-
-    if #choices == 0 then choices = weaponPool end
-    return choices[math.random(#choices)]
+local function chooseRandomAmmo()
+    return ammoPool[math.random(#ammoPool)]
 end
 
 local function getPickupLabel(entity, className)
@@ -806,7 +768,7 @@ local function scheduleAmmoComponentRespawn(slot)
 end
 
 local function spawnWeaponComponent(slot)
-    local entry = weaponByClass[slot.lastWeaponClass or ""]
+    local entry = chooseRandomWeapon()
     if not entry then
         slot.weaponRespawnAt = CurTime() + 10
         return false
@@ -827,17 +789,20 @@ local function spawnWeaponComponent(slot)
 
     slot.entities = slot.entities or {}
     slot.entities.weapon = weapon
+    slot.lastWeaponClass = entry.class
     slot.weaponRespawnAt = nil
     return true
 end
 
 local function spawnAmmoComponent(slot)
-    local className = slot.lastAmmoClass
-    local ammoType = slot.lastAmmoType
-    if not isstring(className) or className == "" or not isstring(ammoType) or ammoType == "" then
+    local ammo = chooseRandomAmmo()
+    if not ammo then
         slot.ammoRespawnAt = CurTime() + 10
         return false
     end
+
+    local className = ammo.class
+    local ammoType = ammo.ammoType
 
     local angles, _, ammoPosition = weaponSlotPositions(slot)
     local ammoEntity = spawnManagedEntity(className, ammoPosition, Angle(0, angles.y + 180, 0))
@@ -854,21 +819,15 @@ local function spawnAmmoComponent(slot)
 
     slot.entities = slot.entities or {}
     slot.entities.ammo = ammoEntity
+    slot.lastAmmoClass = className
+    slot.lastAmmoType = ammoType
     slot.ammoRespawnAt = nil
     return true
 end
 
-local function spawnWeaponSlot(slot, forcedEntry)
-    local entry = forcedEntry
-
-    if not entry then
-        if slot.weaponClass ~= "random" then
-            entry = weaponByClass[slot.weaponClass]
-        end
-        entry = entry or chooseRotatingWeapon(slot)
-    end
-
-    local ammo = resolveAmmoForWeapon(entry, slot.lastAmmoClass)
+local function spawnWeaponSlot(slot)
+    local entry = chooseRandomWeapon()
+    local ammo = chooseRandomAmmo()
     local angles = Angle(0, slot.yaw or 0, 0)
     local right = angles:Right()
     local weaponPosition = slot.position - right * PAIR_OFFSET
@@ -884,7 +843,12 @@ local function spawnWeaponSlot(slot, forcedEntry)
         slot.weaponRespawnAt = nil
         slot.ammoRespawnAt = nil
         slot.respawnAt = CurTime() + 10
-        print("[Deathmatch Beta] Authored pickup point #" .. slot.id .. " failed to spawn; retrying in 10 seconds.")
+        print(string.format(
+            "[Deathmatch Beta] Authored pickup point #%d failed to spawn %s + %s; retrying in 10 seconds.",
+            slot.id,
+            tostring(entry.class),
+            tostring(ammo.class)
+        ))
         return
     end
 
@@ -1074,9 +1038,9 @@ local function spawnZombieSlot(slot)
     slot.zombieRemaining = nil
 end
 
-local function spawnSlot(slot, forcedEntry)
+local function spawnSlot(slot)
     if slot.kind == "weapon" then
-        spawnWeaponSlot(slot, forcedEntry)
+        spawnWeaponSlot(slot)
     elseif slot.kind == "zombie" then
         spawnZombieSlot(slot)
     else
@@ -1209,37 +1173,6 @@ local function getSlotByID(slotID)
     return nil
 end
 
-local function buildInitialAssignments(weaponSlots)
-    local assigned = {}
-    local exactClasses = {}
-    local rotatingSlots = {}
-
-    for _, slot in ipairs(weaponSlots) do
-        if slot.weaponClass ~= "random" and weaponByClass[slot.weaponClass] then
-            exactClasses[slot.weaponClass] = true
-            assigned[slot.id] = weaponByClass[slot.weaponClass]
-        else
-            rotatingSlots[#rotatingSlots + 1] = slot
-        end
-    end
-
-    shuffle(rotatingSlots)
-
-    local missing = {}
-    for _, entry in ipairs(weaponPool) do
-        if not exactClasses[entry.class] then
-            missing[#missing + 1] = entry
-        end
-    end
-    shuffle(missing)
-
-    for index, slot in ipairs(rotatingSlots) do
-        assigned[slot.id] = missing[index] or weaponPool[((index - 1) % #weaponPool) + 1]
-    end
-
-    return assigned
-end
-
 function DMB.ResetManagedPickups()
     if state.rebuilding then return false end
 
@@ -1266,10 +1199,9 @@ function DMB.ResetManagedPickups()
         end
     end
 
-    local assignments = buildInitialAssignments(weaponSlots)
     for _, slot in ipairs(state.slots or {}) do
         if slot.kind ~= "zombie" then
-            spawnSlot(slot, assignments[slot.id])
+            spawnSlot(slot)
         end
     end
 
@@ -1379,7 +1311,6 @@ local function rebuildPickupSlots()
         end
     end
 
-    local assignments = buildInitialAssignments(weaponSlots)
     for _, slot in ipairs(state.slots) do
         if slot.kind == "zombie" then
             if zombieRuntimeEnabled() then
@@ -1388,7 +1319,7 @@ local function rebuildPickupSlots()
                 slot.zombieRemaining = 0.1
             end
         else
-            spawnSlot(slot, assignments[slot.id])
+            spawnSlot(slot)
         end
     end
 
@@ -1414,13 +1345,6 @@ local function rebuildPickupSlots()
         invalidPoints
     ))
 
-    if #weaponSlots < #weaponPool then
-        print(string.format(
-            "[Deathmatch Beta] Add %d more weapon points in the visual editor for simultaneous coverage of all %d weapons.",
-            #weaponPool - #weaponSlots,
-            #weaponPool
-        ))
-    end
 end
 
 local function scheduleRebuild()

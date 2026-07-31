@@ -64,6 +64,118 @@
     "model": "models/animations/zombiesoldiertorsocut.mdl",
     "valid": true
   },
+  "models/beta/weapons/v_slam.mdl": {
+    "materials": [
+      "models/weapons/beta/v_slam/new slam",
+      "models/weapons/beta/v_slam/new lense",
+      "models/weapons/beta/v_slam/new light2",
+      "models/weapons/beta/v_slam/new light1",
+      "models/weapons/beta/v_slam/retexture trigger",
+      "models/weapons/beta/v_hand/hand2",
+      "models/weapons/beta/v_hand/hand",
+      "models/weapons/beta/v_hand/finger",
+      "models/weapons/beta/v_hand/handplate",
+      "models/weapons/beta/v_hand/thumb",
+      "models/weapons/beta/v_hand/arm"
+    ],
+    "model": "models/beta/weapons/v_slam.mdl",
+    "valid": true
+  },
+  "models/beta/weapons/v_stunbaton.mdl": {
+    "materials": [
+      "models/weapons/beta/v_hand/hand2",
+      "models/weapons/beta/v_hand/hand",
+      "models/weapons/beta/v_hand/finger",
+      "models/weapons/beta/v_hand/handplate",
+      "models/weapons/beta/v_hand/thumb",
+      "models/weapons/beta/v_hand/arm",
+      "models/weapons/beta/v_hand/inner",
+      "models/weapons/beta/v_hand/joint",
+      "models/weapons/beta/v_hand/bicep",
+      "models/weapons/beta/v_stunbaton/w_shaft01a",
+      "models/weapons/beta/v_stunbaton/w_attachment01a",
+      "models/weapons/beta/v_stunbaton/w_powersource02a",
+      "models/weapons/beta/v_stunbaton/w_handguard01a",
+      "models/weapons/beta/v_stunbaton/w_grip01a",
+      "models/weapons/beta/v_stunbaton/w_powersource01a",
+      "models/weapons/beta/v_stunbaton/w_contacts01a"
+    ],
+    "model": "models/beta/weapons/v_stunbaton.mdl",
+    "valid": true
+  },
+  "models/beta/weapons/w_grenade.mdl": {
+    "materials": [
+      "models/weapons/beta/w_grenade/w_grenadebarrel",
+      "models/weapons/beta/w_grenade/w_primer",
+      "models/weapons/beta/w_grenade/w_grenadetop",
+      "models/weapons/beta/w_grenade/w_safety_lever",
+      "models/weapons/beta/w_grenade/w_grenadebottom",
+      "models/weapons/beta/w_grenade/w_pinring"
+    ],
+    "model": "models/beta/weapons/w_grenade.mdl",
+    "valid": true
+  },
+  "models/beta/weapons/w_pistol.mdl": {
+    "materials": [
+      "models/weapons/beta/w_pistol/pistol"
+    ],
+    "model": "models/beta/weapons/w_pistol.mdl",
+    "valid": true
+  },
+  "models/beta/weapons/w_slam.mdl": {
+    "materials": [
+      "models/weapons/beta/w_slam/wslamnewlight2",
+      "models/weapons/beta/w_slam/wslamnewlight1",
+      "models/weapons/beta/w_slam/wslam"
+    ],
+    "model": "models/beta/weapons/w_slam.mdl",
+    "valid": true
+  },
+  "models/beta/weapons/w_stunbaton.mdl": {
+    "materials": [
+      "models/weapons/beta/w_stunbaton/stunbaton"
+    ],
+    "model": "models/beta/weapons/w_stunbaton.mdl",
+    "valid": true
+  },
+  "models/beta_2002/weapons/v_grenade.mdl": {
+    "materials": [
+      "models/weapons/beta/v_grenade/grenadetop",
+      "models/weapons/beta/v_grenade/handle",
+      "models/weapons/beta/v_grenade/blackseal",
+      "models/weapons/beta/v_grenade/grenade body",
+      "models/weapons/beta/v_grenade/rim",
+      "models/weapons/beta/v_hand/hand2",
+      "models/weapons/beta/v_hand/hand",
+      "models/weapons/beta/v_hand/finger",
+      "models/weapons/beta/v_hand/handplate",
+      "models/weapons/beta/v_hand/thumb",
+      "models/weapons/beta/v_hand/arm",
+      "models/weapons/beta/v_hand/inner",
+      "models/weapons/beta/v_hand/joint"
+    ],
+    "model": "models/beta_2002/weapons/v_grenade.mdl",
+    "valid": true
+  },
+  "models/beta_2002/weapons/v_pistol.mdl": {
+    "materials": [
+      "models/weapons/v_hand/hand2",
+      "models/weapons/v_hand/hand",
+      "models/weapons/v_hand/finger",
+      "models/weapons/v_hand/handplate",
+      "models/weapons/v_hand/thumb",
+      "models/weapons/v_hand/arm",
+      "models/weapons/v_hand/inner",
+      "models/weapons/v_hand/bicep",
+      "models/weapons/beta/v_pistol/v_slide",
+      "models/weapons/beta/v_pistol/v_hammer",
+      "models/weapons/beta/v_pistol/v_weight",
+      "models/weapons/beta/v_pistol/v_clip",
+      "models/weapons/beta/v_pistol/v_grip2"
+    ],
+    "model": "models/beta_2002/weapons/v_pistol.mdl",
+    "valid": true
+  },
   "models/items/boxbuckshot_leak.mdl": {
     "materials": [
       "models/items_leak/buckshot"

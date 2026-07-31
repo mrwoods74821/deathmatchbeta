@@ -15,14 +15,15 @@ local editor = {
     invalidPoints = {},
     mapSpawns = {},
     weapons = {
-        { class = "random", label = "Rotating / automatic coverage" }
+        { class = "random", label = "Uniform random weapon + uniform random ammo" }
     },
     kindIndex = 1,
-    weaponIndex = 1,
+
     nextAction = 0,
     map = game.GetMap(),
     dataFile = "",
-    weaponCount = 15,
+    weaponCount = 17,
+    ammoCount = 10,
     weaponRespawnDelay = 120,
     resourceRespawnDelay = 180,
     zombieRespawnDelay = 60
@@ -33,7 +34,7 @@ function DMB.SpawnEditor.IsActive()
 end
 
 local kinds = {
-    { id = "weapon", label = "Weapon + matching ammo", color = Color(70, 210, 255) },
+    { id = "weapon", label = "Random weapon + random ammo", color = Color(70, 210, 255) },
     { id = "health", label = "Health kit", color = Color(80, 255, 110) },
     { id = "armor", label = "Armor battery", color = Color(90, 150, 255) },
     { id = "zombie", label = "Regular zombie spawn", color = Color(255, 125, 70) },
@@ -58,7 +59,7 @@ local function currentKind()
 end
 
 local function currentWeapon()
-    return editor.weapons[editor.weaponIndex] or editor.weapons[1]
+    return editor.weapons[1]
 end
 
 local function isPlayerSpawnKind(kindID)
@@ -71,7 +72,7 @@ local function getWeaponLabel(className)
             return entry.label
         end
     end
-    return className or "Rotating"
+    return className or "Uniform random"
 end
 
 local function requestSync()
@@ -148,7 +149,8 @@ net.Receive(NET_SYNC, function()
 
     editor.map = payload.map or game.GetMap()
     editor.dataFile = payload.dataFile or ""
-    editor.weaponCount = tonumber(payload.weaponCount) or 15
+    editor.weaponCount = tonumber(payload.weaponCount) or 17
+    editor.ammoCount = tonumber(payload.ammoCount) or 10
     editor.weaponRespawnDelay = tonumber(payload.weaponRespawnDelay) or 120
     editor.resourceRespawnDelay = tonumber(payload.resourceRespawnDelay) or 180
     editor.zombieRespawnDelay = tonumber(payload.zombieRespawnDelay) or 60
@@ -179,7 +181,6 @@ net.Receive(NET_SYNC, function()
         return left.id < right.id
     end)
 
-    editor.weaponIndex = math.Clamp(editor.weaponIndex, 1, math.max(#editor.weapons, 1))
 end)
 
 net.Receive(NET_NOTIFY, function()
@@ -302,14 +303,6 @@ local function cycleKind(direction)
     if editor.kindIndex < 1 then editor.kindIndex = #kinds end
 end
 
-local function cycleWeapon(direction)
-    if currentKind().id ~= "weapon" then return end
-
-    editor.weaponIndex = editor.weaponIndex + direction
-    if editor.weaponIndex > #editor.weapons then editor.weaponIndex = 1 end
-    if editor.weaponIndex < 1 then editor.weaponIndex = #editor.weapons end
-end
-
 hook.Add("PlayerBindPress", "DMB_SpawnEditorControls", function(_, bind, pressed)
     if not editor.active or not pressed then return end
 
@@ -335,15 +328,6 @@ hook.Add("PlayerBindPress", "DMB_SpawnEditorControls", function(_, bind, pressed
         return true
     end
 
-    if string.find(bind, "invnext", 1, true) then
-        cycleWeapon(1)
-        return true
-    end
-
-    if string.find(bind, "invprev", 1, true) then
-        cycleWeapon(-1)
-        return true
-    end
 end)
 
 local function markerColor(kind)
@@ -364,7 +348,7 @@ local function pointLabel(point)
     local label
 
     if point.kind == "weapon" then
-        label = string.format("#%d  WEAPON + AMMO\n%s", point.id, getWeaponLabel(point.weapon))
+        label = string.format("#%d  RANDOM WEAPON + AMMO\n%s", point.id, getWeaponLabel(point.weapon))
     elseif point.kind == "zombie" then
         label = string.format("#%d  REGULAR ZOMBIE\n%d SECOND RESPAWN", point.id, editor.zombieRespawnDelay)
     elseif point.kind == "player_spawn" then
@@ -499,9 +483,7 @@ hook.Add("PostDrawTranslucentRenderables", "DMB_SpawnEditorWorldMarkers", functi
     drawWorldLabel(preview.pos + Vector(0, 0, previewHeight), previewLabel, previewColor)
 end)
 
-local function coverageSummary()
-    local exact = {}
-    local rotating = 0
+local function pointSummary()
     local weaponPoints = 0
     local customPlayerSpawns = 0
     local zombiePoints = 0
@@ -513,18 +495,10 @@ local function coverageSummary()
             zombiePoints = zombiePoints + 1
         elseif point.kind == "weapon" then
             weaponPoints = weaponPoints + 1
-
-            if point.weapon == "random" then
-                rotating = rotating + 1
-            else
-                exact[point.weapon] = true
-            end
         end
     end
 
-    local exactCount = table.Count(exact)
-    local coverage = math.min(editor.weaponCount, exactCount + rotating)
-    return weaponPoints, coverage, rotating, customPlayerSpawns, zombiePoints
+    return weaponPoints, customPlayerSpawns, zombiePoints
 end
 
 hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
@@ -532,7 +506,7 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
 
     local kind = currentKind()
     local weapon = currentWeapon()
-    local weaponPoints, coverage, rotating, customPlayerSpawns, zombiePoints = coverageSummary()
+    local weaponPoints, customPlayerSpawns, zombiePoints = pointSummary()
     local invalidCount = table.Count(editor.invalidPoints or {})
     local width = 500
     local x = 24
@@ -540,7 +514,7 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
     local lineHeight = 22
 
     draw.RoundedBox(8, x, y, width, 368, Color(7, 10, 14, 225))
-    draw.SimpleText("DEATHMATCH BETA — VISUAL SPAWN EDITOR", "DermaLarge", x + 16, y + 12, Color(90, 220, 255), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+    draw.SimpleText("VISUAL SPAWN EDITOR", "DermaLarge", x + 16, y + 12, Color(90, 220, 255), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText("Map: " .. tostring(editor.map), "DermaDefaultBold", x + 16, y + 48, color_white, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText("Type: " .. kind.label, "DermaDefaultBold", x + 16, y + 48 + lineHeight, kind.color, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
 
@@ -554,7 +528,7 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
     end
 
     draw.SimpleText("Selection: " .. selectionText, "DermaDefaultBold", x + 16, y + 48 + lineHeight * 2, Color(255, 220, 100), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
-    draw.SimpleText(string.format("Weapon coverage: %d/%d  |  points: %d  |  rotating: %d", coverage, editor.weaponCount, weaponPoints, rotating), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 3, coverage >= editor.weaponCount and Color(90, 255, 120) or Color(255, 140, 90), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+    draw.SimpleText(string.format("Uniform pools: %d weapons  |  %d ammo  |  points: %d", editor.weaponCount, editor.ammoCount, weaponPoints), "DermaDefaultBold", x + 16, y + 48 + lineHeight * 3, Color(90, 255, 120), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     draw.SimpleText(string.format(
         "Spawns: Custom %d  |  Native %d",
         customPlayerSpawns,
@@ -567,8 +541,7 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
         "LMB  Place point at the aimed floor",
         "RMB  Remove the aimed point",
         "R  Cycle pickup and spawn point types",
-        "Mouse wheel  Cycle exact weapon or Rotating",
-        "E  Apply current type/weapon/yaw to aimed point",
+        "E  Apply current type/yaw to aimed point",
         "F6 or dmb_spawn_editor  Exit editor"
     }
 
@@ -576,7 +549,4 @@ hook.Add("HUDPaint", "DMB_SpawnEditorHUD", function()
         draw.SimpleText(line, "DermaDefaultBold", x + 16, y + 236 + (index - 1) * 18, color_white, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
     end
 
-    if coverage < editor.weaponCount then
-        draw.SimpleText(string.format("Add/configure %d more weapon point(s) for full simultaneous coverage.", editor.weaponCount - coverage), "DermaDefaultBold", x + 16, y + 364, Color(255, 100, 90), TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
-    end
 end)

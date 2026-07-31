@@ -111,7 +111,7 @@ local function configureList(list)
     list:SetHeaderHeight(22)
 
     list:AddColumn("PLAYER"):SetFixedWidth(146)
-    list:AddColumn("ROLE"):SetFixedWidth(88)
+    list:AddColumn("CLASS"):SetFixedWidth(88)
     list:AddColumn("STATUS"):SetFixedWidth(74)
     list:AddColumn("K"):SetFixedWidth(28)
     list:AddColumn("D"):SetFixedWidth(28)

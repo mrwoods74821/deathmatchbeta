@@ -1,0 +1,2 @@
+# Preserve Valve material files exactly as distributed by their source addons.
+*.vmt binary

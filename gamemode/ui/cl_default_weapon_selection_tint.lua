@@ -13,7 +13,11 @@ local tintedWeaponClasses = {
     weapon_bp_shotgun = true,
     weapon_bp_smg2 = true,
     weapon_bp_smg3 = true,
-    weapon_bp_sniper = true
+    weapon_bp_sniper = true,
+    weapon_hl2b_pistol_2002 = true,
+    weapon_hl2b_slam_2002 = true,
+    weapon_hl2b_stunstick_2002 = true,
+    weapon_hl2b_frag_2002 = true
 }
 
 -- Clean up the removed custom selector after a clientside Lua reload.

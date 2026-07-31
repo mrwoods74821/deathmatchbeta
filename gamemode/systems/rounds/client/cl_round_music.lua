@@ -13,7 +13,7 @@ local TRACK_END_TOLERANCE = 0.08
 local LOAD_RETRY_DELAY = 1
 
 local tracks = {
-    { file = "HL2_song3.mp3", duration = 61.946667 },
+    { file = "hl2_song3.mp3", duration = 61.946667 },
     { file = "hl2_song14.mp3", duration = 262.306667 },
     { file = "hl2_song15.mp3", duration = 85.681633 },
     { file = "hl2_song16.mp3", duration = 175.496417 },
@@ -30,8 +30,8 @@ local tracks = {
 }
 
 local victoryTracks = {
-    [TEAM_COMBINE] = "CombineWin.mp3",
-    [TEAM_RESISTANCE] = "ResistanceWin.mp3"
+    [TEAM_COMBINE] = "combinewin.mp3",
+    [TEAM_RESISTANCE] = "resistancewin.mp3"
 }
 
 DMB.RoundMusic.Tracks = tracks

@@ -35,8 +35,8 @@ DMB.ClassData = {
         models = { "models/player/thefunnymann/gritty/gasmask_pm.mdl" },
         skin = 0,
         armor = 0,
-        weapons = { "weapon_bp_smg2", "weapon_bp_cocktail" },
-        ammo = { bp_medium = 90, bp_molotov = 2 }
+        weapons = { "weapon_bp_smg2", "weapon_hl2b_pistol_2002", "weapon_bp_cocktail" },
+        ammo = { bp_medium = 90, bp_molotov = 2, Pistol = 36 }
     },
     refugee = {
         name = "Refugee",
@@ -44,8 +44,8 @@ DMB.ClassData = {
         models = { "models/player/thefunnymann/gritty/gasmask_pm.mdl" },
         skin = 1,
         armor = 0,
-        weapons = { "weapon_bp_smg3", "weapon_bp_cocktail" },
-        ammo = { bp_small = 120, bp_molotov = 2 }
+        weapons = { "weapon_bp_smg3", "weapon_hl2b_pistol_2002", "weapon_bp_cocktail" },
+        ammo = { bp_small = 120, bp_molotov = 2, Pistol = 36 }
     },
     conscript = {
         name = "Conscript",
@@ -69,8 +69,8 @@ DMB.ClassData = {
         },
         skin = 0,
         armor = 50,
-        weapons = { "weapon_bp_ar1" },
-        ammo = { bp_medium = 75 }
+        weapons = { "weapon_bp_ar1", "weapon_hl2b_slam_2002" },
+        ammo = { bp_medium = 75, SLAM = 3 }
     },
     metropolice = {
         name = "Metropolice",
@@ -78,8 +78,8 @@ DMB.ClassData = {
         models = { "models/player/ff37tc_police.mdl" },
         skin = 0,
         armor = 65,
-        weapons = { "weapon_bp_smg3" },
-        ammo = { bp_small = 120 }
+        weapons = { "weapon_bp_smg3", "weapon_hl2b_pistol_2002", "weapon_hl2b_stunstick_2002" },
+        ammo = { bp_small = 120, Pistol = 36 }
     },
     infantry = {
         name = "Infantry",
@@ -87,8 +87,8 @@ DMB.ClassData = {
         models = { "models/player/combine_soldier_hydra_pm.mdl" },
         skin = 0,
         armor = 75,
-        weapons = { "weapon_bp_oicw" },
-        ammo = { bp_medium = 90 }
+        weapons = { "weapon_bp_oicw", "weapon_hl2b_frag_2002" },
+        ammo = { bp_medium = 90, Grenade = 3 }
     },
     breacher = {
         name = "Breacher",
@@ -96,8 +96,8 @@ DMB.ClassData = {
         models = { "models/player/combine_soldier_hydra_pm.mdl" },
         skin = 1,
         armor = 75,
-        weapons = { "weapon_bp_shotgun" },
-        ammo = { bp_shotgun = 24 }
+        weapons = { "weapon_bp_shotgun", "weapon_hl2b_frag_2002" },
+        ammo = { bp_shotgun = 24, Grenade = 3 }
     }
 }
 
@@ -114,6 +114,10 @@ function GM:CreateTeams()
     team.SetUp(TEAM_RESISTANCE, DMB.TeamData[TEAM_RESISTANCE].name, DMB.TeamData[TEAM_RESISTANCE].color, true)
     team.SetUp(TEAM_COMBINE, DMB.TeamData[TEAM_COMBINE].name, DMB.TeamData[TEAM_COMBINE].color, true)
 end
+
+-- The base gamemode applies DSP preset 35 here, which is the default
+-- high-pitched ringing effect for explosive damage.
+function GM:OnDamagedByExplosion() end
 
 function DMB.IsPlayerSpawnProtected(ply)
     if not IsValid(ply) or not ply:IsPlayer() then return false end

@@ -28,7 +28,8 @@ local function setPlayerRoundFrozen(ply, frozen)
     if DMB.RefreshPlayerFreeze then
         DMB.RefreshPlayerFreeze(ply)
     elseif ply:Alive() then
-        ply:Freeze(ply.DMBRoundFrozen)
+        ply:Freeze(false)
+        ply:SetMoveType(ply.DMBRoundFrozen and MOVETYPE_NONE or MOVETYPE_WALK)
     end
 end
 

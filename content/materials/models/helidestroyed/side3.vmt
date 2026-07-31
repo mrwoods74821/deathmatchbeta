@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+	$basetexture "models/attack_helicopter/side3"
+
+	$detail "detail/detailash001a"
+	$detailscale 1
+}

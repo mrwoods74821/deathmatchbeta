@@ -1,0 +1,667 @@
+[
+  {
+    "path": "materials/hl2b/weapons/grenade.vmt",
+    "bytes": 143,
+    "sha256": "f523f2d0424680df9b92671b9f942010199a56e9026e56a48a94cd0b514246a7"
+  },
+  {
+    "path": "materials/hl2b/weapons/grenade.vtf",
+    "bytes": 11104,
+    "sha256": "5cd5d7cf27754896a9c55260e39c4581baf50a7193737c7e9e5223753a2a81e2"
+  },
+  {
+    "path": "materials/hl2b/weapons/pistol.vmt",
+    "bytes": 142,
+    "sha256": "b665b574805afbbd1f11fb293b64a444b828ffe5c24a9d86b85c73b45a88a378"
+  },
+  {
+    "path": "materials/hl2b/weapons/pistol.vtf",
+    "bytes": 11104,
+    "sha256": "1d9cb28d6dc0d66658a75fd0e47ad5a1a1f3c7b3e54e661f5d554a0231403402"
+  },
+  {
+    "path": "materials/hl2b/weapons/rpg.vmt",
+    "bytes": 139,
+    "sha256": "e9e45c696fe8c8fe019afa6fd91624ccb1b9a39e270a307814b201a5d8670215"
+  },
+  {
+    "path": "materials/hl2b/weapons/rpg.vtf",
+    "bytes": 11104,
+    "sha256": "bab2d46c51b01ef986b868d2693ca9d09a2ab0b16ef0309b0c52d28aed095ac7"
+  },
+  {
+    "path": "materials/hl2b/weapons/slam.vmt",
+    "bytes": 140,
+    "sha256": "15e9a56948c747270a70ff35b6570b12bb7fe0e7c1c330ec42a40ef16088c758"
+  },
+  {
+    "path": "materials/hl2b/weapons/slam.vtf",
+    "bytes": 11104,
+    "sha256": "a79919ec0b00d560986a727cce9bb621290b3ebfd0dea2cf9dbb93376c9ec894"
+  },
+  {
+    "path": "materials/hl2b/weapons/stunbaton.vmt",
+    "bytes": 145,
+    "sha256": "a3c81b5f75386ae7303556ba4582647a6a7ad50b36748b470434003e15aa2a49"
+  },
+  {
+    "path": "materials/hl2b/weapons/stunbaton.vtf",
+    "bytes": 11104,
+    "sha256": "4a170be18427cc71741ba80e24c46072ddf3f75d5ca28872bcd016efccf0330d"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/black seal_normal.vtf",
+    "bytes": 11128,
+    "sha256": "9da9962f31534c1d4fe1698652a93a57faab51e170cec9fcde4431b48888a396"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/blackseal.vmt",
+    "bytes": 263,
+    "sha256": "a868d6bd78dcc5b9a5ace240172a69d3ec4ac0cf1eefdc278976c09ecbbb648b"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/blackseal.vtf",
+    "bytes": 2936,
+    "sha256": "e97b490e88bc0f622bddd41f2e444e5592796fa548f468b751076b1724b084eb"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/grenade body.vmt",
+    "bytes": 145,
+    "sha256": "01186039412eea9d015054b369b5a289b85f7d30816efb031de92e1c7ffd22b8"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/grenade body.vtf",
+    "bytes": 349744,
+    "sha256": "7151d9712089f7800f5070a1416388fc4e78e379105519a61459db0f78be8148"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/grenadetop.vmt",
+    "bytes": 238,
+    "sha256": "a4538d6ddbe5fa56053a6d4b6b207c3b7a6cf4589d523c28904a790870b5b782"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/grenadetop.vtf",
+    "bytes": 174968,
+    "sha256": "4bb08147cb11a8bb06c4db975ffdb39734a0bf9756238027117a31fd3e93e479"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/handle.vmt",
+    "bytes": 289,
+    "sha256": "56c33781e0936cd6eab502174f4b017fe9908d9e46f7ff13147026ce182ddcfd"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/handle.vtf",
+    "bytes": 87528,
+    "sha256": "f64194ee9ce3c394e15780e3d02f81bf5bc264271e23bd0443dc3a316e9e006c"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/handle_normal.vtf",
+    "bytes": 174928,
+    "sha256": "d58da4e3dc9b5b97779ffcb9fef976b6d045d387c694f4c45aef37926a1722a1"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/rim.vmt",
+    "bytes": 229,
+    "sha256": "f219803f7c02379f0bd89786b960a6bd3e4ce24f4fdb9faab31a2c4e3271fcc4"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_grenade/rim.vtf",
+    "bytes": 43816,
+    "sha256": "0626c959a14a0b63d0ff626a28efd55144abf286709701a029cca7134047066e"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_hand/arm.vmt",
+    "bytes": 110,
+    "sha256": "274ed387987a44255691ef7f79acc9b2cf68d7cef8465bdf6f5cc3e7b9d63d1d"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_hand/bicep.vmt",
+    "bytes": 112,
+    "sha256": "669e3d43e0def1371b46b9fc7cc62b02ab5dd89cd1b9e83c97844c413e14705e"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_hand/finger.vmt",
+    "bytes": 113,
+    "sha256": "1c45561eb8031c3ffdc67ced1ca2498981587e8dde537141c8b8ff648a5d9401"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_hand/hand.vmt",
+    "bytes": 111,
+    "sha256": "4c323281079fb6768cfd3f08010437b06028864c3fae25f1e2141cdeac34938e"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_hand/hand2.vmt",
+    "bytes": 112,
+    "sha256": "0f1e111e8839bd57fbfdf84d2418d591b03b17d6bffdbad4a79452f90cfaf619"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_hand/handplate.vmt",
+    "bytes": 116,
+    "sha256": "b89dbcca14f777b43819db6d46ba439a3670f49d6c6986882848c4e593b5b90e"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_hand/inner.vmt",
+    "bytes": 112,
+    "sha256": "f380c70514e6bc193c36d874d1c499a682b3c3ee6003caed442fa055ab6ddfed"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_hand/joint.vmt",
+    "bytes": 112,
+    "sha256": "f94831d1cb0945a2367a6c08710e08ee484c43c7b7614f50ed7017143c432a9f"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_hand/thumb.vmt",
+    "bytes": 112,
+    "sha256": "fad86192b91b673d29a7ba90f277853ddd752511e6822d63a88814bfe80c71d2"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_clip.vmt",
+    "bytes": 120,
+    "sha256": "5a78bc2fbd244b20a1e938eacfa33a6e046eb8ecda0154cf2c4c286bb9b1651c"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_clip.vtf",
+    "bytes": 43896,
+    "sha256": "5a54bb7e848f16f034e973dfe75a94af1c73fecaa499b9a5b81ce520629ac6cf"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_grip2.vmt",
+    "bytes": 273,
+    "sha256": "199252f10f70b3ef5c214415c970c28cc1a6f5de773f8cb0eb80a2cbeeae5432"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_grip2.vtf",
+    "bytes": 174968,
+    "sha256": "28803e5b56d865a93d3f174d0a788cdea23240e2bfe86ce65a33517b395f3a92"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_grip2_normal.vtf",
+    "bytes": 349716,
+    "sha256": "d85960199a335850475eab63cbee597b580006145b192382cccca9286217c462"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_hammer.vmt",
+    "bytes": 122,
+    "sha256": "c4c8f056844b9f89ff3beee03e927e4aeeb5077648558b8ebeb4d1547c9b543d"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_hammer.vtf",
+    "bytes": 2936,
+    "sha256": "d11e484cebc9bc6b7c917c9cd161cfeaa9bd09a240d712d29436a26b0d9b1162"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_slide.vmt",
+    "bytes": 273,
+    "sha256": "0b8578d491e8c96dc078b7df0216e8790cae0dfeb2500c562c004af03d62bf89"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_slide.vtf",
+    "bytes": 87600,
+    "sha256": "2387759f0ae4f3d7e2844ffc2a7a691802dd723dc5c37ca562fb8c87fae3b3b5"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_slide_normal.vtf",
+    "bytes": 174892,
+    "sha256": "aafbd776e8eeebc057106a449fb5158b58848e8bbd474efe5d935eb1f2d5bf1d"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_weight.vmt",
+    "bytes": 330,
+    "sha256": "01afb1bbf15224c9dfeb5f8f5882926668949ba10e370499094999e346c3bd46"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_weight.vtf",
+    "bytes": 22064,
+    "sha256": "e85f0050e21ff9789ae1b61b15250240548e4a560fff869f119932fcab8d3804"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_pistol/v_weight_normal.vtf",
+    "bytes": 87572,
+    "sha256": "0c9b7b9ff28a949895f25da6165b17992c073ba0aa7f6bc0d2011234564dfde8"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_slam/new lense.vmt",
+    "bytes": 121,
+    "sha256": "315f840637a28593bd3ae29856a8c7969d531710489061bd42f78febfe5318d2"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_slam/new lense.vtf",
+    "bytes": 11088,
+    "sha256": "49b04dbb1ae2df6bfbafc84f7cb962099e0379f6c3a6726a9651522dac6ba91a"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_slam/new light1.vmt",
+    "bytes": 287,
+    "sha256": "780ae52ea925be1176adf7cdc8bef078956505a6183c037690a029aa64193d8b"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_slam/new light1.vtf",
+    "bytes": 1584,
+    "sha256": "d2530a57cc31ed034ffc90646d35f45122773e893d7ea975115ddd9b312b9595"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_slam/new light2.vmt",
+    "bytes": 287,
+    "sha256": "da819380eb6dd48968283d2c00a13e85314e1e35408924bd8c7a01704a66a712"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_slam/new light2.vtf",
+    "bytes": 1584,
+    "sha256": "4e63e0664d5627a3a2620bcf345592acb2ee03bf5b22dd5d41469b90ae682c38"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_slam/new slam.vmt",
+    "bytes": 120,
+    "sha256": "c51db25fb2a9810e1fb1301bfc062d0a5950ef063a7f329b44d2c9648cdac4d3"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_slam/new slam.vtf",
+    "bytes": 87528,
+    "sha256": "d3f89296b9cfec7e13eeb9e29c5586483e41bbcaadabd27910b3b99c70042527"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_slam/retexture trigger.vmt",
+    "bytes": 129,
+    "sha256": "f46dc14c257fd54bec82ea5df19b808a288d4e5014456f72be2bc1654aeb35c4"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_slam/retexture trigger.vtf",
+    "bytes": 43896,
+    "sha256": "2cf770ce2df504fd6b12936c2c9d39946b32c318f5287c1f272fa5223e4aeff7"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_attachment01a.vmt",
+    "bytes": 132,
+    "sha256": "6d825c7b2d0d11d1a5ad426b3c5969b25a7366f190092e354bffbc5a6789e5fb"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_attachment01a.vtf",
+    "bytes": 2856,
+    "sha256": "8ce643577575e918cc0fae7affd5407c16940eed171812d5a6646c4b31231f66"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_contacts01a.vmt",
+    "bytes": 130,
+    "sha256": "fe82c8b89bfb9a4eb1861bdeb6758f05561503b8431b47cc548fd7f64c89db3a"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_contacts01a.vtf",
+    "bytes": 5680,
+    "sha256": "b63d8c9af4e413d202256b08bae7d81ba3e69cac4f7f192a974464baa4ffd9ba"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_grip01a.vmt",
+    "bytes": 126,
+    "sha256": "bd83a8194ae2b5858a63475da7760414bb45d0592127cc73ee825b4653f7b03c"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_grip01a.vtf",
+    "bytes": 11088,
+    "sha256": "7c7c8b7d2951fe01716aecc1e3fab874a128f86160150a21ce17fe29706400b1"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_handguard01a.vmt",
+    "bytes": 131,
+    "sha256": "f3b93c4c38c856e5c089d623326ea7a3472a400d431cad35ef72edc221ff67a0"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_handguard01a.vtf",
+    "bytes": 5680,
+    "sha256": "5475fd74c61dec7541d853b30b75305fd28a5038ed984217d75c0a962d68dbd4"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_powersource01a.vmt",
+    "bytes": 133,
+    "sha256": "2633fb50d2f01bd27af3afe6325c96483dbf52a377df3dd592457ebd35909e88"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_powersource01a.vtf",
+    "bytes": 5616,
+    "sha256": "c85e5ba54bba0e17684a15a381284a8d92dfe303e623a0ed99d791958679d7d4"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_powersource02a.vmt",
+    "bytes": 133,
+    "sha256": "22d16191e6635cccd926204bcf9ebc39826f908850f63a23b61eddb6bd1a322f"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_powersource02a.vtf",
+    "bytes": 2856,
+    "sha256": "90375bdfa2a555b649aab72fee21f079abfc409eb11a67ba32de2bf03b4e8713"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_shaft01a.vmt",
+    "bytes": 127,
+    "sha256": "28e0bd865ce3287212e6fdb3eec7a98687f6dd4d9771dd74852651f9ee0fe8ce"
+  },
+  {
+    "path": "materials/models/weapons/beta/v_stunbaton/w_shaft01a.vtf",
+    "bytes": 11128,
+    "sha256": "e3a27cd0dbe7a2ef170d396997522f6b078ba52413199a78f760df733ecbf6f2"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_grenadebarrel.vmt",
+    "bytes": 130,
+    "sha256": "578e795d831c622bd444808155dd5a0c2435b3c80d84e9e7933fc503dac13ad2"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_grenadebarrel.vtf",
+    "bytes": 2936,
+    "sha256": "191d6b311a145addce325067193028a325665c2f724cc69c9e90f5cfd4d7f62c"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_grenadebottom.vmt",
+    "bytes": 130,
+    "sha256": "198fdf71ec31a307d1957e49df058b1b107d00848119bd487936475d5bc60fdf"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_grenadebottom.vtf",
+    "bytes": 888,
+    "sha256": "b4004fe2e6dcdbaad1a0c8128b9a9fdc82719d0254d8a324ea5d13d431bbabc1"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_grenadetop.vmt",
+    "bytes": 127,
+    "sha256": "ee76fee7d8a7ba781bc0217d30429b70287f09c5beb5a09cf379b2ca0bd97923"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_grenadetop.vtf",
+    "bytes": 888,
+    "sha256": "7cf892eb574e1d697bec9ff9b6dc43306a567a93f673c6da50f6d87dd445ef55"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_pinring.vmt",
+    "bytes": 124,
+    "sha256": "194fc452c3dc40cfca434fe39c02220651bf5f3270844439c16f2217f9dc82cc"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_pinring.vtf",
+    "bytes": 888,
+    "sha256": "39bd572a8dd03a0ccdaae7a648a2804cc209a6795ce61159c1f159fe5aca459f"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_primer.vmt",
+    "bytes": 123,
+    "sha256": "f94b294ab7890654b57a7f58b5626c15abcc3909bafa56a1011edc68f85f8ccf"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_primer.vtf",
+    "bytes": 888,
+    "sha256": "ef8196203c6e98f97d04425a251542af2aa922477cdab2763edc027ff97990d8"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_safety_lever.vmt",
+    "bytes": 129,
+    "sha256": "25683bb9d88184537a80ac4d1d419656468cf870cd354f9f5bb2ccb227137966"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_grenade/w_safety_lever.vtf",
+    "bytes": 888,
+    "sha256": "b7b54ac03e15169df73fb3087f883828a7edcf5841874309f77fad46aee2c67f"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_pistol/pistol.vmt",
+    "bytes": 120,
+    "sha256": "b0b568ae3a3bdb475a96e008b949f7fe5b34b5d308ae4ddc0b20c2e332e29ca3"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_pistol/pistol.vtf",
+    "bytes": 43896,
+    "sha256": "c3a24c431e062394061aeb59690fc46e2e08f720db94c4c1ee924768c72d18e7"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_slam/wslam.vmt",
+    "bytes": 117,
+    "sha256": "f0d00307a35f43105d0e53fb70819998453b7d040ade3ba126b652d61acf3f4b"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_slam/wslam.vtf",
+    "bytes": 21992,
+    "sha256": "e92077d49b01d551d8fafdf497287f2cecd1426c16928d65d7e0217a49d2e67e"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_slam/wslamnewlight1.vmt",
+    "bytes": 291,
+    "sha256": "385fa6ab481fe2f1c5aa28a57a970c41e56aac6158b204d439d8627ccc37ef43"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_slam/wslamnewlight1.vtf",
+    "bytes": 1584,
+    "sha256": "8ad8beb37c08e1e626218a8409fa8764d75a316f9eac04e5c9371985f47dcac9"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_slam/wslamnewlight2.vmt",
+    "bytes": 291,
+    "sha256": "a7bfd0be92e25dfc0cb802d61fbebf0855fd0c6f15e523ff3493a3f3fe8047ae"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_slam/wslamnewlight2.vtf",
+    "bytes": 1584,
+    "sha256": "f3856319589a7ae2eb1b929a4bd1d53068ffc371e0612af5a25afbbefb543735"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_stunbaton/stunbaton.vmt",
+    "bytes": 126,
+    "sha256": "19a968676e524567bb42aa9e5e6e7185cc0db7f5ec923ac3235b9c2779b047ef"
+  },
+  {
+    "path": "materials/models/weapons/beta/w_stunbaton/stunbaton.vtf",
+    "bytes": 21992,
+    "sha256": "508cee523e3867cf0de172ad0f6bd4e07ec573f3691b048d01d06a2593998219"
+  },
+  {
+    "path": "models/beta/weapons/v_slam.dx80.vtx",
+    "bytes": 32371,
+    "sha256": "3b9eeab2ab30c345971ea2837967a30266e61a5266769efd28da861685845bed"
+  },
+  {
+    "path": "models/beta/weapons/v_slam.dx90.vtx",
+    "bytes": 32052,
+    "sha256": "cfc257bb2454f31614f375f7ef11d185846f6279d0f1be4babe2639a72f3ee64"
+  },
+  {
+    "path": "models/beta/weapons/v_slam.mdl",
+    "bytes": 122416,
+    "sha256": "3335ca0895b86c4f9d565c3a61f1d1eed3148b5ac3229cef245b86d142e4e675"
+  },
+  {
+    "path": "models/beta/weapons/v_slam.vvd",
+    "bytes": 129408,
+    "sha256": "1ec1c39a060392a8128e2e6ea0034f0ff86f70ad7686ebf25c380d4670a3b02c"
+  },
+  {
+    "path": "models/beta/weapons/v_stunbaton.dx80.vtx",
+    "bytes": 27208,
+    "sha256": "fbd7efbcc79960121189a0eacb95b3a908bc835498a0218e6a6d3fd2a44cdf61"
+  },
+  {
+    "path": "models/beta/weapons/v_stunbaton.dx90.vtx",
+    "bytes": 27208,
+    "sha256": "6665662bef69b9ecd1645e8b51172fd16189ae02ba8b5db233bd995ef3243056"
+  },
+  {
+    "path": "models/beta/weapons/v_stunbaton.mdl",
+    "bytes": 22140,
+    "sha256": "18643497167352d22ff3c5e031694c336cfa0243cd1968d3392018be078f7d4c"
+  },
+  {
+    "path": "models/beta/weapons/v_stunbaton.vvd",
+    "bytes": 111808,
+    "sha256": "3022a42ce2112b9d8a2e80cb5ff96f365386f4efbf95210f75742bf05d368b32"
+  },
+  {
+    "path": "models/beta/weapons/w_grenade.dx80.vtx",
+    "bytes": 3777,
+    "sha256": "6f9d8da9283ac58d275251c43bfd0535c137dcbc5e3440ea789a610f6673cf1b"
+  },
+  {
+    "path": "models/beta/weapons/w_grenade.dx90.vtx",
+    "bytes": 3777,
+    "sha256": "3d40af5ab53e503765217d4aa93d832dedb551f1972fe2d5fde135170eeeabbe"
+  },
+  {
+    "path": "models/beta/weapons/w_grenade.mdl",
+    "bytes": 3688,
+    "sha256": "af6ac39bb52d5d5ee8c9158f90b3f827fdb97cb157adf6a946c91dfc7b7d50d5"
+  },
+  {
+    "path": "models/beta/weapons/w_grenade.vvd",
+    "bytes": 15872,
+    "sha256": "6021e382864d5365d79f568059c00fc2c861355379667204c162710b45834033"
+  },
+  {
+    "path": "models/beta/weapons/w_pistol.dx80.vtx",
+    "bytes": 5013,
+    "sha256": "252d883facc7bd54a9120e76a46a22792d8aa3c183492af75de86063138fbddf"
+  },
+  {
+    "path": "models/beta/weapons/w_pistol.dx90.vtx",
+    "bytes": 5013,
+    "sha256": "843ebde1edee3fec14d9bfac91df216a7290f03794e7a9c4b4dbcd89d601c8d1"
+  },
+  {
+    "path": "models/beta/weapons/w_pistol.mdl",
+    "bytes": 3180,
+    "sha256": "98b3fd2920336f4712a960aa443bfc0f851bbac67a5cce175f57d29af1cc2d62"
+  },
+  {
+    "path": "models/beta/weapons/w_pistol.vvd",
+    "bytes": 23360,
+    "sha256": "7a3e789fe3dd49dcb4290968499cb0abcd60e7a85fe9bdd78520b1e34eeee632"
+  },
+  {
+    "path": "models/beta/weapons/w_slam.dx80.vtx",
+    "bytes": 6471,
+    "sha256": "ec6f2984264c32078167108856ea1b7eb2ff83bc815fb6312cfe5dc73abf1bf3"
+  },
+  {
+    "path": "models/beta/weapons/w_slam.dx90.vtx",
+    "bytes": 6471,
+    "sha256": "822f4a38cf696ec71cf1a71ecdcc865ac18e76f2cbf21a9753af0bb88dcc00e8"
+  },
+  {
+    "path": "models/beta/weapons/w_slam.mdl",
+    "bytes": 3132,
+    "sha256": "d8aad243eb5ebab4fd1421035127ed5128d09b7bde14b57e0446566d097803c0"
+  },
+  {
+    "path": "models/beta/weapons/w_slam.vvd",
+    "bytes": 28480,
+    "sha256": "572434e358cc69199cc14ac481df649ccb7cf41798224f619a657782de13382c"
+  },
+  {
+    "path": "models/beta/weapons/w_stunbaton.dx80.vtx",
+    "bytes": 3096,
+    "sha256": "cd53731fd42da1dc32a264480a0fd9d7c040a754c08231670f759a0db6634e79"
+  },
+  {
+    "path": "models/beta/weapons/w_stunbaton.dx90.vtx",
+    "bytes": 3096,
+    "sha256": "78a9c36ff327359346b9941aa7274b8178cd80d749b66551dc0ed6000f629862"
+  },
+  {
+    "path": "models/beta/weapons/w_stunbaton.mdl",
+    "bytes": 2940,
+    "sha256": "68265779a09e1ee7bad9fb8cb19a5204a5a598680bb6db74986dbac95f21fe9d"
+  },
+  {
+    "path": "models/beta/weapons/w_stunbaton.vvd",
+    "bytes": 12288,
+    "sha256": "8790b966419d5196113d264375371925ef298b7b8a6363dc59f40f166e17a9f5"
+  },
+  {
+    "path": "models/beta_2002/weapons/v_grenade.dx80.vtx",
+    "bytes": 28188,
+    "sha256": "965696d9190fff9f89b965c50e5c31f9d1dbb5ce7642c148f4c36df7b4ec2184"
+  },
+  {
+    "path": "models/beta_2002/weapons/v_grenade.dx90.vtx",
+    "bytes": 28188,
+    "sha256": "339acc483b6b7d0837442353e19639a70cdd68a4166156f792574f4d4db59351"
+  },
+  {
+    "path": "models/beta_2002/weapons/v_grenade.mdl",
+    "bytes": 31564,
+    "sha256": "fed6ec3133f59ecd40383955a796e1b710925945ca86477591b050a3aa227d4a"
+  },
+  {
+    "path": "models/beta_2002/weapons/v_grenade.vvd",
+    "bytes": 98944,
+    "sha256": "0a4811f4324eae92b780c3c1aa2ef6a02d2b1b9accf4f2299059079d991f9474"
+  },
+  {
+    "path": "models/beta_2002/weapons/v_pistol.dx80.vtx",
+    "bytes": 36193,
+    "sha256": "b1c1d0526ac35fb7c1f12ada5681c8aef1465ae9184b79be6b9b282517ce5e9b"
+  },
+  {
+    "path": "models/beta_2002/weapons/v_pistol.dx90.vtx",
+    "bytes": 36193,
+    "sha256": "c8296f491b609d8b3d1a0cb5465c24fed93c88c63bba9d3b6470f94407b796b4"
+  },
+  {
+    "path": "models/beta_2002/weapons/v_pistol.mdl",
+    "bytes": 54320,
+    "sha256": "bb7d48dfd9c0c509a0dbc65ac2bf9660cae181cc0f4068d387467c33faae8cfd"
+  },
+  {
+    "path": "models/beta_2002/weapons/v_pistol.vvd",
+    "bytes": 144128,
+    "sha256": "7ac5412bcfbe327f9a0dd1eb2314b8fe46c32111eb3e1726f7b7c82014b37f1c"
+  },
+  {
+    "path": "sound/2002/weapons/pistol/pistol_fire2.wav",
+    "bytes": 213998,
+    "sha256": "90f5360ac5231766c7ec81d3234fcb08fb8a1c503daa633616d5c84acc554dab"
+  },
+  {
+    "path": "sound/weapons/beta/pistol/pistol_reload1.wav",
+    "bytes": 7922,
+    "sha256": "0186ed7a39a543b9842f2ce72dd00f6494c7e716d29822eba9d0fbeafaab3ce0"
+  },
+  {
+    "path": "sound/weapons/beta/slam/detonator_button.wav",
+    "bytes": 4410,
+    "sha256": "34630787cbe520353d6063a8353b54d99927d9f153519cbcc470027d3331acae"
+  },
+  {
+    "path": "sound/weapons/beta/slam/mine_deploy.wav",
+    "bytes": 5944,
+    "sha256": "7132734ae64e4a2981cf51d7eede54d778adbb84e7caf3b8e3f4bb26f131679c"
+  },
+  {
+    "path": "sound/weapons/beta/slam/throw.wav",
+    "bytes": 2570,
+    "sha256": "3999c6653ea4f81c51555f60d94e7d18bfbdea6551bce63e085624098dc2f48c"
+  },
+  {
+    "path": "sound/weapons/beta/stunstick/stunstick_fleshhit1.wav",
+    "bytes": 24720,
+    "sha256": "8b874e9229cd1745c794ba4d779db1ce9c201a055b96c77bedce2c1d58010d66"
+  },
+  {
+    "path": "sound/weapons/beta/stunstick/stunstick_fleshhit2.wav",
+    "bytes": 32914,
+    "sha256": "19bb77d41011168756bc15982fdc29c9acb43d841465dba8eef973e904f318d1"
+  },
+  {
+    "path": "sound/weapons/beta/stunstick/stunstick_impact1.wav",
+    "bytes": 32914,
+    "sha256": "4db8e04b40791c7b4769acca6cbdd0d8d4d767309ed8629ac8d5f10e9f684774"
+  },
+  {
+    "path": "sound/weapons/beta/stunstick/stunstick_impact2.wav",
+    "bytes": 24720,
+    "sha256": "33dbd153d7f44e1824ae15dfcc36d932c045d3a6eb9d87e3bf70c77a99f408c8"
+  },
+  {
+    "path": "sound/weapons/beta/stunstick/stunstick_swing1.wav",
+    "bytes": 18802,
+    "sha256": "69d7b33cd40cd20b2247edf7fc4fd57533b80f1861c2c5582b084c46ab09b293"
+  },
+  {
+    "path": "sound/weapons/beta/stunstick/stunstick_swing2.wav",
+    "bytes": 20946,
+    "sha256": "e1bc5719fff0b1f2285a4b4bc39b3a1c16cc9d166c00fb0bf111cadc77937894"
+  }
+]

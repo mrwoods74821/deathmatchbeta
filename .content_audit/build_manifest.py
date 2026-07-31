@@ -69,6 +69,37 @@ for prefix in (
 ):
     mark_prefix(prefix, "user-protected regular-zombie replacement", collision_ok=True)
 
+# GMod's mounted pupil materials still use the unsupported legacy "Eyeball"
+# shader. Keep these tiny local compatibility overrides for the embedded
+# Group04C female player models.
+for rel in (
+    "materials/models/humans/female/pupil_l.vmt",
+    "materials/models/humans/female/pupil_r.vmt",
+):
+    mark(rel, "compatibility override for unsupported legacy Eyeball shader", collision_ok=True)
+
+# Workshop item 1360233031 supplies the exact crosshair sprite used by the
+# imported HL2 Beta weapon pack. Keep this local pair even when mounted content
+# exposes the same stock-path names.
+for rel in (
+    "materials/hl1/sprites/crosshairs.vmt",
+    "materials/hl1/sprites/crosshairs.vtf",
+):
+    mark(rel, "imported Half-Life SWEPs crosshair override", collision_ok=True)
+
+# These exact stock-path replacements were explicitly requested for the
+# dropship, attack helicopter, and HL2 Beta interface/sound presentation.
+requested_workshop_manifest = AUDIT / "workshop_requested_20260730_embedded_files.json"
+if requested_workshop_manifest.is_file():
+    requested_workshop_items = json.loads(requested_workshop_manifest.read_text())
+    for workshop_id, item in requested_workshop_items.items():
+        for entry in item.get("files") or []:
+            mark(
+                str(entry["path"]),
+                f"requested Workshop replacement {workshop_id}",
+                collision_ok=True,
+            )
+
 # Scan actual runtime Lua, excluding documentation and audit artifacts.
 asset_re = re.compile(
     r"(?i)(?:materials/|models/|sound/|particles/)?[A-Za-z0-9_./\\-]+\.(?:mdl|vmt|vtf|wav|mp3|ogg|pcf|png|spr)"
@@ -79,6 +110,12 @@ material_call_re = re.compile(
 
 runtime_text = ""
 for path in sorted((ROOT / "gamemode").rglob("*.lua")):
+    # This legacy catalog is intentionally absent from DMB.ModuleFiles. Treating
+    # its 80+ PCF names as live references retained unused content and made the
+    # exact-system particle audit fail before producing a manifest.
+    if path.name == "sh_beta_content_pack_particles.lua":
+        continue
+
     text = path.read_text(errors="ignore")
     runtime_text += "\n" + text
 
@@ -157,8 +194,8 @@ for rel in sorted(explicit_pcfs):
 # named exactly in active Lua, including their child-system closure.
 pcf_material_roots: list[tuple[str, bool, str]] = []
 quoted_strings = {
-    match.group(2).casefold()
-    for match in re.finditer(r'(["\'])(.*?)\1', runtime_text, re.DOTALL)
+    (match.group(1) if match.group(1) is not None else match.group(2)).casefold()
+    for match in re.finditer(r'"([^"\r\n]*)"|\'([^\'\r\n]*)\'', runtime_text)
 }
 
 sys.path.insert(0, str(AUDIT / "pydeps"))

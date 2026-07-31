@@ -1,33 +1,60 @@
 {
-  "materials/effects/brightglow_y.vmt": [
-    "registered particle/effect support material"
+  "materials/console/background01.vtf": [
+    "requested Workshop replacement 861054207"
   ],
-  "materials/effects/brightglow_y.vtf": [
-    "registered particle/effect support material"
+  "materials/detail/detailash001a.vtf": [
+    "requested Workshop replacement 3032623820"
   ],
-  "materials/effects/brightglow_y_nomodel.vmt": [
-    "registered particle/effect support material"
+  "materials/effects/muzzleflash1.vtf": [
+    "requested Workshop replacement 861054207"
   ],
-  "materials/effects/lgtning.vmt": [
-    "explicit runtime material",
-    "registered particle/effect support material"
+  "materials/effects/muzzleflash2.vtf": [
+    "requested Workshop replacement 861054207"
   ],
-  "materials/effects/muzzleflare_01.vmt": [
-    "registered particle/effect support material"
+  "materials/effects/muzzleflash3.vtf": [
+    "requested Workshop replacement 861054207"
   ],
-  "materials/effects/muzzleflare_01.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/effects/muzzlestarlarge_01.vmt": [
-    "particle material dependency of particles/vj_bms_turret.pcf",
-    "registered particle/effect support material"
-  ],
-  "materials/effects/muzzlestarlarge_01.vtf": [
-    "registered particle/effect support material",
-    "texture dependency of materials/effects/muzzlestarlarge_01.vmt"
+  "materials/effects/muzzleflash4.vtf": [
+    "requested Workshop replacement 861054207"
   ],
   "materials/gwenskin/steamgreen.png": [
     "explicit runtime material"
+  ],
+  "materials/hl1/sprites/crosshairs.vmt": [
+    "imported Half-Life SWEPs crosshair override"
+  ],
+  "materials/hl1/sprites/crosshairs.vtf": [
+    "imported Half-Life SWEPs crosshair override"
+  ],
+  "materials/hl2b/weapons/grenade.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hl2b/weapons/grenade.vtf": [
+    "texture dependency of materials/hl2b/weapons/grenade.vmt"
+  ],
+  "materials/hl2b/weapons/pistol.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hl2b/weapons/pistol.vtf": [
+    "texture dependency of materials/hl2b/weapons/pistol.vmt"
+  ],
+  "materials/hl2b/weapons/rpg.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hl2b/weapons/rpg.vtf": [
+    "texture dependency of materials/hl2b/weapons/rpg.vmt"
+  ],
+  "materials/hl2b/weapons/slam.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hl2b/weapons/slam.vtf": [
+    "texture dependency of materials/hl2b/weapons/slam.vmt"
+  ],
+  "materials/hl2b/weapons/stunbaton.vmt": [
+    "explicit runtime material"
+  ],
+  "materials/hl2b/weapons/stunbaton.vtf": [
+    "texture dependency of materials/hl2b/weapons/stunbaton.vmt"
   ],
   "materials/hud/swepicons/leak_shotgun.vmt": [
     "explicit runtime material"
@@ -101,11 +128,77 @@
   "materials/hud/swepicons/weapon_sniper.vtf": [
     "texture dependency of materials/hud/swepicons/weapon_sniper.vmt"
   ],
-  "materials/missinginformation/particle/snow_drift_mi.vmt": [
-    "particle material dependency of particles/missinginformation.pcf"
+  "materials/models/attack_helicopter/blurred_blade.vmt": [
+    "requested Workshop replacement 3032623820"
   ],
-  "materials/missinginformation/particle/snow_mi.vtf": [
-    "texture dependency of materials/missinginformation/particle/snow_drift_mi.vmt"
+  "materials/models/attack_helicopter/blurred_blade.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/exhaust.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/exhaust.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/exhaust2.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/exhaust2.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/landinggear.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/landinggear.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/missle_pylon.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/missle_pylon.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/refuel_probe.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/refuel_probe.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/rotor_post.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/rotor_post.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/rotor_post2.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/rotor_post2.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/sensor1.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/sensor1.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/side2.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/side2.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/side3.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/side3.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/w_test.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/attack_helicopter/w_test.vtf": [
+    "requested Workshop replacement 3032623820"
   ],
   "materials/models/combine_soldier/arm.vmt": [
     "GMod material for models/player/combine_soldier_hydra_pm.mdl"
@@ -307,6 +400,72 @@
   "materials/models/cpswat/sleeves_cl_normal.vtf": [
     "texture dependency of materials/models/cpswat/sleeves_cl.vmt"
   ],
+  "materials/models/dropship/backbody.vmt": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/backbody.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/backdoor.vmt": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/backdoor.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/ball.vmt": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/ball.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/dropship_env.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/guns.vmt": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/guns.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/innernose.vmt": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/innernose.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/leftjet.vmt": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/leftjet.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/mainbody.vmt": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/mainbody.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/mainbody_mask.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/nose.vmt": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/nose.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/sidebody.vmt": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/sidebody.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/sidebox.vmt": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "materials/models/dropship/sidebox.vtf": [
+    "requested Workshop replacement 2977798409"
+  ],
   "materials/models/headcrab_classic/allinonebacup2.vmt": [
     "material dependency of materials/models/zombie_fast/allinonebacup2.vmt"
   ],
@@ -318,6 +477,78 @@
   ],
   "materials/models/headcrab_classic/headcrabsheet_normal.vtf": [
     "texture dependency of materials/models/headcrab_classic/headcrabsheet.vmt"
+  ],
+  "materials/models/helidestroyed/blurred_blade.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/blurred_blade.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/exhaust.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/exhaust.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/exhaust2.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/exhaust2.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/landinggear.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/landinggear.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/missle_pylon.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/missle_pylon.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/refuel_probe.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/refuel_probe.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/rotor_post.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/rotor_post.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/rotor_post2.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/rotor_post2.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/sensor1.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/sensor1.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/side2.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/side2.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/side3.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/side3.vtf": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/w_test.vmt": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "materials/models/helidestroyed/w_test.vtf": [
+    "requested Workshop replacement 3032623820"
   ],
   "materials/models/humans/female/group04c/chau_facemap.vmt": [
     "GMod material for models/player/group04c/female_04.mdl"
@@ -354,6 +585,12 @@
   ],
   "materials/models/humans/female/group04c/naomi_facemap.vtf": [
     "texture dependency of materials/models/humans/female/group04c/naomi_facemap.vmt"
+  ],
+  "materials/models/humans/female/pupil_l.vmt": [
+    "compatibility override for unsupported legacy Eyeball shader"
+  ],
+  "materials/models/humans/female/pupil_r.vmt": [
+    "compatibility override for unsupported legacy Eyeball shader"
   ],
   "materials/models/humans/male/belt_cl.vmt": [
     "GMod material for models/player/group04c/male_01.mdl"
@@ -829,6 +1066,246 @@
   "materials/models/rtb_weapons/w_sniper/sniper4_normal.vtf": [
     "texture dependency of materials/models/rtb_weapons/w_sniper/sniper3.vmt"
   ],
+  "materials/models/weapons/beta/v_grenade/black seal_normal.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_grenade/blackseal.vmt"
+  ],
+  "materials/models/weapons/beta/v_grenade/blackseal.vmt": [
+    "GMod material for models/beta_2002/weapons/v_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/v_grenade/blackseal.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_grenade/blackseal.vmt"
+  ],
+  "materials/models/weapons/beta/v_grenade/grenade body.vmt": [
+    "GMod material for models/beta_2002/weapons/v_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/v_grenade/grenade body.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_grenade/grenade body.vmt"
+  ],
+  "materials/models/weapons/beta/v_grenade/grenadetop.vmt": [
+    "GMod material for models/beta_2002/weapons/v_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/v_grenade/grenadetop.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_grenade/grenadetop.vmt"
+  ],
+  "materials/models/weapons/beta/v_grenade/handle.vmt": [
+    "GMod material for models/beta_2002/weapons/v_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/v_grenade/handle.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_grenade/handle.vmt"
+  ],
+  "materials/models/weapons/beta/v_grenade/handle_normal.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_grenade/handle.vmt"
+  ],
+  "materials/models/weapons/beta/v_grenade/rim.vmt": [
+    "GMod material for models/beta_2002/weapons/v_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/v_grenade/rim.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_grenade/rim.vmt"
+  ],
+  "materials/models/weapons/beta/v_hand/arm.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_hand/bicep.vmt": [
+    "GMod material for models/beta/weapons/v_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/v_hand/finger.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_hand/hand.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_hand/hand2.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_hand/handplate.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_hand/inner.vmt": [
+    "GMod material for models/beta/weapons/v_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/v_hand/joint.vmt": [
+    "GMod material for models/beta/weapons/v_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/v_hand/thumb.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_clip.vmt": [
+    "GMod material for models/beta_2002/weapons/v_pistol.mdl"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_clip.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_pistol/v_clip.vmt"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_grip2.vmt": [
+    "GMod material for models/beta_2002/weapons/v_pistol.mdl"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_grip2.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_pistol/v_grip2.vmt"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_grip2_normal.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_pistol/v_grip2.vmt"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_hammer.vmt": [
+    "GMod material for models/beta_2002/weapons/v_pistol.mdl"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_hammer.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_pistol/v_hammer.vmt"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_slide.vmt": [
+    "GMod material for models/beta_2002/weapons/v_pistol.mdl"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_slide.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_pistol/v_slide.vmt"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_slide_normal.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_pistol/v_slide.vmt"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_weight.vmt": [
+    "GMod material for models/beta_2002/weapons/v_pistol.mdl"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_weight.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_pistol/v_weight.vmt"
+  ],
+  "materials/models/weapons/beta/v_pistol/v_weight_normal.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_pistol/v_weight.vmt"
+  ],
+  "materials/models/weapons/beta/v_slam/new lense.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_slam/new lense.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_slam/new lense.vmt"
+  ],
+  "materials/models/weapons/beta/v_slam/new light1.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_slam/new light1.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_slam/new light1.vmt"
+  ],
+  "materials/models/weapons/beta/v_slam/new light2.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_slam/new light2.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_slam/new light2.vmt"
+  ],
+  "materials/models/weapons/beta/v_slam/new slam.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_slam/new slam.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_slam/new slam.vmt"
+  ],
+  "materials/models/weapons/beta/v_slam/retexture trigger.vmt": [
+    "GMod material for models/beta/weapons/v_slam.mdl"
+  ],
+  "materials/models/weapons/beta/v_slam/retexture trigger.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_slam/retexture trigger.vmt"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_attachment01a.vmt": [
+    "GMod material for models/beta/weapons/v_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_attachment01a.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_stunbaton/w_attachment01a.vmt"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_contacts01a.vmt": [
+    "GMod material for models/beta/weapons/v_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_contacts01a.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_stunbaton/w_contacts01a.vmt"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_grip01a.vmt": [
+    "GMod material for models/beta/weapons/v_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_grip01a.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_stunbaton/w_grip01a.vmt"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_handguard01a.vmt": [
+    "GMod material for models/beta/weapons/v_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_handguard01a.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_stunbaton/w_handguard01a.vmt"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_powersource01a.vmt": [
+    "GMod material for models/beta/weapons/v_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_powersource01a.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_stunbaton/w_powersource01a.vmt"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_powersource02a.vmt": [
+    "GMod material for models/beta/weapons/v_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_powersource02a.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_stunbaton/w_powersource02a.vmt"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_shaft01a.vmt": [
+    "GMod material for models/beta/weapons/v_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/v_stunbaton/w_shaft01a.vtf": [
+    "texture dependency of materials/models/weapons/beta/v_stunbaton/w_shaft01a.vmt"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_grenadebarrel.vmt": [
+    "GMod material for models/beta/weapons/w_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_grenadebarrel.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_grenade/w_grenadebarrel.vmt"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_grenadebottom.vmt": [
+    "GMod material for models/beta/weapons/w_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_grenadebottom.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_grenade/w_grenadebottom.vmt"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_grenadetop.vmt": [
+    "GMod material for models/beta/weapons/w_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_grenadetop.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_grenade/w_grenadetop.vmt"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_pinring.vmt": [
+    "GMod material for models/beta/weapons/w_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_pinring.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_grenade/w_pinring.vmt"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_primer.vmt": [
+    "GMod material for models/beta/weapons/w_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_primer.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_grenade/w_primer.vmt"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_safety_lever.vmt": [
+    "GMod material for models/beta/weapons/w_grenade.mdl"
+  ],
+  "materials/models/weapons/beta/w_grenade/w_safety_lever.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_grenade/w_safety_lever.vmt"
+  ],
+  "materials/models/weapons/beta/w_pistol/pistol.vmt": [
+    "GMod material for models/beta/weapons/w_pistol.mdl"
+  ],
+  "materials/models/weapons/beta/w_pistol/pistol.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_pistol/pistol.vmt"
+  ],
+  "materials/models/weapons/beta/w_slam/wslam.vmt": [
+    "GMod material for models/beta/weapons/w_slam.mdl"
+  ],
+  "materials/models/weapons/beta/w_slam/wslam.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_slam/wslam.vmt"
+  ],
+  "materials/models/weapons/beta/w_slam/wslamnewlight1.vmt": [
+    "GMod material for models/beta/weapons/w_slam.mdl"
+  ],
+  "materials/models/weapons/beta/w_slam/wslamnewlight1.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_slam/wslamnewlight1.vmt"
+  ],
+  "materials/models/weapons/beta/w_slam/wslamnewlight2.vmt": [
+    "GMod material for models/beta/weapons/w_slam.mdl"
+  ],
+  "materials/models/weapons/beta/w_slam/wslamnewlight2.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_slam/wslamnewlight2.vmt"
+  ],
+  "materials/models/weapons/beta/w_stunbaton/stunbaton.vmt": [
+    "GMod material for models/beta/weapons/w_stunbaton.mdl"
+  ],
+  "materials/models/weapons/beta/w_stunbaton/stunbaton.vtf": [
+    "texture dependency of materials/models/weapons/beta/w_stunbaton/stunbaton.vmt"
+  ],
   "materials/models/weapons/metal_detail.vtf": [
     "texture dependency of materials/models/items/ml_grenade.vmt",
     "texture dependency of materials/models/items_leak/buckshot.vmt",
@@ -1258,47 +1735,11 @@
   "materials/models/zombie_fast/allinonebacup2.vmt": [
     "GMod material for models/animations/zombiefastcut.mdl"
   ],
-  "materials/particle/flamethrowerfire/flamethrowerfire102.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/particle/flamethrowerfire/flamethrowerfire102.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/particle/smoke1/smoke1_nofog.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/particle/snow_mi.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/particle/snow_mi.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/particle/warp_rain.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/particle/warp_ripple3.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/particle/warp_ripple3_normal.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/particle/water_drop.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/particle/water_drop.vtf": [
-    "registered particle/effect support material"
-  ],
   "materials/skinexclusive/bottomrightgripet.png": [
     "explicit runtime material"
   ],
   "materials/skinexclusive/icon_steam.png": [
     "explicit runtime material"
-  ],
-  "materials/sprites/gonomespit.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/sprites/gonomespit.vtf": [
-    "registered particle/effect support material"
   ],
   "materials/vgui/hud/tfa_betahud/0.vmt": [
     "explicit runtime material"
@@ -1396,54 +1837,6 @@
   "materials/vgui/hud/tfa_betahud/hev.vtf": [
     "texture dependency of materials/vgui/hud/tfa_betahud/hev.vmt"
   ],
-  "materials/vj_base/particle/vj_bloodpool_blue.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_blue.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_green.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_green.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_oil.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_oil.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_orange.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_orange.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_purple.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_purple.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_red.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_red.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_white.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_white.vtf": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_yellow.vmt": [
-    "registered particle/effect support material"
-  ],
-  "materials/vj_base/particle/vj_bloodpool_yellow.vtf": [
-    "registered particle/effect support material"
-  ],
   "models/animations/headcrabtakeoveranimation.dx80.vtx": [
     "explicit runtime model family"
   ],
@@ -1530,6 +1923,216 @@
   ],
   "models/animations/zombiesoldiertorsocut.vvd": [
     "explicit runtime model family"
+  ],
+  "models/beta/weapons/v_slam.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/v_slam.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/v_slam.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/v_slam.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/v_stunbaton.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/v_stunbaton.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/v_stunbaton.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/v_stunbaton.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_grenade.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_grenade.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_grenade.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_grenade.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_pistol.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_pistol.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_pistol.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_pistol.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_slam.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_slam.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_slam.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_slam.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_stunbaton.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_stunbaton.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_stunbaton.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/beta/weapons/w_stunbaton.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/beta_2002/weapons/v_grenade.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta_2002/weapons/v_grenade.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta_2002/weapons/v_grenade.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/beta_2002/weapons/v_grenade.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/beta_2002/weapons/v_pistol.dx80.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta_2002/weapons/v_pistol.dx90.vtx": [
+    "explicit runtime model family"
+  ],
+  "models/beta_2002/weapons/v_pistol.mdl": [
+    "explicit runtime model family"
+  ],
+  "models/beta_2002/weapons/v_pistol.vvd": [
+    "explicit runtime model family"
+  ],
+  "models/combine_dropship.dx80.vtx": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "models/combine_dropship.dx90.vtx": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "models/combine_dropship.mdl": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "models/combine_dropship.phy": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "models/combine_dropship.sw.vtx": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "models/combine_dropship.vvd": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "models/combine_dropship_animations.ani": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "models/combine_dropship_animations.mdl": [
+    "requested Workshop replacement 2977798409"
+  ],
+  "models/combine_helicopter.dx80.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/combine_helicopter.dx90.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/combine_helicopter.mdl": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/combine_helicopter.phy": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/combine_helicopter.sw.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/combine_helicopter.vvd": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_01.dx80.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_01.dx90.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_01.mdl": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_01.phy": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_01.sw.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_01.vvd": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_04_cockpit.dx80.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_04_cockpit.dx90.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_04_cockpit.mdl": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_04_cockpit.phy": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_04_cockpit.sw.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_04_cockpit.vvd": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_05_tailfan.dx80.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_05_tailfan.dx90.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_05_tailfan.mdl": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_05_tailfan.phy": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_05_tailfan.sw.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_05_tailfan.vvd": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_06_body.dx80.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_06_body.dx90.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_06_body.mdl": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_06_body.phy": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_06_body.sw.vtx": [
+    "requested Workshop replacement 3032623820"
+  ],
+  "models/gibs/helicopter_brokenpiece_06_body.vvd": [
+    "requested Workshop replacement 3032623820"
   ],
   "models/items/boxbuckshot_leak.dx80.vtx": [
     "explicit runtime model family"
@@ -2567,273 +3170,17 @@
   "models/zombie/zombie_soldier_torso.vvd": [
     "explicit runtime model family"
   ],
-  "particles/_di_decalreplacements.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/_di_particlestorm.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/_di_various_fx.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/_di_weathereffects.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/advisor.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/advisor_fx.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/airex_particles.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/aurora.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/aurora_sphere2.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/blob.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/bonfire.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/building_explosion.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/chappi_explosion.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
   "particles/choreo_dog_v_strider.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/choreo_extract.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/choreo_gman.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/choreo_launch.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/clouds.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/combine_fx.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/cremator.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/csgo_fx.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/dark_interval_custom.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/default.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/demo_particle_light.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
+    "explicit runtime particle collection"
   ],
   "particles/devtest.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/door_explosion.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/dust_bombdrop.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/dust_rumble.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/electrical_fx.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/explosion.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/fire.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/fire_custom_1.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/fire_ring.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/fireflow.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/hunter_intro.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/hunter_shield_impact.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/largefire.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/light_rays.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/magnusson_burner.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/missinginformation.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/mortarsynth_fx.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/nmrih_explosions.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/orion_blood.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/particle_storm_fx.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/portals.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/precip_effects1.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/rain.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/rain_fx.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/sand.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
+    "explicit runtime particle collection"
   ],
   "particles/skybox_smoke.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
+    "explicit runtime particle collection"
   ],
-  "particles/stalactite.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/steampuff.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/ta_cremator_fx.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/test_grnalpha.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/test_noise.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/vistasmokev1.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/vj_blood1.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/vj_bms_turret.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/vj_explosions1.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/vj_impact1.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/warpshield.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/wasteland_scanner_fx.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/wastelandwind.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/water_blood.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/water_leaks.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/waterdrips.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
-  ],
-  "particles/waterfall.pcf": [
-    "explicit runtime particle collection",
-    "registered particle collection"
+  "sound/2002/weapons/pistol/pistol_fire2.wav": [
+    "explicit runtime sound"
   ],
   "sound/beta_music/combinewin.mp3": [
     "round/victory music constructed at runtime"
@@ -2908,6 +3255,21 @@
   ],
   "sound/crouched2.wav": [
     "constructed runtime sound family sound/crouched*.wav"
+  ],
+  "sound/doors/doormove1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/doors/doormove2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/doors/doormove3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/doors/doormove7.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/doors/doorstop1.wav": [
+    "requested Workshop replacement 861054207"
   ],
   "sound/dynamic_prop_sounds/air_conditioner-01.ogg": [
     "explicit runtime sound"
@@ -3674,11 +4036,26 @@
   "sound/femalecitizenconvert.wav": [
     "explicit runtime sound"
   ],
+  "sound/garrysmod/ui_click.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/garrysmod/ui_hover.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/garrysmod/ui_return.wav": [
+    "requested Workshop replacement 861054207"
+  ],
   "sound/grenadescream1.wav": [
     "constructed runtime sound family sound/grenadescream*.wav"
   ],
   "sound/grenadescream2.wav": [
     "constructed runtime sound family sound/grenadescream*.wav"
+  ],
+  "sound/items/ammocrate_close.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/items/ammocrate_open.wav": [
+    "requested Workshop replacement 861054207"
   ],
   "sound/malecitizenconvert.wav": [
     "explicit runtime sound"
@@ -4050,6 +4427,135 @@
   "sound/npc_zombinetransform.wav": [
     "headcrab-takeover zombietype sound family"
   ],
+  "sound/physics/body/body_medium_break2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_break3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_break4.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_hard1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_hard2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_hard3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_hard4.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_hard5.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_hard6.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_soft1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_soft2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_soft3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_soft4.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_soft5.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_impact_soft6.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/body/body_medium_scrape_rough_loop1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/metal_grenade_impact_hard1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/metal_grenade_impact_hard2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/metal_grenade_impact_hard3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/metal_grenade_impact_soft1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/metal_grenade_impact_soft2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/metal_grenade_impact_soft3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/soda_can_impact_hard1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/soda_can_impact_hard2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/soda_can_impact_hard3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/soda_can_impact_soft1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/soda_can_impact_soft2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/soda_can_impact_soft3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/weapon_impact_hard1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/weapon_impact_hard2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/weapon_impact_hard3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/weapon_impact_soft1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/weapon_impact_soft2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/physics/metal/weapon_impact_soft3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/player/flashlight1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/player/pl_fallpain1.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/player/pl_fallpain2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/player/pl_fallpain3.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/player/pl_pain2.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/player/pl_pain4.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/player/pl_pain5.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/player/pl_pain6.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/player/pl_pain7.wav": [
+    "requested Workshop replacement 861054207"
+  ],
   "sound/playerconvertrare.wav": [
     "explicit runtime sound"
   ],
@@ -4058,6 +4564,21 @@
   ],
   "sound/transformbackground2.wav": [
     "constructed runtime sound family sound/transformbackground*.wav"
+  ],
+  "sound/ui/buttonclick.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/ui/buttonclickrelease.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/ui/buttonrollover.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/ui/buttonrollovers.wav": [
+    "requested Workshop replacement 861054207"
+  ],
+  "sound/vehicles/apc/apc_idle1.wav": [
+    "requested Workshop replacement 861054207"
   ],
   "sound/weapons/1flaregun/impact.wav": [
     "explicit runtime sound"
@@ -4144,6 +4665,36 @@
     "explicit runtime sound"
   ],
   "sound/weapons/1sniper/sniper_reload.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/beta/pistol/pistol_reload1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/beta/slam/detonator_button.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/beta/slam/mine_deploy.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/beta/slam/throw.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/beta/stunstick/stunstick_fleshhit1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/beta/stunstick/stunstick_fleshhit2.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/beta/stunstick/stunstick_impact1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/beta/stunstick/stunstick_impact2.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/beta/stunstick/stunstick_swing1.wav": [
+    "explicit runtime sound"
+  ],
+  "sound/weapons/beta/stunstick/stunstick_swing2.wav": [
     "explicit runtime sound"
   ],
   "sound/weapons/hmg1_9.wav": [

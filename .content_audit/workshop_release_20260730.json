@@ -1,0 +1,68 @@
+{
+  "title": "Deathmatch: Beta",
+  "created_utc_date": "2026-07-30",
+  "workshop_id": null,
+  "workshop_url": null,
+  "gma": {
+    "bytes": 263999148,
+    "sha256": "37b1104af2459d260ac1a37107abbd2dd058b7718b18281376cf744bd86422b1",
+    "file_count": 1737,
+    "payload_bytes": 263840384
+  },
+  "icon": {
+    "path": "deathmatch_beta.jpg",
+    "bytes": 72720,
+    "sha256": "7959498acdb0c3eed5a38b34cdf63b29e52368e3b738fd4a00ae8ff7ab6e4aa6",
+    "dimensions": [
+      512,
+      512
+    ],
+    "format": "baseline JPEG, RGB, 4:2:0"
+  },
+  "package_verification": {
+    "staged_vs_extracted_missing": 0,
+    "staged_vs_extracted_extra": 0,
+    "staged_vs_extracted_hash_differences": 0
+  },
+  "requested_workshop_assets": {
+    "source_file_count": 172,
+    "packaged_supported_file_count": 166,
+    "omitted_platform_variant_count": 6,
+    "omitted_platform_variants": [
+      {
+        "workshop_id": "2977798409",
+        "path": "models/combine_dropship.sw.vtx"
+      },
+      {
+        "workshop_id": "3032623820",
+        "path": "models/combine_helicopter.sw.vtx"
+      },
+      {
+        "workshop_id": "3032623820",
+        "path": "models/gibs/helicopter_brokenpiece_01.sw.vtx"
+      },
+      {
+        "workshop_id": "3032623820",
+        "path": "models/gibs/helicopter_brokenpiece_04_cockpit.sw.vtx"
+      },
+      {
+        "workshop_id": "3032623820",
+        "path": "models/gibs/helicopter_brokenpiece_05_tailfan.sw.vtx"
+      },
+      {
+        "workshop_id": "3032623820",
+        "path": "models/gibs/helicopter_brokenpiece_06_body.sw.vtx"
+      }
+    ],
+    "omission_reason": "gmad Workshop whitelist excludes software-renderer .sw.vtx and Xbox .xbox.vtx files; every omitted file has a packaged .dx90.vtx counterpart used by current PC GMod."
+  },
+  "validation": {
+    "native_glua_files_compiled": 122,
+    "native_glua_failures": 0,
+    "requested_assets_mounted": 172,
+    "requested_assets_missing": 0,
+    "renderable_models_valid": 6,
+    "animation_only_models": 1,
+    "content_audit_requested_files_retained": 172
+  }
+}

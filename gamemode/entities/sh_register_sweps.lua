@@ -14,6 +14,10 @@ local weaponDefinitions = {
     { class = "weapon_bp_smg2", init = false, client = false },
     { class = "weapon_bp_smg3", init = false, client = false },
     { class = "weapon_bp_sniper", init = false, client = false },
+    { class = "weapon_hl2b_pistol_2002", init = false, client = false },
+    { class = "weapon_hl2b_slam_2002", init = false, client = false },
+    { class = "weapon_hl2b_stunstick_2002", init = false, client = false },
+    { class = "weapon_hl2b_frag_2002", init = false, client = false },
 }
 
 local function registerWeapon(definition)
@@ -35,7 +39,7 @@ local function registerWeapon(definition)
     SWEP.Base = SWEP.Base or "weapon_base"
     SWEP.ClassName = definition.class
     SWEP.UseHands = false
-    SWEP.DrawCrosshair = true
+    SWEP.DrawCrosshair = false
     weapons.Register(SWEP, definition.class)
     SWEP = previousSWEP
 end

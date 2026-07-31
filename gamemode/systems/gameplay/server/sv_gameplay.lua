@@ -2,9 +2,32 @@ DMB = DMB or {}
 
 local NET_SPAWN_PROTECTION = "DMB_SpawnProtectionState"
 local NET_WEAPON_LOST = "DMB_WeaponLostWarning"
+local METROPOLICE_STUNSTICK = "weapon_hl2b_stunstick_2002"
 
 util.AddNetworkString(NET_SPAWN_PROTECTION)
 util.AddNetworkString(NET_WEAPON_LOST)
+
+local function isMetropoliceClass(ply)
+    if not IsValid(ply) or not ply:IsPlayer() then return false end
+
+    local classID = ply.DMBClassID or ply:GetNWString("DMB_Class", "")
+    return classID == "metropolice"
+end
+
+hook.Add("PlayerCanPickupWeapon", "DMB_RestrictStunstickToMetropolice", function(ply, weapon)
+    if not IsValid(weapon) or weapon:GetClass() ~= METROPOLICE_STUNSTICK then return end
+    return isMetropoliceClass(ply)
+end)
+
+hook.Add("WeaponEquip", "DMB_RemoveUnauthorizedStunstick", function(weapon, owner)
+    if not IsValid(weapon) or weapon:GetClass() ~= METROPOLICE_STUNSTICK then return end
+
+    timer.Simple(0, function()
+        if not IsValid(weapon) or not IsValid(owner) then return end
+        if isMetropoliceClass(owner) then return end
+        weapon:Remove()
+    end)
+end)
 
 local function enforceFlashlight()
     local flashlight = GetConVar("mp_flashlight")
@@ -36,7 +59,36 @@ function DMB.RefreshPlayerFreeze(ply)
     if not IsValid(ply) or not ply:IsPlayer() then return end
 
     local shouldFreeze = ply:Alive() and (ply.DMBSpawnProtected or ply.DMBRoundFrozen)
-    ply:Freeze(shouldFreeze == true)
+    local wasFrozen = ply.DMBMovementFrozen == true
+
+    -- FL_FROZEN blocks mouse-look as well as movement. Use MOVETYPE_NONE for
+    -- the positional lock and keep input filtering in StartCommand instead.
+    ply:Freeze(false)
+
+    if shouldFreeze then
+        if not wasFrozen then
+            local previousMoveType = ply:GetMoveType()
+            if previousMoveType == MOVETYPE_NONE then
+                previousMoveType = MOVETYPE_WALK
+            end
+
+            ply.DMBMoveTypeBeforeFreeze = previousMoveType
+        end
+
+        ply.DMBMovementFrozen = true
+        ply:SetLocalVelocity(vector_origin)
+        if ply:GetMoveType() ~= MOVETYPE_NONE then
+            ply:SetMoveType(MOVETYPE_NONE)
+        end
+        return
+    end
+
+    if wasFrozen and ply:GetMoveType() == MOVETYPE_NONE then
+        ply:SetMoveType(ply.DMBMoveTypeBeforeFreeze or MOVETYPE_WALK)
+    end
+
+    ply.DMBMovementFrozen = false
+    ply.DMBMoveTypeBeforeFreeze = nil
 end
 
 local function cancelSpawnProtection(ply, playEndSound)
@@ -90,7 +142,9 @@ end)
 
 local throwableAmmoByClass = {
     weapon_bp_cocktail = "bp_molotov",
-    weapon_bp_hopwire = "bp_hopwire"
+    weapon_bp_hopwire = "bp_hopwire",
+    weapon_hl2b_frag_2002 = "Grenade",
+    weapon_hl2b_slam_2002 = "SLAM"
 }
 
 local function spawnDeathWeaponDrop(ply, weapon, index, total)
@@ -213,12 +267,16 @@ hook.Add("StartCommand", "DMB_LockProtectedInput", function(ply, command)
 
     command:ClearMovement()
     command:ClearButtons()
+end)
 
-    if ply.DMBSpawnProtected then
-        local lockAngles = ply.DMBSpawnProtectionAngles or ply:EyeAngles()
-        command:SetViewAngles(lockAngles)
-        ply:SetEyeAngles(lockAngles)
-    end
+hook.Add("SetupMove", "DMB_StopFrozenMovement", function(ply, movement)
+    if not ply.DMBSpawnProtected and not ply.DMBRoundFrozen then return end
+
+    movement:SetForwardSpeed(0)
+    movement:SetSideSpeed(0)
+    movement:SetUpSpeed(0)
+    movement:SetVelocity(vector_origin)
+    ply:SetLocalVelocity(vector_origin)
 end)
 
 hook.Add("EntityTakeDamage", "DMB_BlockSpawnProtectionDamage", function(target)

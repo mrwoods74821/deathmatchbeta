@@ -1,0 +1,17 @@
+{
+  "workshop_id": "1360233031",
+  "archive_bytes": 22614828,
+  "archive_sha256": "37e2fa53f3fdcc52112567be3e6a5268ff1dfbd396b9f0bdef940e8af82393e3",
+  "files": [
+    {
+      "path": "materials/hl1/sprites/crosshairs.vmt",
+      "bytes": 157,
+      "sha256": "bd66545a057515702a479e1523f2b94e9abe108cd9db65ed85d52b21f77745f4"
+    },
+    {
+      "path": "materials/hl1/sprites/crosshairs.vtf",
+      "bytes": 22064,
+      "sha256": "4670f63b86aa603e891592cd8b6885eba3094a4af08bd4f5f88206ff8d455c48"
+    }
+  ]
+}

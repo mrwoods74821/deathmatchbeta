@@ -11,6 +11,13 @@ local next_dmg_reset	= 0
 local check_spec_ents	= 0
 local next_effect		= 0
 
+local SPECTATE_SYNC_INTERVAL = 0.1
+
+local function GetGibBloodType( entity )
+	local blood_color = IsValid( entity ) and tonumber( entity:GetBloodColor() ) or 0
+	return math.Clamp( blood_color, 0, 1 )
+end
+
 local enabled 			= GetConVar( "gibbing_enabled" ):GetBool()
 local server_rags		= GetConVar( "gibbing_serverside_player_ragdolls" ):GetBool()
 local client_gibs		= GetConVar( "gibbing_clientsided_gibs" ):GetBool()
@@ -255,14 +262,18 @@ hook.Add( "Think", "RefreshAndCheckStuff", function()
 			
 			end
 			
-			if ( cl_gib:GetNWBool( "Spectate" ) ) then
+			if ( cl_gib:GetNWBool( "Spectate" )
+				&& CurTime() >= ( cl_gib.DMBNextSpectateSyncAt or 0 ) ) then
 			
 				local spec_ent	= cl_gib:GetNWEntity( "PartnerSpecEnt" )
-				
-				net.Start( "ClientSpectateStuff" )
-				net.WriteVector( cl_gib:WorldSpaceCenter() )
-				net.WriteEntity( spec_ent )
-				net.SendToServer()
+
+				if ( IsValid( spec_ent ) ) then
+					cl_gib.DMBNextSpectateSyncAt = CurTime() + SPECTATE_SYNC_INTERVAL
+					net.Start( "ClientSpectateStuff" )
+					net.WriteVector( cl_gib:WorldSpaceCenter() )
+					net.WriteEntity( spec_ent )
+					net.SendToServer()
+				end
 			
 			end
 		
@@ -477,7 +488,7 @@ hook.Add( "ClientPostEntityGibbed", "SpectateClientGib", function( new_gibs, dat
 
 	local owner = data.Owner
 	
-	if ( !owner:IsPlayer() ) then return end
+	if ( !owner:IsPlayer() || owner ~= LocalPlayer() ) then return end
 	
 	local spec_gib 	= new_gibs[ 1 ]
 	local spec_pos	= spec_gib:WorldSpaceCenter()
@@ -497,10 +508,14 @@ net.Receive( "InitClientSpec", function( length, player )
 		local pos 	= net.ReadVector()
 		local owner = net.ReadPlayer()
 
+		if ( !IsValid( player ) || owner ~= player || owner:Alive() ) then return end
+
 		local spec_ent = ents.Create( "sent_spectate" )
+		if ( !IsValid( spec_ent ) ) then return end
 		
 		spec_ent.Client 		= true
 		spec_ent.AssignedPos	= pos
+		spec_ent.DMBSpectatingPlayer = player
 		spec_ent:Spawn()
 		
 		owner:Spectate( OBS_MODE_CHASE )
@@ -521,7 +536,9 @@ net.Receive( "InitClientSpec", function( length, player )
 		
 		end
 		
-		target_gib:SetNWEntity( "PartnerSpecEnt", spec_ent )
+		if ( IsValid( target_gib ) && IsValid( spec_ent ) ) then
+			target_gib:SetNWEntity( "PartnerSpecEnt", spec_ent )
+		end
 		
 	end
 
@@ -531,14 +548,24 @@ net.Receive( "ClientSpectateStuff", function( length, player )
 
 	local new_pos 	= net.ReadVector()
 	local ent		= net.ReadEntity()
-	
-	ent.AssignedPos = new_pos	
+
+	if ( !IsValid( ent )
+		|| ent:GetClass() ~= "sent_spectate"
+		|| !ent.Client
+		|| ent.DMBSpectatingPlayer ~= player ) then return end
+
+	ent.AssignedPos = new_pos
 
 end )
 
 net.Receive( "RemoveSpecEnt", function( length, player )
 
 	local ent = net.ReadEntity()
+	if ( !IsValid( ent )
+		|| ent:GetClass() ~= "sent_spectate"
+		|| !ent.Client
+		|| ent.DMBSpectatingPlayer ~= player ) then return end
+
 	ent:Remove()
 	
 end )
@@ -570,7 +597,7 @@ hook.Add( "OnNPCKilled", "GibGodcrab", function( npc )
 	
 			local data 		= {}
 			data.Entity		= npc
-			data.Type		= npc:GetBloodColor()
+			data.Type		= GetGibBloodType( npc )
 			data.Size		= 1000000
 			data.Owner		= npc
 			data.Flags		= 0
@@ -581,7 +608,7 @@ hook.Add( "OnNPCKilled", "GibGodcrab", function( npc )
 		
 			local data 		= {}
 			data.Entity		= npc
-			data.Type		= npc:GetBloodColor()
+			data.Type		= GetGibBloodType( npc )
 			data.Size		= 1000000
 			data.Owner		= npc
 			data.Flags		= 0
@@ -666,7 +693,7 @@ hook.Add( "EntityTakeDamage", "DamageDetection", function( target, dmginfo )
 		
 		local health 	= 0
 		local vol		= nil
-		local type		= math.Clamp( owner:GetBloodColor(), 0, 1 )
+		local type		= GetGibBloodType( owner )
 		
 		if ( ragdoll:IsFlagSet( FL_DISSOLVING ) ) then
 		
@@ -798,7 +825,7 @@ hook.Add( "CreateClientsideRagdoll", "GibClientRagdoll", function( owner, ragdol
 	
 	local health 	= 0
 	local vol		= nil
-	local type		= math.Clamp( owner:GetBloodColor(), 0, 1 )
+	local type		= GetGibBloodType( owner )
 	
 	local flags_tbl	= {
 	
