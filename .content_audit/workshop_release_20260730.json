@@ -1,8 +1,8 @@
 {
   "title": "Deathmatch: Beta",
   "created_utc_date": "2026-07-30",
-  "workshop_id": null,
-  "workshop_url": null,
+  "workshop_id": "3774792809",
+  "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3774792809",
   "gma": {
     "bytes": 263999148,
     "sha256": "37b1104af2459d260ac1a37107abbd2dd058b7718b18281376cf744bd86422b1",
@@ -64,5 +64,12 @@
     "renderable_models_valid": 6,
     "animation_only_models": 1,
     "content_audit_requested_files_retained": 172
+  },
+  "workshop_verification": {
+    "authenticated_gmpublish_title": "Deathmatch: Beta",
+    "authenticated_gmpublish_display_size": "251.8 MB",
+    "creation_result": "Success",
+    "visibility_after_creation": "hidden",
+    "anonymous_api_result_while_hidden": 9
   }
 }

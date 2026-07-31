@@ -721,3 +721,12 @@ Measured victory-track durations in seconds:
 - `dmb_zombies_clear` removes managed zombies and resets their timers; `dmb_bots_refresh` reapplies the current managed-bot quota.
 - Invalid authored points appear red in the visual editor with their exact validation reason.
 
+## Published gamemode release
+
+- Workshop item: https://steamcommunity.com/sharedfiles/filedetails/?id=3774792809
+- Published title: `Deathmatch: Beta`.
+- Steam's authenticated publisher reports a 251.8 MB item.
+- The uploaded GMA is 263,999,148 bytes with SHA-256 `37b1104af2459d260ac1a37107abbd2dd058b7718b18281376cf744bd86422b1`.
+- The extracted GMA contains 1,737 files and matched the clean staging tree with zero missing paths, zero extra paths, and zero hash differences.
+- Steam created the item hidden, which is the default state for a new `gmpublish create` upload.
+
