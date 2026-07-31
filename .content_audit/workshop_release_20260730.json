@@ -109,10 +109,9 @@
     "visibility_after_creation": "hidden",
     "anonymous_api_result_while_hidden": 9,
     "last_update_result": "Success",
-    "last_update_gma_sha256": "5eb4da47f9794a2125ae7b4b22d4a2736ac44bdf2b247b0b33587ff2feb9a610",
+    "last_update_gma_sha256": "bb0905eb3e05237b67459910e32666ef45bd1a386a42066f4147b7d9858beb25",
     "last_update_display_size": "251.8 MB",
     "last_update_title": "Deathmatch: Beta",
-    "last_update_local_time": "2026-07-30T19:54-06:00",
-    "pending_update_gma_sha256": "bb0905eb3e05237b67459910e32666ef45bd1a386a42066f4147b7d9858beb25"
+    "last_update_local_time": "2026-07-30T20:20-06:00"
   }
 }
