@@ -4,10 +4,10 @@
   "workshop_id": "3774792809",
   "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3774792809",
   "gma": {
-    "bytes": 264028476,
-    "sha256": "4c58817c12c2e3b786e217d7383b13d8f4101d91bda3f76087c15fa7136d9b24",
-    "file_count": 1739,
-    "payload_bytes": 263869510
+    "bytes": 264023514,
+    "sha256": "e0da4d91823457471560573a86a7b2dacadfc78cbb67fb210cb89970ab8eb13c",
+    "file_count": 1738,
+    "payload_bytes": 263864644
   },
   "icon": {
     "source_path": "/home/elijah/Downloads/icon.png",
@@ -32,7 +32,15 @@
     "staged_vs_extracted_hash_differences": 0,
     "previous_payload_unintended_differences": 0,
     "previous_payload_changed_files": 3,
-    "previous_payload_added_files": 1
+    "previous_payload_removed_files": 1,
+    "previous_payload_removed_paths": [
+      "gamemodes/deathmatchbeta/gamemode/systems/gameplay/server/sv_pickup_physics.lua"
+    ],
+    "previous_payload_changed_paths": [
+      "gamemodes/deathmatchbeta/gamemode/config/sh_module_manifest.lua",
+      "gamemodes/deathmatchbeta/gamemode/systems/gameplay/server/sv_gameplay.lua",
+      "gamemodes/deathmatchbeta/gamemode/systems/world_pickups/server/sv_world_pickups.lua"
+    ]
   },
   "requested_workshop_assets": {
     "source_file_count": 172,
@@ -67,7 +75,7 @@
     "omission_reason": "gmad Workshop whitelist excludes software-renderer .sw.vtx and Xbox .xbox.vtx files; every omitted file has a packaged .dx90.vtx counterpart used by current PC GMod."
   },
   "validation": {
-    "native_glua_files_compiled": 124,
+    "native_glua_files_compiled": 122,
     "native_glua_failures": 0,
     "requested_assets_mounted": 172,
     "requested_assets_missing": 0,
@@ -104,28 +112,21 @@
       },
       "cleanup_method": "Bind m_pMainGlow and m_pGlowTrail with DeleteOnRemove and remove stored handles in CallOnRemove."
     },
-    "world_weapon_physics": {
-      "engine": "Garrys Mod dedicated server",
+    "stunstick_pickup": {
+      "engine": "Garry's Mod dedicated server",
       "map": "gm_flatgrass",
-      "registered_weapon_count": 17,
-      "baseline_model_physics_failures": [
-        "weapon_hl2b_pistol_2002",
-        "weapon_hl2b_slam_2002",
-        "weapon_hl2b_stunstick_2002",
-        "weapon_hl2b_frag_2002"
+      "weapon_class": "weapon_hl2b_stunstick_2002",
+      "classes_tested": [
+        "citizen",
+        "refugee",
+        "conscript",
+        "metropolice",
+        "infantry",
+        "breacher"
       ],
-      "baseline_other_weapon_physics_failures": 0,
-      "final_valid_vphysics_count": 17,
-      "final_floor_contact_count": 17,
-      "final_failures": 0,
-      "fallback_models": [
-        "models/beta/weapons/w_pistol.mdl",
-        "models/beta/weapons/w_slam.mdl",
-        "models/beta/weapons/w_stunbaton.mdl",
-        "models/beta/weapons/w_grenade.mdl"
-      ],
-      "stunstick_pickup_classes_tested": 6,
-      "stunstick_pickup_classes_allowed": 6
+      "player_can_pickup_weapon_allowed": 6,
+      "player_give_retained_after_equip_hooks": 6,
+      "failures": 0
     }
   },
   "workshop_verification": {
@@ -135,11 +136,12 @@
     "visibility_after_creation": "hidden",
     "anonymous_api_result_while_hidden": 9,
     "last_update_result": "Success",
-    "last_update_gma_sha256": "4c58817c12c2e3b786e217d7383b13d8f4101d91bda3f76087c15fa7136d9b24",
+    "last_update_gma_sha256": "e0da4d91823457471560573a86a7b2dacadfc78cbb67fb210cb89970ab8eb13c",
     "last_update_display_size": "251.8 MB",
     "last_update_title": "Deathmatch: Beta",
-    "last_update_local_time": "2026-07-30T21:55:54-06:00",
-    "last_update_manifest_id": "6859003168908011396",
-    "last_update_changes": "Fix floating world weapons and restore stunstick pickup."
+    "last_update_local_time": "2026-07-30T22:14:39-06:00",
+    "last_update_manifest_id": null,
+    "last_update_changes": "Restore stunstick pickup for all classes.",
+    "manifest_verification": "The local Steam Workshop cache still reported the previous manifest immediately after gmpublish returned Success."
   }
 }

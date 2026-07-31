@@ -160,15 +160,11 @@ local function spawnDeathWeaponDrop(ply, weapon, index, total)
         dropped:SetClip2(weapon:Clip2())
     end
 
-    local physicsReady = DMB.EnsurePickupPhysics and DMB.EnsurePickupPhysics(dropped, {
-        velocity = ply:GetVelocity() + outward * 110 + Vector(0, 0, 85),
-        angularVelocity = VectorRand() * 140,
-        collisionGroup = COLLISION_GROUP_WEAPON
-    })
-
-    if not physicsReady then
-        dropped:Remove()
-        return nil
+    local physics = dropped:GetPhysicsObject()
+    if IsValid(physics) then
+        physics:SetVelocity(ply:GetVelocity() + outward * 110 + Vector(0, 0, 85))
+        physics:AddAngleVelocity(VectorRand() * 140)
+        physics:Wake()
     end
 
     if DMB.RegisterDeathWeaponDrop then
