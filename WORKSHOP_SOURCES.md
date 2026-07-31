@@ -726,8 +726,9 @@ Measured victory-track durations in seconds:
 - Workshop item: https://steamcommunity.com/sharedfiles/filedetails/?id=3774792809
 - Published title: `Deathmatch: Beta`.
 - Steam's authenticated publisher reports a 251.8 MB item.
-- The current GMA is 264,023,372 bytes with SHA-256 `5eb4da47f9794a2125ae7b4b22d4a2736ac44bdf2b247b0b33587ff2feb9a610`.
+- The current GMA is 264,024,382 bytes with SHA-256 `bb0905eb3e05237b67459910e32666ef45bd1a386a42066f4147b7d9858beb25`.
 - The extracted GMA contains 1,738 files and matched the clean staging tree with zero missing paths, zero extra paths, and zero hash differences.
 - Permanent authored points for `d4_streetwar_01` are packaged as `gamemode/systems/world_pickups/server/static/d4_streetwar_01.lua` (86 points). A missing or corrupt writable file under `data/deathmatchbeta/spawnpoints/` is restored from that module. The raw `data_static/` JSON remains the source copy for development.
+- Native grenade effects are bound through `m_pMainGlow` and `m_pGlowTrail` to the grenade lifecycle with `Entity:DeleteOnRemove`, with an explicit `CallOnRemove` fallback. Live regression tests covered normal detonation and a pickup-reset detonation; both removed the grenade, glow, and trail.
 - Steam created the item hidden, which is the default state for a new `gmpublish create` upload.
 

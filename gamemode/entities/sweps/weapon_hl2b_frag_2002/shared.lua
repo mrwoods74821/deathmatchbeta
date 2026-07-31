@@ -34,6 +34,35 @@ local MOLOTOV_BLAST_RADIUS = 200
 local GRENADE_WARN_TIME = 1.5
 local managedGrenades = SERVER and setmetatable({}, { __mode = "k" }) or nil
 
+local function removeNativeGrenadeEffects(grenade)
+    if not grenade then return end
+
+    local glow = grenade.DMBFragGlow
+    local trail = grenade.DMBFragTrail
+
+    grenade.DMBFragGlow = nil
+    grenade.DMBFragTrail = nil
+
+    if IsValid(glow) then glow:Remove() end
+    if IsValid(trail) then trail:Remove() end
+end
+
+local function bindNativeGrenadeEffects(grenade)
+    if not IsValid(grenade) then return end
+
+    local glow = grenade:GetInternalVariable("m_pMainGlow")
+    if IsValid(glow) and grenade.DMBFragGlow ~= glow then
+        grenade.DMBFragGlow = glow
+        grenade:DeleteOnRemove(glow)
+    end
+
+    local trail = grenade:GetInternalVariable("m_pGlowTrail")
+    if IsValid(trail) and grenade.DMBFragTrail ~= trail then
+        grenade.DMBFragTrail = trail
+        grenade:DeleteOnRemove(trail)
+    end
+end
+
 local function applyMolotovBlastDamage(entity)
     if not IsValid(entity) then return end
 
@@ -50,11 +79,16 @@ local function activateNativeGrenade(grenade, fuse)
 
     grenade:CallOnRemove("DMB_ClearManagedFrag", function(removedGrenade)
         managedGrenades[removedGrenade] = nil
+        removeNativeGrenadeEffects(removedGrenade)
     end)
 
     -- The native input installs DelayThink, creates the red glow/trail,
     -- starts Grenade.Blip immediately, and detonates after this duration.
     grenade:Fire("SetTimer", tostring(fuse), 0)
+
+    timer.Simple(0, function()
+        bindNativeGrenadeEffects(grenade)
+    end)
 
     return true
 end
@@ -110,6 +144,8 @@ if SERVER then
             if not isManagedGrenade(grenade) then
                 managedGrenades[grenade] = nil
             else
+                bindNativeGrenadeEffects(grenade)
+
                 local nativeRemaining = tonumber(grenade:GetInternalVariable("m_flDetonateTime"))
                 local expectedRemaining = math.max(grenade.DMBFragFuseEndsAt - CurTime(), 0)
 

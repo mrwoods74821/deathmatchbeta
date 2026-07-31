@@ -4,10 +4,10 @@
   "workshop_id": "3774792809",
   "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3774792809",
   "gma": {
-    "bytes": 264023372,
-    "sha256": "5eb4da47f9794a2125ae7b4b22d4a2736ac44bdf2b247b0b33587ff2feb9a610",
+    "bytes": 264024382,
+    "sha256": "bb0905eb3e05237b67459910e32666ef45bd1a386a42066f4147b7d9858beb25",
     "file_count": 1738,
-    "payload_bytes": 263864502
+    "payload_bytes": 263865512
   },
   "icon": {
     "source_path": "/home/elijah/Downloads/icon.png",
@@ -82,6 +82,24 @@
       "runtime_writable_restore_succeeded": true,
       "runtime_round_trip_point_count": 86,
       "source_and_restored_payload_semantically_equal": true
+    },
+    "grenade_native_effect_cleanup": {
+      "native_glua_compile_succeeded": true,
+      "native_main_glow_handle_exposed": true,
+      "native_glow_trail_handle_exposed": true,
+      "normal_detonation": {
+        "grenade_valid_after_fuse": false,
+        "glow_valid_after_fuse": false,
+        "trail_valid_after_fuse": false,
+        "remove_callback_ran": true
+      },
+      "pickup_reset_detonation": {
+        "grenade_valid_after_fuse": false,
+        "glow_valid_after_fuse": false,
+        "trail_valid_after_fuse": false,
+        "remove_callback_ran": true
+      },
+      "cleanup_method": "Bind m_pMainGlow and m_pGlowTrail with DeleteOnRemove and remove stored handles in CallOnRemove."
     }
   },
   "workshop_verification": {
@@ -94,6 +112,7 @@
     "last_update_gma_sha256": "5eb4da47f9794a2125ae7b4b22d4a2736ac44bdf2b247b0b33587ff2feb9a610",
     "last_update_display_size": "251.8 MB",
     "last_update_title": "Deathmatch: Beta",
-    "last_update_local_time": "2026-07-30T19:54-06:00"
+    "last_update_local_time": "2026-07-30T19:54-06:00",
+    "pending_update_gma_sha256": "bb0905eb3e05237b67459910e32666ef45bd1a386a42066f4147b7d9858beb25"
   }
 }
