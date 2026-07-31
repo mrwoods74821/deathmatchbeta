@@ -726,7 +726,8 @@ Measured victory-track durations in seconds:
 - Workshop item: https://steamcommunity.com/sharedfiles/filedetails/?id=3774792809
 - Published title: `Deathmatch: Beta`.
 - Steam's authenticated publisher reports a 251.8 MB item.
-- The uploaded GMA is 263,999,148 bytes with SHA-256 `37b1104af2459d260ac1a37107abbd2dd058b7718b18281376cf744bd86422b1`.
-- The extracted GMA contains 1,737 files and matched the clean staging tree with zero missing paths, zero extra paths, and zero hash differences.
+- The current GMA is 264,023,372 bytes with SHA-256 `5eb4da47f9794a2125ae7b4b22d4a2736ac44bdf2b247b0b33587ff2feb9a610`.
+- The extracted GMA contains 1,738 files and matched the clean staging tree with zero missing paths, zero extra paths, and zero hash differences.
+- Permanent authored points for `d4_streetwar_01` are packaged as `gamemode/systems/world_pickups/server/static/d4_streetwar_01.lua` (86 points). A missing or corrupt writable file under `data/deathmatchbeta/spawnpoints/` is restored from that module. The raw `data_static/` JSON remains the source copy for development.
 - Steam created the item hidden, which is the default state for a new `gmpublish create` upload.
 

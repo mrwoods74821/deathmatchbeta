@@ -35,8 +35,12 @@ state.zombieSpawnsActive = GetGlobalString("DMB_RoundPhase", "") == "active"
 local DATA_DIRECTORY = "deathmatchbeta/spawnpoints"
 local MAP_NAME = string.lower(game.GetMap())
 local DATA_FILE = DATA_DIRECTORY .. "/" .. MAP_NAME .. ".json"
-local DEFAULT_DIRECTORY = "gamemodes/deathmatchbeta/data_static/deathmatchbeta/spawnpoints"
-local DEFAULT_FILE = DEFAULT_DIRECTORY .. "/" .. MAP_NAME .. ".json"
+local STATIC_LUA_FILE = "deathmatchbeta/gamemode/systems/world_pickups/server/static/"
+    .. MAP_NAME
+    .. ".lua"
+local STATIC_GAME_FILE = "gamemodes/" .. STATIC_LUA_FILE
+local LEGACY_DEFAULT_DIRECTORY = "gamemodes/deathmatchbeta/data_static/deathmatchbeta/spawnpoints"
+local LEGACY_DEFAULT_FILE = LEGACY_DEFAULT_DIRECTORY .. "/" .. MAP_NAME .. ".json"
 local WATER_CONTENTS = bit.bor(CONTENTS_WATER, CONTENTS_SLIME)
 
 local NET_REQUEST = "DMB_SpawnEditor_Request"
@@ -208,35 +212,91 @@ local function savePoints()
     file.Write(DATA_FILE, util.TableToJSON(payload, true))
 end
 
+local function validatePointPayload(decoded, sourcePath)
+    if not istable(decoded) or not istable(decoded.points) then
+        print("[Deathmatch Beta] Could not parse authored map points: " .. tostring(sourcePath))
+        return nil
+    end
+
+    local sourceMap = string.lower(tostring(decoded.map or ""))
+    if sourceMap ~= "" and sourceMap ~= MAP_NAME then
+        print(string.format(
+            "[Deathmatch Beta] Ignored authored map points from %s: expected %s, found %s.",
+            tostring(sourcePath),
+            MAP_NAME,
+            sourceMap
+        ))
+        return nil
+    end
+
+    return decoded
+end
+
+local function loadWritablePointPayload()
+    if not file.Exists(DATA_FILE, "DATA") then return nil end
+
+    local sourcePath = "data/" .. DATA_FILE
+    local rawJSON = file.Read(DATA_FILE, "DATA") or ""
+    local decoded = validatePointPayload(util.JSONToTable(rawJSON), sourcePath)
+
+    return decoded, sourcePath
+end
+
+local function loadPackagedPointPayload()
+    local decoded
+
+    if file.Exists(STATIC_GAME_FILE, "GAME") then
+        local included
+        included, decoded = pcall(include, STATIC_LUA_FILE)
+        if included then
+            decoded = validatePointPayload(decoded, STATIC_LUA_FILE)
+            if decoded then return decoded, STATIC_LUA_FILE end
+        else
+            print(string.format(
+                "[Deathmatch Beta] Could not load packaged map points from %s: %s",
+                STATIC_LUA_FILE,
+                tostring(decoded)
+            ))
+        end
+    end
+
+    -- Keep the unpacked JSON location as a development fallback. Workshop
+    -- packages use the Lua module above because arbitrary data_static files
+    -- are outside the gamemode's package tree.
+    if not file.Exists(LEGACY_DEFAULT_FILE, "GAME") then return nil end
+
+    local rawJSON = file.Read(LEGACY_DEFAULT_FILE, "GAME") or ""
+    decoded = validatePointPayload(util.JSONToTable(rawJSON), LEGACY_DEFAULT_FILE)
+
+    return decoded, LEGACY_DEFAULT_FILE
+end
+
+local function installWritablePointPayload(decoded)
+    local rawJSON = util.TableToJSON(decoded, true)
+    if not rawJSON then return false end
+
+    file.CreateDir("deathmatchbeta")
+    file.CreateDir(DATA_DIRECTORY)
+    file.Write(DATA_FILE, rawJSON)
+
+    return true
+end
+
 local function loadPoints()
     state.points = {}
     state.nextPointID = 1
 
-    local rawJSON
-    local sourcePath
+    local decoded, sourcePath = loadWritablePointPayload()
 
-    if file.Exists(DATA_FILE, "DATA") then
-        rawJSON = file.Read(DATA_FILE, "DATA") or ""
-        sourcePath = "data/" .. DATA_FILE
-    elseif file.Exists(DEFAULT_FILE, "GAME") then
-        rawJSON = file.Read(DEFAULT_FILE, "GAME") or ""
-        sourcePath = DEFAULT_FILE
+    if not decoded then
+        decoded, sourcePath = loadPackagedPointPayload()
 
-        if rawJSON ~= "" then
-            file.CreateDir("deathmatchbeta")
-            file.CreateDir(DATA_DIRECTORY)
-            file.Write(DATA_FILE, rawJSON)
-            print("[Deathmatch Beta] Installed packaged map configuration: data/" .. DATA_FILE)
+        if decoded and installWritablePointPayload(decoded) then
+            print("[Deathmatch Beta] Restored packaged map configuration: data/" .. DATA_FILE)
         end
-    else
-        return
     end
 
-    local decoded = util.JSONToTable(rawJSON)
-    if not istable(decoded) or not istable(decoded.points) then
-        print("[Deathmatch Beta] Could not parse authored map points: " .. tostring(sourcePath))
-        return
-    end
+    if not decoded then return end
 
     local usedIDs = {}
 
@@ -256,6 +316,13 @@ local function loadPoints()
     table.sort(state.points, function(left, right)
         return left.id < right.id
     end)
+
+    state.loadedPointSource = sourcePath
+    print(string.format(
+        "[Deathmatch Beta] Loaded %d authored map point(s) from %s.",
+        #state.points,
+        tostring(sourcePath)
+    ))
 end
 
 local function canEdit(ply)

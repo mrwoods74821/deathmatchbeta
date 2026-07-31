@@ -4,20 +4,27 @@
   "workshop_id": "3774792809",
   "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3774792809",
   "gma": {
-    "bytes": 263999148,
-    "sha256": "37b1104af2459d260ac1a37107abbd2dd058b7718b18281376cf744bd86422b1",
-    "file_count": 1737,
-    "payload_bytes": 263840384
+    "bytes": 264023372,
+    "sha256": "5eb4da47f9794a2125ae7b4b22d4a2736ac44bdf2b247b0b33587ff2feb9a610",
+    "file_count": 1738,
+    "payload_bytes": 263864502
   },
   "icon": {
-    "path": "deathmatch_beta.jpg",
-    "bytes": 72720,
-    "sha256": "7959498acdb0c3eed5a38b34cdf63b29e52368e3b738fd4a00ae8ff7ab6e4aa6",
-    "dimensions": [
+    "source_path": "/home/elijah/Downloads/icon.png",
+    "source_bytes": 3713811,
+    "source_sha256": "e85b1ae3ecbb0f0b71074184ecd4f5c6a1e4bb76656507c7ec0ea4b43bd555d5",
+    "source_dimensions": [
+      2000,
+      2000
+    ],
+    "uploaded_bytes": 70743,
+    "uploaded_sha256": "7dfeda378af6db7990159d95c5883bf202154b928c122cc2d3d29efadd46a210",
+    "uploaded_dimensions": [
       512,
       512
     ],
-    "format": "baseline JPEG, RGB, 4:2:0"
+    "uploaded_format": "baseline JPEG, RGB, 4:2:0",
+    "update_result": "Success"
   },
   "package_verification": {
     "staged_vs_extracted_missing": 0,
@@ -63,13 +70,26 @@
     "requested_assets_missing": 0,
     "renderable_models_valid": 6,
     "animation_only_models": 1,
-    "content_audit_requested_files_retained": 172
+    "content_audit_requested_files_retained": 172,
+    "static_spawn_defaults": {
+      "map": "d4_streetwar_01",
+      "point_count": 86,
+      "source_json_sha256": "70a1f7de5ca99fda4324f584ad066f5b59d65e9a01252a1e334364ab7e0930bb",
+      "packaged_module_path": "gamemodes/deathmatchbeta/gamemode/systems/world_pickups/server/static/d4_streetwar_01.lua",
+      "packaged_module_bytes": 21945,
+      "packaged_module_sha256": "1761760367d7e96d61097249bdc344f6c446d1841e9583bb73782683f771b4b9",
+      "runtime_include_succeeded": true,
+      "runtime_writable_restore_succeeded": true,
+      "runtime_round_trip_point_count": 86,
+      "source_and_restored_payload_semantically_equal": true
+    }
   },
   "workshop_verification": {
     "authenticated_gmpublish_title": "Deathmatch: Beta",
     "authenticated_gmpublish_display_size": "251.8 MB",
     "creation_result": "Success",
     "visibility_after_creation": "hidden",
-    "anonymous_api_result_while_hidden": 9
+    "anonymous_api_result_while_hidden": 9,
+    "pending_update_gma_sha256": "5eb4da47f9794a2125ae7b4b22d4a2736ac44bdf2b247b0b33587ff2feb9a610"
   }
 }
