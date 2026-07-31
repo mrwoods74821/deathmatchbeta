@@ -135,15 +135,6 @@
 		}
 		"15"
 		{
-			"name"			"dmb_bots_enabled"
-			"text"			"Smart player bots"
-			"help"			"Automatically create managed player bots that count as normal players."
-			"type"			"CheckBox"
-			"default"		"1"
-			"singleplayer"	"1"
-		}
-		"16"
-		{
 			"name"			"dmb_bots_target_players"
 			"text"			"Target total players"
 			"help"			"Bots fill empty slots until this combined human and bot player count is reached."
@@ -151,7 +142,7 @@
 			"default"		"8"
 			"singleplayer"	"1"
 		}
-		"17"
+		"16"
 		{
 			"name"			"dmb_bots_max"
 			"text"			"Maximum managed bots"
@@ -160,7 +151,7 @@
 			"default"		"8"
 			"singleplayer"	"1"
 		}
-		"18"
+		"17"
 		{
 			"name"			"dmb_bots_difficulty"
 			"text"			"Bot difficulty (1-3)"
@@ -169,7 +160,7 @@
 			"default"		"2"
 			"singleplayer"	"1"
 		}
-		"19"
+		"18"
 		{
 			"name"			"dmb_bots_think_rate"
 			"text"			"Bot decision interval"
@@ -178,7 +169,7 @@
 			"default"		"0.10"
 			"singleplayer"	"1"
 		}
-		"20"
+		"19"
 		{
 			"name"			"dmb_music_volume"
 			"text"			"Round music volume"
@@ -187,7 +178,7 @@
 			"default"		"0.20"
 			"singleplayer"	"1"
 		}
-		"21"
+		"20"
 		{
 			"name"			"dmb_show_round_results"
 			"text"			"Show round-result panel"
@@ -196,7 +187,7 @@
 			"default"		"1"
 			"singleplayer"	"1"
 		}
-		"22"
+		"21"
 		{
 			"name"			"dmb_show_killfeed"
 			"text"			"Show custom killfeed"
@@ -205,7 +196,7 @@
 			"default"		"1"
 			"singleplayer"	"1"
 		}
-		"23"
+		"22"
 		{
 			"name"			"dmb_killfeed_time"
 			"text"			"Killfeed display time"
@@ -214,7 +205,7 @@
 			"default"		"6"
 			"singleplayer"	"1"
 		}
-		"24"
+		"23"
 		{
 			"name"			"dmb_show_spectator_hud"
 			"text"			"Show spectator controls"
@@ -223,7 +214,7 @@
 			"default"		"1"
 			"singleplayer"	"1"
 		}
-		"25"
+		"24"
 		{
 			"name"			"dmb_aircraft_flyovers_enabled"
 			"text"			"Atmospheric aircraft flyovers"
@@ -232,7 +223,7 @@
 			"default"		"1"
 			"singleplayer"	"1"
 		}
-		"26"
+		"25"
 		{
 			"name"			"dmb_aircraft_flyover_helicopters_enabled"
 			"text"			"Allow helicopter flyovers"
@@ -241,7 +232,7 @@
 			"default"		"1"
 			"singleplayer"	"1"
 		}
-		"27"
+		"26"
 		{
 			"name"			"dmb_aircraft_flyover_dropships_enabled"
 			"text"			"Allow dropship flyovers"
@@ -250,7 +241,7 @@
 			"default"		"1"
 			"singleplayer"	"1"
 		}
-		"28"
+		"27"
 		{
 			"name"			"dmb_aircraft_flyover_max_active"
 			"text"			"Maximum simultaneous aircraft (1-2)"
@@ -259,7 +250,7 @@
 			"default"		"2"
 			"singleplayer"	"1"
 		}
-		"29"
+		"28"
 		{
 			"name"			"dmb_aircraft_flyover_min_interval"
 			"text"			"Minimum aircraft wave interval"
@@ -268,7 +259,7 @@
 			"default"		"90"
 			"singleplayer"	"1"
 		}
-		"30"
+		"29"
 		{
 			"name"			"dmb_aircraft_flyover_max_interval"
 			"text"			"Maximum aircraft wave interval"
@@ -277,7 +268,7 @@
 			"default"		"180"
 			"singleplayer"	"1"
 		}
-		"31"
+		"30"
 		{
 			"name"			"dmb_aircraft_flyover_second_min_delay"
 			"text"			"Minimum second-aircraft delay"
@@ -286,7 +277,7 @@
 			"default"		"18"
 			"singleplayer"	"1"
 		}
-		"32"
+		"31"
 		{
 			"name"			"dmb_aircraft_flyover_second_max_delay"
 			"text"			"Maximum second-aircraft delay"

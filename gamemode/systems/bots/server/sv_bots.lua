@@ -89,8 +89,6 @@ local function managedBots()
 end
 
 local function desiredBotCount()
-    if not DMB.GetSettingBool("dmb_bots_enabled", true) then return 0 end
-
     local humans = #player.GetHumans()
     local managedCount = #managedBots()
     local unmanagedBots = math.max(#player.GetBots() - managedCount, 0)
@@ -1967,7 +1965,7 @@ hook.Add("PlayerInitialSpawn", "DMB_UpdateBotQuotaAfterJoin", function()
     timer.Simple(1, function() DMB.RefreshManagedBots(false) end)
 end)
 
-for _, name in ipairs({ "dmb_bots_enabled", "dmb_bots_target_players", "dmb_bots_max" }) do
+for _, name in ipairs({ "dmb_bots_target_players", "dmb_bots_max" }) do
     cvars.AddChangeCallback(name, function()
         timer.Simple(0, function() DMB.RefreshManagedBots(true) end)
     end, "DMB_BotQuota_" .. name)

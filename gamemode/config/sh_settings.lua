@@ -15,7 +15,6 @@ DMB.Settings = {
     { name = "dmb_zombie_respawn_time", default = 30, min = 30, max = 30 },
     { name = "dmb_zombie_enabled", default = 1, min = 0, max = 1, boolean = true },
     { name = "dmb_zombie_max", default = 24, min = 0, max = 128 },
-    { name = "dmb_bots_enabled", default = 1, min = 0, max = 1, boolean = true },
     { name = "dmb_bots_target_players", default = 8, min = 0, max = 64 },
     { name = "dmb_bots_max", default = 8, min = 0, max = 32 },
     { name = "dmb_bots_difficulty", default = 2, min = 1, max = 3 },
