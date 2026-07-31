@@ -4,10 +4,10 @@
   "workshop_id": "3774792809",
   "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3774792809",
   "gma": {
-    "bytes": 264023111,
-    "sha256": "45296e39bd61512cbe9f3f813b7489ffff0fae3847b6eb8bb1e7bb6a721ea7a5",
+    "bytes": 264021487,
+    "sha256": "8e6dd1a84deb9acbcf97fbbe519aecea56a4864a6606897c7fac8f4803de4dbd",
     "file_count": 1738,
-    "payload_bytes": 263864241
+    "payload_bytes": 263862629
   },
   "icon": {
     "source_path": "/home/elijah/Downloads/icon.png",
@@ -31,13 +31,12 @@
     "staged_vs_extracted_extra": 0,
     "staged_vs_extracted_hash_differences": 0,
     "previous_payload_unintended_differences": 0,
-    "previous_payload_changed_files": 3,
+    "previous_payload_changed_files": 2,
     "previous_payload_removed_files": 0,
     "previous_payload_added_files": 0,
     "previous_payload_changed_paths": [
-      "gamemodes/deathmatchbeta/deathmatchbeta.txt",
-      "gamemodes/deathmatchbeta/gamemode/config/sh_settings.lua",
-      "gamemodes/deathmatchbeta/gamemode/systems/bots/server/sv_bots.lua"
+      "gamemodes/deathmatchbeta/gamemode/effects/gibbing/sh_main.lua",
+      "gamemodes/deathmatchbeta/gamemode/systems/atmosphere/server/sv_aircraft_flyovers.lua"
     ],
     "previous_payload_removed_paths": [],
     "previous_payload_added_paths": [],
@@ -140,6 +139,12 @@
       "bot_count": 1,
       "managed_bot_count": 1,
       "passed": true
+    },
+    "patch_native_compile": {
+      "files_compiled": 2,
+      "failures": 0,
+      "server_gamemode_transition": "Deathmatch Beta (deathmatchbeta)",
+      "flyover_console_output_calls_remaining": 0
     }
   },
   "workshop_verification": {
@@ -149,12 +154,12 @@
     "visibility_after_creation": "hidden",
     "anonymous_api_result_while_hidden": 9,
     "last_update_result": "Success",
-    "last_update_gma_sha256": "45296e39bd61512cbe9f3f813b7489ffff0fae3847b6eb8bb1e7bb6a721ea7a5",
+    "last_update_gma_sha256": "8e6dd1a84deb9acbcf97fbbe519aecea56a4864a6606897c7fac8f4803de4dbd",
     "last_update_display_size": "251.8 MB",
     "last_update_title": "Deathmatch: Beta",
-    "last_update_local_time": "2026-07-30T22:55:46-06:00",
-    "last_update_manifest_id": null,
-    "last_update_changes": "Make smart bots always active and remove the enable toggle.",
-    "manifest_verification": "gmpublish returned Success; the local Steam Workshop cache may update asynchronously."
+    "last_update_local_time": "2026-07-30T23:40:33-06:00",
+    "last_update_manifest_id": "4510032691670945051",
+    "last_update_changes": "Fix client ragdoll blood handling and remove aircraft flyover console warnings.",
+    "manifest_verification": "Steam workshop_log.txt recorded upload completion with ManifestID 4510032691670945051; authenticated gmpublish list reported Deathmatch: Beta at 251.8 MB."
   }
 }

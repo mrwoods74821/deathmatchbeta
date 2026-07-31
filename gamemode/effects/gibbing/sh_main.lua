@@ -14,7 +14,13 @@ local next_effect		= 0
 local SPECTATE_SYNC_INTERVAL = 0.1
 
 local function GetGibBloodType( entity )
-	local blood_color = IsValid( entity ) and tonumber( entity:GetBloodColor() ) or 0
+	local blood_color = 0
+
+	if ( IsValid( entity ) ) then
+		local raw_blood_color = entity:GetBloodColor()
+		blood_color = tonumber( raw_blood_color ) or 0
+	end
+
 	return math.Clamp( blood_color, 0, 1 )
 end
 

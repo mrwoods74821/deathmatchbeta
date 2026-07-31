@@ -822,13 +822,16 @@ local function createPathTracks(points, speed, prefix)
         track:SetKeyValue("speed", tostring(speed))
         track:SetKeyValue("orientationtype", "1")
 
-        if names[index + 1] then
-            track:SetKeyValue("target", names[index + 1])
-        end
-
-        track:Spawn()
-        track:Activate()
+        track:SetKeyValue("target", names[index + 1] or names[1])
         tracks[#tracks + 1] = track
+    end
+
+    for _, track in ipairs(tracks) do
+        track:Spawn()
+    end
+
+    for _, track in ipairs(tracks) do
+        track:Activate()
     end
 
     return tracks, names
@@ -1002,14 +1005,6 @@ local function cleanupFlight(flight, reason, reschedule)
 
     if IsValid(flight.aircraft) then
         flight.aircraft:Remove()
-    end
-
-    if reason and reason ~= "arrived" then
-        print(string.format(
-            "[DMB] Atmospheric %s flyover removed: %s.",
-            flight.aircraftType and flight.aircraftType.label or "aircraft",
-            reason
-        ))
     end
 
     if reschedule ~= false then
@@ -1188,27 +1183,6 @@ function DMB.SpawnAtmosphericFlyover(
         commandAircraftAlongPath(aircraft, flight)
     end)
 
-    print(string.format(
-        "[DMB] Atmospheric %s flyover started: point %d to point %d via %s.",
-        aircraftType.label,
-        startIndex,
-        endIndex,
-        routeName
-    ))
-
-    if startAdjustment:LengthSqr() > 1 or endAdjustment:LengthSqr() > 1 then
-        print(string.format(
-            "[DMB] %s endpoint clearance adjustment: start (%+.0f %+.0f %+.0f), end (%+.0f %+.0f %+.0f).",
-            aircraftType.label,
-            startAdjustment.x,
-            startAdjustment.y,
-            startAdjustment.z,
-            endAdjustment.x,
-            endAdjustment.y,
-            endAdjustment.z
-        ))
-    end
-
     return true, aircraft, flight
 end
 
@@ -1284,7 +1258,6 @@ local function scheduleSecondAircraft(firstFlight, forcedType, requestedReservat
     local reservation = requestedReservation
         or chooseSecondRouteReservation(configuration, firstFlight)
     if not reservation then
-        print("[DMB] Atmospheric second flyover skipped: no distinct, non-crossing endpoints are available.")
         return false
     end
 
@@ -1310,17 +1283,9 @@ local function scheduleSecondAircraft(firstFlight, forcedType, requestedReservat
         )
 
         if not spawned then
-            print("[DMB] Atmospheric second flyover skipped: " .. tostring(reason) .. ".")
             scheduleIfIdle(30)
         end
     end)
-
-    print(string.format(
-        "[DMB] A second atmospheric flyover is scheduled in %.1f seconds using point %d to point %d.",
-        reservation.delay,
-        reservation.startIndex,
-        reservation.endIndex
-    ))
 
     return true
 end
@@ -1378,7 +1343,6 @@ scheduleNextFlyover = function(delay)
 
         local spawned, reason = startFlyoverWave()
         if not spawned then
-            print("[DMB] Atmospheric flyover wave skipped: " .. tostring(reason) .. ".")
             scheduleNextFlyover(30)
         end
     end)
@@ -1520,17 +1484,6 @@ local function replanFlight(flight, now)
     neutralizeAircraft(aircraft)
     disableAircraftWeapons(aircraft, flight.aircraftType)
     commandAircraftAlongPath(aircraft, flight)
-
-    print(string.format(
-        "[DMB] Atmospheric %s replanned around geometry via %s (%d/%d), escape (%+.0f %+.0f %+.0f).",
-        flight.aircraftType.label,
-        routeName,
-        replanNumber,
-        MAX_REPLANS,
-        escapeAdjustment.x,
-        escapeAdjustment.y,
-        escapeAdjustment.z
-    ))
 
     return true
 end
@@ -1749,7 +1702,6 @@ local function notifyManager(playerEntity, message)
         return
     end
 
-    print("[DMB] " .. message)
 end
 
 concommand.Add("dmb_aircraft_flyover_force", function(playerEntity, _, arguments)
